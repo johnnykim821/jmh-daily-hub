@@ -1,0 +1,37 @@
+name: Daily Morning Briefing Update
+
+on:
+  schedule:
+    # 每天 06:30 GMT+8（吉隆坡 / 北京时间）自动更新 = 22:30 UTC
+    - cron: "30 22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-daily-brief:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch latest daily briefing data
+        run: python3 scripts/fetch_daily.py
+
+      - name: Commit updated data/daily.json if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/daily.json
+          if git diff --staged --quiet; then
+            echo "No changes in data/daily.json"
+          else
+            git commit -m "chore(daily): refresh morning briefing $(date -u +'%Y-%m-%d')"
+            git push
+          fi

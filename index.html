@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JMH Daily Hub · 个人每日晨报总控台</title>
+  <meta name="description" content="每天早上喝咖啡时刷 5 分钟：AI DC & Cisco 前沿动态、高尔夫巡回赛与吉隆坡天气、CS2/LoL 防剧透电竞、悬疑影视雷达。" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E1B18'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='32' font-weight='700' fill='%23F7F3EB'%3EJ%3C/text%3E%3Ccircle cx='49' cy='16' r='5' fill='%23C86238'/%3E%3C/svg%3E" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('jmh-theme');
+        if (saved === 'dark' || (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Sticky Top Utility Ribbon -->
+  <header class="top-ribbon" id="top">
+    <div class="ribbon-inner">
+      <a class="brand-mark" href="#top" aria-label="JMH Daily Hub 首页">
+        <span class="brand-monogram">J</span>
+        <span class="brand-text">
+          <strong>JMH Daily Hub</strong>
+          <span class="live-clock" id="liveClock">GMT+8 --:--</span>
+        </span>
+      </a>
+
+      <nav class="ribbon-nav" aria-label="板块导航">
+        <a href="#work" class="nav-link" data-section="work">工作区</a>
+        <a href="#golf" class="nav-link" data-section="golf">高尔夫 & 天气</a>
+        <a href="#esports" class="nav-link" data-section="esports">电竞</a>
+        <a href="#cinema" class="nav-link" data-section="cinema">影视雷达</a>
+      </nav>
+
+      <div class="ribbon-controls">
+        <div class="read-progress-pill" id="readProgressPill" title="工作区每日 5 条已读进度">
+          <span class="progress-dot"></span>
+          <span id="readProgressText">晨读 0/5</span>
+        </div>
+
+        <button type="button" class="control-pill spoiler-pill" id="headerSpoilerToggle" aria-pressed="true" title="一键切换全局电竞防剧透模式">
+          <span class="pill-icon" aria-hidden="true">🛡</span>
+          <span id="headerSpoilerLabel">防剧透: 开</span>
+        </button>
+
+        <button type="button" class="control-pill theme-pill" id="themeToggle" aria-label="切换暖纸浅色或深烘暗黑模式" title="切换明暗主题">
+          <span id="themeIcon" aria-hidden="true">☾</span>
+          <span id="themeLabel">深烘</span>
+        </button>
+      </div>
+    </div>
+    <div class="reading-bar-track" aria-hidden="true">
+      <div class="reading-bar-fill" id="readingBarFill"></div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <!-- Editorial Masthead -->
+    <section class="masthead">
+      <div class="masthead-meta">
+        <span class="edition-tag" id="editionDate">加载中…</span>
+        <span class="meta-sep">·</span>
+        <span>KUALA LUMPUR / BEIJING (GMT+8)</span>
+        <span class="meta-sep">·</span>
+        <span id="readTimeTag">约 5 分钟咖啡晨读</span>
+      </div>
+
+      <div class="masthead-headline-row">
+        <div class="masthead-title-block">
+          <p class="coffee-greeting" id="coffeeGreeting">早安，来杯咖啡，5 分钟刷完今天</p>
+          <h1 class="masthead-title">个人每日晨报总控台</h1>
+        </div>
+        <div class="masthead-stamp">
+          <span class="stamp-kicker">EDITION STATUS</span>
+          <span class="stamp-value" id="generatedAtStamp">同步中…</span>
+        </div>
+      </div>
+
+      <!-- 30-Second Executive Strip -->
+      <div class="exec-strip" id="execStrip">
+        <a href="#work" class="exec-card">
+          <span class="exec-label">工作 · AI DC / CISCO</span>
+          <strong class="exec-value" id="execWorkVal">今日 5 条头条</strong>
+          <span class="exec-sub" id="execWorkSub">含一句话技术要点</span>
+        </a>
+        <a href="#golf" class="exec-card" id="execGolfCard">
+          <span class="exec-label">吉隆坡 · 今晚 150 颗球</span>
+          <strong class="exec-value" id="execGolfVal">加载天气中…</strong>
+          <span class="exec-sub" id="execGolfSub">Bukit Jalil 实时评估</span>
+        </a>
+        <a href="#esports" class="exec-card">
+          <span class="exec-label">电竞 · CS2 & 英雄联盟</span>
+          <strong class="exec-value" id="execEsportsVal">防剧透保护中</strong>
+          <span class="exec-sub" id="execEsportsSub">点击单场解锁比分</span>
+        </a>
+        <a href="#cinema" class="exec-card">
+          <span class="exec-label">影视 · 院线最近倒计时</span>
+          <strong class="exec-value" id="execCinemaVal">计算中…</strong>
+          <span class="exec-sub" id="execCinemaSub">豆瓣 / IMDb / 烂番茄</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 01 · WORK ZONE (AI DC & CISCO TOP 5)
+    ============================================================= -->
+    <section class="brief-section" id="work" aria-labelledby="workHeading">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-num">01</span>
+          <div>
+            <h2 class="section-title" id="workHeading">工作区 · AI DC & Cisco 每日 5 条</h2>
+            <p class="section-subtitle">精选 AI Data Center、Cisco Nexus / ACI、NVIDIA Networking 与前沿 AI 核心动态</p>
+          </div>
+        </div>
+        <div class="section-actions">
+          <span class="source-badge" id="workSourceBadge">RSS 精选</span>
+          <div class="filter-pills" id="workFilters" role="tablist" aria-label="工作资讯分类筛选">
+            <button type="button" class="filter-pill is-active" data-filter="all">全部</button>
+            <button type="button" class="filter-pill" data-filter="Cisco">Cisco</button>
+            <button type="button" class="filter-pill" data-filter="NVIDIA 网络">NVIDIA 网络</button>
+            <button type="button" class="filter-pill" data-filter="AI DC">AI DC</button>
+            <button type="button" class="filter-pill" data-filter="AI 前沿">AI 前沿</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="work-list" id="workList">
+        <!-- Populated by app.js -->
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 02 · GOLF & BUKIT JALIL / KL WEATHER
+    ============================================================= -->
+    <section class="brief-section" id="golf" aria-labelledby="golfHeading">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-num">02</span>
+          <div>
+            <h2 class="section-title" id="golfHeading">高尔夫 & 吉隆坡天气区</h2>
+            <p class="section-subtitle">Bukit Jalil 今日雷暴预警与打球指数 · PGA / LPGA / DP World Tour 战报与球具热点</p>
+          </div>
+        </div>
+        <div class="section-actions">
+          <button type="button" class="action-btn" id="refreshWeatherBtn">
+            <span class="btn-icon" aria-hidden="true">↻</span>
+            <span id="refreshWeatherText">刷新吉隆坡实时天气</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="golf-grid">
+        <!-- Left Column: Bukit Jalil / KL Weather & 150-Ball Decision -->
+        <aside class="weather-panel" id="weatherPanel">
+          <!-- Populated by app.js -->
+        </aside>
+
+        <!-- Right Column: Golf Leaderboards + Gear Radar -->
+        <div class="golf-tours-panel">
+          <div class="tour-card">
+            <div class="tour-card-head">
+              <div class="tour-tabs" id="tourTabs" role="tablist" aria-label="高尔夫巡回赛切换">
+                <!-- Populated by app.js -->
+              </div>
+              <span class="tour-state-pill" id="tourStatePill">昨夜赛果</span>
+            </div>
+            <div id="tourBoardBody">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+
+          <div class="gear-card">
+            <div class="subcard-head">
+              <h3>球具热点 · Gear Radar</h3>
+              <span class="muted-note">MyGolfSpy / GolfWRX</span>
+            </div>
+            <div class="gear-list" id="gearList">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 03 · ESPORTS (CS2 & LOL WITH SPOILER-FREE MODE)
+    ============================================================= -->
+    <section class="brief-section" id="esports" aria-labelledby="esportsHeading">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-num">03</span>
+          <div>
+            <h2 class="section-title" id="esportsHeading">电竞区 · CS2 & 英雄联盟</h2>
+            <p class="section-subtitle">CS2（Major / IEM / BLAST）与 英雄联盟（LPL / LCK / MSI / 全球总决赛）焦战赛果与赛程</p>
+          </div>
+        </div>
+
+        <div class="spoiler-banner-control">
+          <label class="switch-label" for="mainSpoilerSwitch">
+            <span class="switch-copy">
+              <strong>防剧透模式</strong>
+              <small id="spoilerHelperText">已隐藏昨夜比分，点击单场解锁</small>
+            </span>
+            <input type="checkbox" id="mainSpoilerSwitch" class="toggle-input" checked />
+            <span class="toggle-track" aria-hidden="true">
+              <span class="toggle-thumb"></span>
+            </span>
+          </label>
+        </div>
+      </div>
+
+      <div class="esports-toolbar">
+        <div class="filter-pills" id="esportsGameFilters" role="tablist" aria-label="电竞游戏筛选">
+          <button type="button" class="filter-pill is-active" data-game="all">全部项目</button>
+          <button type="button" class="filter-pill" data-game="CS2">CS2</button>
+          <button type="button" class="filter-pill" data-game="LoL">英雄联盟</button>
+        </div>
+        <div class="filter-pills" id="esportsStatusFilters" role="tablist" aria-label="比赛状态筛选">
+          <button type="button" class="filter-pill is-active" data-status="all">全部场次</button>
+          <button type="button" class="filter-pill" data-status="completed">昨夜赛果</button>
+          <button type="button" class="filter-pill" data-status="upcoming">近期焦点赛程</button>
+        </div>
+      </div>
+
+      <div class="esports-grid" id="esportsGrid">
+        <!-- Populated by app.js -->
+      </div>
+
+      <div class="esports-ticker-box">
+        <span class="ticker-label">电竞快讯</span>
+        <div class="ticker-list" id="esportsTicker">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 04 · CINEMA & STREAMING RADAR
+    ============================================================= -->
+    <section class="brief-section" id="cinema" aria-labelledby="cinemaHeading">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-num">04</span>
+          <div>
+            <h2 class="section-title" id="cinemaHeading">影视雷达 · 悬疑 / 韩剧 / 院线大片</h2>
+            <p class="section-subtitle">院线重磅上映倒计时 & 豆瓣 / IMDb / 烂番茄评分监控 · Netflix / Disney+ 每周新片精选</p>
+          </div>
+        </div>
+        <div class="section-actions">
+          <span class="source-badge" id="cinemaWeekBadge">每周更新</span>
+        </div>
+      </div>
+
+      <!-- Sub-panel A: Theater / Tentpole Countdown -->
+      <div class="cinema-subhead">
+        <h3>重点院线 & 流媒体上映倒计时</h3>
+        <span class="muted-note">可在 <code>data/watchlist.json</code> 随时增减片单</span>
+      </div>
+      <div class="countdown-grid" id="countdownGrid">
+        <!-- Populated by app.js -->
+      </div>
+
+      <!-- Sub-panel B: Weekly Netflix / Disney+ Mystery & K-Drama Picks -->
+      <div class="cinema-subhead cinema-subhead-spaced">
+        <h3>Netflix / Disney+ 高分悬疑 & 热门韩剧精选</h3>
+        <div class="filter-pills" id="streamingFilters" role="tablist" aria-label="流媒体片单筛选">
+          <button type="button" class="filter-pill is-active" data-stream="all">全部</button>
+          <button type="button" class="filter-pill" data-stream="悬疑推理">悬疑推理</button>
+          <button type="button" class="filter-pill" data-stream="热门韩剧">热门韩剧</button>
+          <button type="button" class="filter-pill" data-stream="Netflix">Netflix</button>
+          <button type="button" class="filter-pill" data-stream="Disney+">Disney+</button>
+        </div>
+      </div>
+      <div class="streaming-grid" id="streamingGrid">
+        <!-- Populated by app.js -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div class="colophon-left">
+        <strong>JMH Daily Hub</strong>
+        <span>纯静态免构建架构 · 中马双端免 VPN 直连 · 零外部字体/CDN 依赖</span>
+        <span class="colophon-meta" id="footerMeta">数据源：Open-Meteo / Cisco & NVIDIA RSS / ESPN Golf / HLTV / 本地片单</span>
+      </div>
+      <div class="colophon-right">
+        <a href="#top" class="back-top-link">↑ 回到顶部</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

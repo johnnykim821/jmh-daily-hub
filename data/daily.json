@@ -1,0 +1,645 @@
+{
+  "meta": {
+    "title": "JMH Daily Hub",
+    "edition_date": "2026-11-30",
+    "edition_label": "2026 年 11 月 30 日 · 周一",
+    "generated_at": "2026-11-30 15:16:08 GMT+8",
+    "timezone": "Asia/Kuala_Lumpur (GMT+8)",
+    "estimated_read_minutes": 5
+  },
+  "weather": {
+    "location": "Bukit Jalil · 吉隆坡",
+    "coords": {
+      "lat": 3.0547,
+      "lon": 101.6917
+    },
+    "is_live": true,
+    "updated_at": "15:16 GMT+8",
+    "current": {
+      "temp": 26.5,
+      "feels_like": 32.4,
+      "humidity": 89,
+      "wind_kmh": 3.3,
+      "desc": "持续细雨",
+      "icon": "rain",
+      "temp_min": 24,
+      "temp_max": 27,
+      "uv_max": 4.3,
+      "sunrise": "07:03",
+      "sunset": "19:00"
+    },
+    "storm_alert": {
+      "level": "high",
+      "label": "午后雷暴高发",
+      "detail": "13:00–18:00 最高降雨概率 96%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
+    },
+    "range_verdict": {
+      "status": "stop",
+      "badge": "红灯 · 避雷歇脚",
+      "headline": "今晚不建议去打 150 颗球",
+      "reason": "18:00–21:00 降雨/雷暴概率高达 73%（峰值 0.3mm），球场易拉雷暴警报，建议在家练推杆垫。"
+    },
+    "saturday_tee": {
+      "date": "2026-12-05",
+      "label": "周六早场 (12-05)",
+      "temp_range": "24°–32°C",
+      "rain_prob": 18,
+      "verdict": "早场窗口极佳！建议抢 07:30 前第一波开球",
+      "status": "go"
+    },
+    "hourly_slots": [
+      {
+        "hour": "06:00",
+        "temp": 25,
+        "rain_prob": 50,
+        "precip_mm": 0.0,
+        "code": 3,
+        "desc": "多云阴天",
+        "icon": "cloud",
+        "is_evening_range": false
+      },
+      {
+        "hour": "09:00",
+        "temp": 26,
+        "rain_prob": 75,
+        "precip_mm": 0.0,
+        "code": 3,
+        "desc": "多云阴天",
+        "icon": "cloud",
+        "is_evening_range": false
+      },
+      {
+        "hour": "12:00",
+        "temp": 26,
+        "rain_prob": 89,
+        "precip_mm": 1.1,
+        "code": 55,
+        "desc": "持续细雨",
+        "icon": "rain",
+        "is_evening_range": false
+      },
+      {
+        "hour": "15:00",
+        "temp": 27,
+        "rain_prob": 96,
+        "precip_mm": 1.3,
+        "code": 80,
+        "desc": "分散阵雨",
+        "icon": "rain",
+        "is_evening_range": false
+      },
+      {
+        "hour": "18:00",
+        "temp": 26,
+        "rain_prob": 73,
+        "precip_mm": 0.1,
+        "code": 51,
+        "desc": "毛毛细雨",
+        "icon": "drizzle",
+        "is_evening_range": true
+      },
+      {
+        "hour": "21:00",
+        "temp": 25,
+        "rain_prob": 33,
+        "precip_mm": 0.2,
+        "code": 51,
+        "desc": "毛毛细雨",
+        "icon": "drizzle",
+        "is_evening_range": true
+      },
+      {
+        "hour": "23:00",
+        "temp": 25,
+        "rain_prob": 18,
+        "precip_mm": 0.6,
+        "code": 53,
+        "desc": "小雨",
+        "icon": "drizzle",
+        "is_evening_range": false
+      }
+    ]
+  },
+  "work": {
+    "is_live": true,
+    "summarizer": "RSS 自动精选",
+    "items": [
+      {
+        "id": "work-01",
+        "rank": "01",
+        "tag": "Cisco",
+        "title": "From purchase to production: Automate full-stack deployment with Cisco",
+        "takeaway": "Cisco 架构要点：A validated design proves the architecture works, but deploying it can still take weeks.",
+        "source": "Cisco Data Center",
+        "published": "11-17 17:50",
+        "url": "https://blogs.cisco.com/datacenter/from-purchase-to-production-automate-full-stack-deployment-with-cisco/"
+      },
+      {
+        "id": "work-02",
+        "rank": "02",
+        "tag": "NVIDIA 网络",
+        "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
+        "takeaway": "AI 互连要点：The elves don’t have to be the only ones busy in the workshop this holiday season.",
+        "source": "NVIDIA Blog",
+        "published": "11-24 01:00",
+        "url": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/"
+      },
+      {
+        "id": "work-03",
+        "rank": "03",
+        "tag": "AI DC",
+        "title": "NextSilicon Arbel RISC-V CPU Shown at SC26",
+        "takeaway": "数据中心要点：At SC26 we saw the NextSilicon Arbel test chip.",
+        "source": "ServeTheHome",
+        "published": "11-29 04:52",
+        "url": "https://www.servethehome.com/nextsilicon-arbel-risc-v-cpu-shown-at-sc26/"
+      },
+      {
+        "id": "work-04",
+        "rank": "04",
+        "tag": "AI 前沿",
+        "title": "ASUS Turbo Radeon AI PRO R9700 Review",
+        "takeaway": "模型/工程要点：Today we are taking a look at ASUS's high-end Radeon AI inference card for workstations, the Turbo Radeon AI Pro R9700.",
+        "source": "ServeTheHome",
+        "published": "11-25 00:00",
+        "url": "https://www.servethehome.com/asus-turbo-radeon-pro-ai-r9700-review/"
+      },
+      {
+        "id": "work-05",
+        "rank": "05",
+        "tag": "Cisco",
+        "title": "From connected factories to software-defined manufacturing: Building what’s next",
+        "takeaway": "Cisco 架构要点：Cisco and Rockwell Automation have worked together to help manufacturers modernize factory infrastructure.",
+        "source": "Cisco Data Center",
+        "published": "11-17 00:00",
+        "url": "https://blogs.cisco.com/datacenter/from-connected-factories-to-software-defined-manufacturing-building-whats-next/"
+      }
+    ]
+  },
+  "golf": {
+    "is_live": true,
+    "tours": [
+      {
+        "id": "lpga",
+        "tour_name": "LPGA",
+        "tour_zh": "女子美巡",
+        "event_name": "CME Group Tour Championship",
+        "venue": "",
+        "state": "post",
+        "state_zh": "已完赛",
+        "status_detail": "Final",
+        "leaders": [
+          {
+            "pos": "1",
+            "player": "Jeeno Thitikul",
+            "country": "Thailand",
+            "score": "-24",
+            "rounds": "-7 / -5 / -5 / -7"
+          },
+          {
+            "pos": "2",
+            "player": "Aki Iwai",
+            "country": "Japan",
+            "score": "-22",
+            "rounds": "-4 / -6 / -5 / -7"
+          },
+          {
+            "pos": "3",
+            "player": "Nelly Korda",
+            "country": "USA",
+            "score": "-20",
+            "rounds": "-4 / -5 / -7 / -4"
+          },
+          {
+            "pos": "4",
+            "player": "Pajaree Anannarukarn",
+            "country": "Thailand",
+            "score": "-19",
+            "rounds": "-2 / -6 / -2 / -9"
+          },
+          {
+            "pos": "5",
+            "player": "Yan Liu",
+            "country": "China",
+            "score": "-19",
+            "rounds": "-5 / -6 / -2 / -6"
+          },
+          {
+            "pos": "6",
+            "player": "Alison Lee",
+            "country": "USA",
+            "score": "-19",
+            "rounds": "-3 / -5 / -6 / -5"
+          }
+        ],
+        "url": "https://www.espn.com/golf/leaderboard/_/tour/lpga",
+        "is_live": true
+      },
+      {
+        "id": "eur",
+        "tour_name": "DP World Tour",
+        "tour_zh": "欧巡赛",
+        "event_name": "BMW Australian PGA Championship",
+        "venue": "",
+        "state": "post",
+        "state_zh": "已完赛",
+        "status_detail": "Final",
+        "leaders": [
+          {
+            "pos": "1",
+            "player": "Nicolai von Dellingshausen",
+            "country": "Germany",
+            "score": "-16",
+            "rounds": "-5 / -8 / -3 / E"
+          },
+          {
+            "pos": "2",
+            "player": "Nicolai Højgaard",
+            "country": "Denmark",
+            "score": "-14",
+            "rounds": "E / -4 / -3 / -7"
+          },
+          {
+            "pos": "3",
+            "player": "Haydn Barron",
+            "country": "Australia",
+            "score": "-14",
+            "rounds": "-8 / +3 / -6 / -3"
+          },
+          {
+            "pos": "4",
+            "player": "Kiradech Aphibarnrat",
+            "country": "Thailand",
+            "score": "-14",
+            "rounds": "-1 / -4 / -7 / -2"
+          },
+          {
+            "pos": "5",
+            "player": "Adam Scott",
+            "country": "Australia",
+            "score": "-13",
+            "rounds": "-1 / -1 / -7 / -4"
+          },
+          {
+            "pos": "6",
+            "player": "Daniel Hillier",
+            "country": "New Zealand",
+            "score": "-13",
+            "rounds": "-4 / -2 / -3 / -4"
+          }
+        ],
+        "url": "https://www.espn.com/golf/leaderboard/_/tour/eur",
+        "is_live": true
+      }
+    ],
+    "gear_news": [
+      {
+        "title": "Worth It Used? L.A.B. Golf OZ.1i Putter At $350",
+        "summary": "This is Worth It Used?, our used-club edition of “deal or no deal.” Each week, I take one used club at a real …",
+        "source": "MyGolfSpy",
+        "published": "11-29 19:54",
+        "url": "https://mygolfspy.com/news-opinion/worth-it-used-l-a-b-golf-oz-1i-putter-at-350/"
+      },
+      {
+        "title": "If You’re Building a Golf Simulator Right Now, These Are the Golf Simulator Deals to Know About",
+        "summary": "If you’re in the middle of a golf simulator build, a handful of the current Indoor Golf Shop discounts are wor…",
+        "source": "MyGolfSpy",
+        "published": "11-29 19:54",
+        "url": "https://mygolfspy.com/news-opinion/if-youre-building-a-golf-simulator-right-now-these-are-the-golf-simulator-deals-to-know-about/"
+      },
+      {
+        "title": "I’m Asking Santa For These Four Golf Accessories",
+        "summary": "Have you started listening to Christmas music yet? Yes? Hit the road, dude. Only kidding. I’m mere days away f…",
+        "source": "MyGolfSpy",
+        "published": "11-29 19:54",
+        "url": "https://mygolfspy.com/news-opinion/im-asking-santa-for-these-four-golf-accessories/"
+      },
+      {
+        "title": "Scratch By 50: A Proper Club Fitting",
+        "summary": "Graham Averill has turned 50 this year and he’s freaking out. Instead of buying a motorcycle or getting a tatt…",
+        "source": "MyGolfSpy",
+        "published": "11-28 19:15",
+        "url": "https://mygolfspy.com/news-opinion/scratch-by-50-a-proper-club-fitting/"
+      }
+    ]
+  },
+  "esports": {
+    "is_live": true,
+    "matches": [
+      {
+        "id": "cs2-res-1",
+        "game": "CS2",
+        "tournament": "CS2 Major · 淘汰赛八强",
+        "tier": "Major",
+        "status": "completed",
+        "time_label": "昨夜 11-29 22:00",
+        "format": "BO3",
+        "team_a": "Team Vitality",
+        "team_b": "Team Spirit",
+        "score_a": 2,
+        "score_b": 1,
+        "winner": "a",
+        "maps": "Mirage 13-9 · Nuke 10-13 · Inferno 16-14",
+        "vod_note": "决胜图加时局，ZywOo vs donk 巅峰对决强烈推荐补录像！",
+        "url": "https://www.hltv.org/results"
+      },
+      {
+        "id": "cs2-res-2",
+        "game": "CS2",
+        "tournament": "BLAST Premier · 焦点战",
+        "tier": "BLAST",
+        "status": "completed",
+        "time_label": "昨夜 11-29 19:30",
+        "format": "BO3",
+        "team_a": "NAVI",
+        "team_b": "G2 Esports",
+        "score_a": 1,
+        "score_b": 2,
+        "winner": "b",
+        "maps": "Ancient 13-11 · Dust2 8-13 · Anubis 11-13",
+        "vod_note": "图三下半场经济局翻盘，悬念拉满到第 24 回合。",
+        "url": "https://www.hltv.org/results"
+      },
+      {
+        "id": "lol-res-1",
+        "game": "LoL",
+        "tournament": "LCK Cup / 焦点德比",
+        "tier": "LCK",
+        "status": "completed",
+        "time_label": "昨夜 11-29 18:00",
+        "format": "BO3",
+        "team_a": "T1",
+        "team_b": "Gen.G",
+        "score_a": 2,
+        "score_b": 1,
+        "winner": "a",
+        "maps": "G1 T1胜(31m) · G2 GEN胜(38m) · G3 T1大龙团翻盘",
+        "vod_note": "第三局 28 分钟远古龙团战高能，建议先别看结果直接补 G3！",
+        "url": "https://lolesports.com/"
+      },
+      {
+        "id": "lol-res-2",
+        "game": "LoL",
+        "tournament": "LPL 季前焦点对决",
+        "tier": "LPL",
+        "status": "completed",
+        "time_label": "昨夜 11-29 17:00",
+        "format": "BO3",
+        "team_a": "BLG",
+        "team_b": "TES",
+        "score_a": 2,
+        "score_b": 0,
+        "winner": "a",
+        "maps": "G1 27m 速推 · G2 33m 中野联动完胜",
+        "vod_note": "前 15 分钟巢虫与小龙团节奏拉满，下路对线压制明显。",
+        "url": "https://lolesports.com/"
+      },
+      {
+        "id": "cs2-up-1",
+        "game": "CS2",
+        "tournament": "IEM / Major · 半决赛预告",
+        "tier": "IEM",
+        "status": "upcoming",
+        "time_label": "今晚 11-30 21:00 (GMT+8)",
+        "format": "BO3",
+        "team_a": "FaZe Clan",
+        "team_b": "MOUZ",
+        "score_a": null,
+        "score_b": null,
+        "winner": null,
+        "maps": "赛前 BP 关注 Nuke / Mirage 归属",
+        "vod_note": "黄金时间开打，打完球回家刚好能看图二！",
+        "url": "https://www.hltv.org/matches"
+      },
+      {
+        "id": "lol-up-1",
+        "game": "LoL",
+        "tournament": "LCK / LPL 国际前哨赛程",
+        "tier": "LCK",
+        "status": "upcoming",
+        "time_label": "明日 12-01 17:00 (GMT+8)",
+        "format": "BO3",
+        "team_a": "HLE",
+        "team_b": "DK",
+        "score_a": null,
+        "score_b": null,
+        "winner": null,
+        "maps": "新版本全局 BP（Fearless Draft）",
+        "vod_note": "全局 BP 考验英雄池深度，下班路上可听直播。",
+        "url": "https://lolesports.com/schedule"
+      }
+    ],
+    "news_ticker": [
+      {
+        "game": "CS2",
+        "title": "VINI on inexperience: \"When the time started ticking down, they got really nervous\"",
+        "source": "HLTV",
+        "published": "11-30 02:30",
+        "url": "https://www.hltv.org/news/46101/vini-on-inexperience-when-the-time-started-ticking-down-they-got-really-nervous"
+      },
+      {
+        "game": "CS2",
+        "title": "stavn: \"adamb doesn't need a lot of resources, and you can always rely on him\"",
+        "source": "HLTV",
+        "published": "11-30 01:15",
+        "url": "https://www.hltv.org/news/46092/stavn-adamb-doesnt-need-a-lot-of-resources-and-you-can-always-rely-on-him"
+      },
+      {
+        "game": "CS2",
+        "title": "On the ground at PGL Major Singapore Stage 2",
+        "source": "HLTV",
+        "published": "11-30 00:58",
+        "url": "https://www.hltv.org/news/46080/on-the-ground-at-pgl-major-singapore-stage-2"
+      },
+      {
+        "game": "CS2",
+        "title": "Short news: Week 46",
+        "source": "HLTV",
+        "published": "11-30 00:52",
+        "url": "https://www.hltv.org/news/46029/short-news-week-46"
+      }
+    ]
+  },
+  "cinema": {
+    "updated_week": "2026 第 49 周",
+    "countdown": [
+      {
+        "id": "dune-part-three",
+        "title": "沙丘 3",
+        "original_title": "Dune: Part Three",
+        "category": "科幻史诗",
+        "platform": "IMAX 院线",
+        "release_date": "2026-12-18",
+        "director_or_cast": "丹尼斯·维伦纽瓦 / 提莫西·查拉梅",
+        "status_note": "聚焦《沙丘救世主》篇章，IMAX 70mm 胶片实拍",
+        "ratings": {
+          "douban": "想看 48.2万",
+          "imdb": "待开分",
+          "rt": "待解禁"
+        },
+        "url": "https://www.imdb.com/find/?q=Dune+Part+Three",
+        "days_left": 18
+      },
+      {
+        "id": "avengers-doomsday",
+        "title": "复仇者联盟：毁灭日",
+        "original_title": "Avengers: Doomsday",
+        "category": "漫威超英",
+        "platform": "全球院线",
+        "release_date": "2026-12-18",
+        "director_or_cast": "罗素兄弟 / 小罗伯特·唐尼（毁灭博士）",
+        "status_note": "小罗伯特·唐尼回归出演毁灭博士，X战警与神奇四侠集结",
+        "ratings": {
+          "douban": "想看 61.5万",
+          "imdb": "待开分",
+          "rt": "待解禁"
+        },
+        "url": "https://www.imdb.com/find/?q=Avengers+Doomsday",
+        "days_left": 18
+      },
+      {
+        "id": "shenteng-cny-2027",
+        "title": "沈腾 2027 春节档喜剧新作",
+        "original_title": "Shen Teng CNY 2027 Comedy",
+        "category": "华语喜剧",
+        "platform": "大年初一院线",
+        "release_date": "2027-02-06",
+        "director_or_cast": "沈腾 / 开心麻花系主创",
+        "status_note": "2027 春节档合家欢头号种子，关注定档预告与预售走势",
+        "ratings": {
+          "douban": "高期待",
+          "imdb": "—",
+          "rt": "—"
+        },
+        "url": "https://movie.douban.com/",
+        "days_left": 68
+      },
+      {
+        "id": "avengers-secret-wars",
+        "title": "复仇者联盟：秘密战争",
+        "original_title": "Avengers: Secret Wars",
+        "category": "漫威超英",
+        "platform": "全球院线",
+        "release_date": "2027-12-17",
+        "director_or_cast": "罗素兄弟",
+        "status_note": "多元宇宙传奇终章，紧接《毁灭日》主线剧情",
+        "ratings": {
+          "douban": "想看 32.1万",
+          "imdb": "待开分",
+          "rt": "待解禁"
+        },
+        "url": "https://www.imdb.com/find/?q=Avengers+Secret+Wars",
+        "days_left": 382
+      },
+      {
+        "id": "the-odyssey",
+        "title": "奥德赛",
+        "original_title": "The Odyssey",
+        "category": "史诗动作",
+        "platform": "院线 / 流媒体追踪",
+        "release_date": "2026-07-17",
+        "director_or_cast": "克里斯托弗·诺兰 / 马特·达蒙 / 汤姆·霍兰德",
+        "status_note": "诺兰全 IMAX 实拍荷马史诗，关注 4K 流媒体上线与口碑走势",
+        "ratings": {
+          "douban": "8.4",
+          "imdb": "8.3",
+          "rt": "92%"
+        },
+        "url": "https://www.imdb.com/find/?q=The+Odyssey+Christopher+Nolan",
+        "days_left": -136
+      }
+    ],
+    "streaming_picks": [
+      {
+        "title": "利刃出鞘：亡者醒来",
+        "original_title": "Wake Up Dead Man: A Knives Out Mystery",
+        "platform": "Netflix",
+        "genre": "悬疑推理",
+        "tag": "高分推理",
+        "release_info": "Netflix 独家上线",
+        "ratings": {
+          "douban": "7.9",
+          "imdb": "7.7",
+          "rt": "93%"
+        },
+        "pitch": "丹尼尔·克雷格回归侦探布兰克，哥特式密室群像推理，反转密集适合周末晚间刷。",
+        "url": "https://www.netflix.com/"
+      },
+      {
+        "title": "信号 2（第二季）",
+        "original_title": "Signal Season 2",
+        "platform": "Disney+",
+        "genre": "热门韩剧",
+        "tag": "悬疑神剧",
+        "release_info": "每周更新 · 刑侦悬疑",
+        "ratings": {
+          "douban": "8.8",
+          "imdb": "8.6",
+          "rt": "95%"
+        },
+        "pitch": "金恩熙编剧原班人马十年回归，跨时空对讲机再度接通，高能悬案节奏拉满。",
+        "url": "https://www.disneyplus.com/"
+      },
+      {
+        "title": "杀人者的购物中心 2",
+        "original_title": "A Shop for Killers S2",
+        "platform": "Disney+",
+        "genre": "热门韩剧",
+        "tag": "硬核动作悬疑",
+        "release_info": "Disney+ 原创 · 本周上新",
+        "ratings": {
+          "douban": "8.1",
+          "imdb": "8.0",
+          "rt": "90%"
+        },
+        "pitch": "李栋旭回归，倒叙拼图叙事搭配干脆利落的战术动作戏，单集 45 分钟不拖沓。",
+        "url": "https://www.disneyplus.com/"
+      },
+      {
+        "title": "黑鸽（第二季）",
+        "original_title": "Black Doves S2",
+        "platform": "Netflix",
+        "genre": "悬疑推理",
+        "tag": "谍战惊悚",
+        "release_info": "Netflix 全集放出",
+        "ratings": {
+          "douban": "7.8",
+          "imdb": "7.6",
+          "rt": "91%"
+        },
+        "pitch": "凯拉·奈特莉与本·卫肖搭档，冷峻伦敦暗战风格，悬念钩子精准。",
+        "url": "https://www.netflix.com/"
+      },
+      {
+        "title": "恶缘",
+        "original_title": "Karma",
+        "platform": "Netflix",
+        "genre": "热门韩剧",
+        "tag": "犯罪悬疑",
+        "release_info": "Netflix 迷你剧 · 6 集完结",
+        "ratings": {
+          "douban": "8.0",
+          "imdb": "7.8",
+          "rt": "89%"
+        },
+        "pitch": "朴海秀、申敏儿主演，六条人物命运线环环相扣，黑色幽默与冷酷反转兼具。",
+        "url": "https://www.netflix.com/"
+      },
+      {
+        "title": "星期四谋杀俱乐部",
+        "original_title": "The Thursday Murder Club",
+        "platform": "Netflix",
+        "genre": "悬疑推理",
+        "tag": "英式推理",
+        "release_info": "Netflix 电影 · 轻松烧脑",
+        "ratings": {
+          "douban": "7.5",
+          "imdb": "7.3",
+          "rt": "86%"
+        },
+        "pitch": "海伦·米伦与皮尔斯·布鲁斯南领衔，退休老侦探团破解连环冷案，幽默好下饭。",
+        "url": "https://www.netflix.com/"
+      }
+    ]
+  }
+}

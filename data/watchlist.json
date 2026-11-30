@@ -1,0 +1,176 @@
+{
+  "cinema_countdown": [
+    {
+      "id": "dune-part-three",
+      "title": "沙丘 3",
+      "original_title": "Dune: Part Three",
+      "category": "科幻史诗",
+      "platform": "IMAX 院线",
+      "release_date": "2026-12-18",
+      "director_or_cast": "丹尼斯·维伦纽瓦 / 提莫西·查拉梅",
+      "status_note": "聚焦《沙丘救世主》篇章，IMAX 70mm 胶片实拍",
+      "ratings": {
+        "douban": "想看 48.2万",
+        "imdb": "待开分",
+        "rt": "待解禁"
+      },
+      "url": "https://www.imdb.com/find/?q=Dune+Part+Three"
+    },
+    {
+      "id": "avengers-doomsday",
+      "title": "复仇者联盟：毁灭日",
+      "original_title": "Avengers: Doomsday",
+      "category": "漫威超英",
+      "platform": "全球院线",
+      "release_date": "2026-12-18",
+      "director_or_cast": "罗素兄弟 / 小罗伯特·唐尼（毁灭博士）",
+      "status_note": "小罗伯特·唐尼回归出演毁灭博士，X战警与神奇四侠集结",
+      "ratings": {
+        "douban": "想看 61.5万",
+        "imdb": "待开分",
+        "rt": "待解禁"
+      },
+      "url": "https://www.imdb.com/find/?q=Avengers+Doomsday"
+    },
+    {
+      "id": "shenteng-cny-2027",
+      "title": "沈腾 2027 春节档喜剧新作",
+      "original_title": "Shen Teng CNY 2027 Comedy",
+      "category": "华语喜剧",
+      "platform": "大年初一院线",
+      "release_date": "2027-02-06",
+      "director_or_cast": "沈腾 / 开心麻花系主创",
+      "status_note": "2027 春节档合家欢头号种子，关注定档预告与预售走势",
+      "ratings": {
+        "douban": "高期待",
+        "imdb": "—",
+        "rt": "—"
+      },
+      "url": "https://movie.douban.com/"
+    },
+    {
+      "id": "the-odyssey",
+      "title": "奥德赛",
+      "original_title": "The Odyssey",
+      "category": "史诗动作",
+      "platform": "院线 / 流媒体追踪",
+      "release_date": "2026-07-17",
+      "director_or_cast": "克里斯托弗·诺兰 / 马特·达蒙 / 汤姆·霍兰德",
+      "status_note": "诺兰全 IMAX 实拍荷马史诗，关注 4K 流媒体上线与口碑走势",
+      "ratings": {
+        "douban": "8.4",
+        "imdb": "8.3",
+        "rt": "92%"
+      },
+      "url": "https://www.imdb.com/find/?q=The+Odyssey+Christopher+Nolan"
+    },
+    {
+      "id": "avengers-secret-wars",
+      "title": "复仇者联盟：秘密战争",
+      "original_title": "Avengers: Secret Wars",
+      "category": "漫威超英",
+      "platform": "全球院线",
+      "release_date": "2027-12-17",
+      "director_or_cast": "罗素兄弟",
+      "status_note": "多元宇宙传奇终章，紧接《毁灭日》主线剧情",
+      "ratings": {
+        "douban": "想看 32.1万",
+        "imdb": "待开分",
+        "rt": "待解禁"
+      },
+      "url": "https://www.imdb.com/find/?q=Avengers+Secret+Wars"
+    }
+  ],
+  "streaming_picks": [
+    {
+      "title": "利刃出鞘：亡者醒来",
+      "original_title": "Wake Up Dead Man: A Knives Out Mystery",
+      "platform": "Netflix",
+      "genre": "悬疑推理",
+      "tag": "高分推理",
+      "release_info": "Netflix 独家上线",
+      "ratings": {
+        "douban": "7.9",
+        "imdb": "7.7",
+        "rt": "93%"
+      },
+      "pitch": "丹尼尔·克雷格回归侦探布兰克，哥特式密室群像推理，反转密集适合周末晚间刷。",
+      "url": "https://www.netflix.com/"
+    },
+    {
+      "title": "信号 2（第二季）",
+      "original_title": "Signal Season 2",
+      "platform": "Disney+",
+      "genre": "热门韩剧",
+      "tag": "悬疑神剧",
+      "release_info": "每周更新 · 刑侦悬疑",
+      "ratings": {
+        "douban": "8.8",
+        "imdb": "8.6",
+        "rt": "95%"
+      },
+      "pitch": "金恩熙编剧原班人马十年回归，跨时空对讲机再度接通，高能悬案节奏拉满。",
+      "url": "https://www.disneyplus.com/"
+    },
+    {
+      "title": "杀人者的购物中心 2",
+      "original_title": "A Shop for Killers S2",
+      "platform": "Disney+",
+      "genre": "热门韩剧",
+      "tag": "硬核动作悬疑",
+      "release_info": "Disney+ 原创 · 本周上新",
+      "ratings": {
+        "douban": "8.1",
+        "imdb": "8.0",
+        "rt": "90%"
+      },
+      "pitch": "李栋旭回归，倒叙拼图叙事搭配干脆利落的战术动作戏，单集 45 分钟不拖沓。",
+      "url": "https://www.disneyplus.com/"
+    },
+    {
+      "title": "黑鸽（第二季）",
+      "original_title": "Black Doves S2",
+      "platform": "Netflix",
+      "genre": "悬疑推理",
+      "tag": "谍战惊悚",
+      "release_info": "Netflix 全集放出",
+      "ratings": {
+        "douban": "7.8",
+        "imdb": "7.6",
+        "rt": "91%"
+      },
+      "pitch": "凯拉·奈特莉与本·卫肖搭档，冷峻伦敦暗战风格，悬念钩子精准。",
+      "url": "https://www.netflix.com/"
+    },
+    {
+      "title": "恶缘",
+      "original_title": "Karma",
+      "platform": "Netflix",
+      "genre": "热门韩剧",
+      "tag": "犯罪悬疑",
+      "release_info": "Netflix 迷你剧 · 6 集完结",
+      "ratings": {
+        "douban": "8.0",
+        "imdb": "7.8",
+        "rt": "89%"
+      },
+      "pitch": "朴海秀、申敏儿主演，六条人物命运线环环相扣，黑色幽默与冷酷反转兼具。",
+      "url": "https://www.netflix.com/"
+    },
+    {
+      "title": "星期四谋杀俱乐部",
+      "original_title": "The Thursday Murder Club",
+      "platform": "Netflix",
+      "genre": "悬疑推理",
+      "tag": "英式推理",
+      "release_info": "Netflix 电影 · 轻松烧脑",
+      "ratings": {
+        "douban": "7.5",
+        "imdb": "7.3",
+        "rt": "86%"
+      },
+      "pitch": "海伦·米伦与皮尔斯·布鲁斯南领衔，退休老侦探团破解连环冷案，幽默好下饭。",
+      "url": "https://www.netflix.com/"
+    }
+  ]
+}
