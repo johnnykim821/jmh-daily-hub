@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "JMH Daily Hub",
-    "edition_date": "2026-11-30",
-    "edition_label": "2026 年 11 月 30 日 · 周一",
-    "generated_at": "2026-11-30 15:16:08 GMT+8",
+    "edition_date": "2026-12-01",
+    "edition_label": "2026 年 12 月 01 日 · 周二",
+    "generated_at": "2026-12-01 19:00:51 GMT+8",
     "timezone": "Asia/Kuala_Lumpur (GMT+8)",
     "estimated_read_minutes": 5
   },
@@ -14,36 +14,36 @@
       "lon": 101.6917
     },
     "is_live": true,
-    "updated_at": "15:16 GMT+8",
+    "updated_at": "19:00 GMT+8",
     "current": {
-      "temp": 26.5,
-      "feels_like": 32.4,
-      "humidity": 89,
-      "wind_kmh": 3.3,
-      "desc": "持续细雨",
-      "icon": "rain",
-      "temp_min": 24,
-      "temp_max": 27,
-      "uv_max": 4.3,
+      "temp": 26.2,
+      "feels_like": 32.3,
+      "humidity": 93,
+      "wind_kmh": 3.6,
+      "desc": "毛毛细雨",
+      "icon": "drizzle",
+      "temp_min": 25,
+      "temp_max": 31,
+      "uv_max": 7.9,
       "sunrise": "07:03",
-      "sunset": "19:00"
+      "sunset": "19:01"
     },
     "storm_alert": {
       "level": "high",
       "label": "午后雷暴高发",
-      "detail": "13:00–18:00 最高降雨概率 96%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
+      "detail": "13:00–18:00 最高降雨概率 100%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
     },
     "range_verdict": {
       "status": "stop",
       "badge": "红灯 · 避雷歇脚",
       "headline": "今晚不建议去打 150 颗球",
-      "reason": "18:00–21:00 降雨/雷暴概率高达 73%（峰值 0.3mm），球场易拉雷暴警报，建议在家练推杆垫。"
+      "reason": "18:00–21:00 降雨/雷暴概率高达 100%（峰值 0.2mm），球场易拉雷暴警报，建议在家练推杆垫。"
     },
     "saturday_tee": {
       "date": "2026-12-05",
       "label": "周六早场 (12-05)",
       "temp_range": "24°–32°C",
-      "rain_prob": 18,
+      "rain_prob": 22,
       "verdict": "早场窗口极佳！建议抢 07:30 前第一波开球",
       "status": "go"
     },
@@ -51,48 +51,48 @@
       {
         "hour": "06:00",
         "temp": 25,
-        "rain_prob": 50,
+        "rain_prob": 46,
         "precip_mm": 0.0,
-        "code": 3,
-        "desc": "多云阴天",
-        "icon": "cloud",
+        "code": 1,
+        "desc": "大部晴朗",
+        "icon": "sun",
         "is_evening_range": false
       },
       {
         "hour": "09:00",
-        "temp": 26,
-        "rain_prob": 75,
-        "precip_mm": 0.0,
-        "code": 3,
-        "desc": "多云阴天",
-        "icon": "cloud",
+        "temp": 27,
+        "rain_prob": 44,
+        "precip_mm": 0.1,
+        "code": 51,
+        "desc": "毛毛细雨",
+        "icon": "drizzle",
         "is_evening_range": false
       },
       {
         "hour": "12:00",
-        "temp": 26,
-        "rain_prob": 89,
-        "precip_mm": 1.1,
-        "code": 55,
-        "desc": "持续细雨",
-        "icon": "rain",
+        "temp": 30,
+        "rain_prob": 40,
+        "precip_mm": 0.2,
+        "code": 51,
+        "desc": "毛毛细雨",
+        "icon": "drizzle",
         "is_evening_range": false
       },
       {
         "hour": "15:00",
         "temp": 27,
-        "rain_prob": 96,
-        "precip_mm": 1.3,
-        "code": 80,
-        "desc": "分散阵雨",
-        "icon": "rain",
+        "rain_prob": 85,
+        "precip_mm": 12.5,
+        "code": 95,
+        "desc": "雷阵雨",
+        "icon": "storm",
         "is_evening_range": false
       },
       {
         "hour": "18:00",
         "temp": 26,
-        "rain_prob": 73,
-        "precip_mm": 0.1,
+        "rain_prob": 100,
+        "precip_mm": 0.2,
         "code": 51,
         "desc": "毛毛细雨",
         "icon": "drizzle",
@@ -100,9 +100,9 @@
       },
       {
         "hour": "21:00",
-        "temp": 25,
-        "rain_prob": 33,
-        "precip_mm": 0.2,
+        "temp": 26,
+        "rain_prob": 82,
+        "precip_mm": 0.1,
         "code": 51,
         "desc": "毛毛细雨",
         "icon": "drizzle",
@@ -111,8 +111,8 @@
       {
         "hour": "23:00",
         "temp": 25,
-        "rain_prob": 18,
-        "precip_mm": 0.6,
+        "rain_prob": 51,
+        "precip_mm": 0.7,
         "code": 53,
         "desc": "小雨",
         "icon": "drizzle",
@@ -128,21 +128,21 @@
         "id": "work-01",
         "rank": "01",
         "tag": "Cisco",
-        "title": "From purchase to production: Automate full-stack deployment with Cisco",
-        "takeaway": "Cisco 架构要点：A validated design proves the architecture works, but deploying it can still take weeks.",
-        "source": "Cisco Data Center",
-        "published": "11-17 17:50",
-        "url": "https://blogs.cisco.com/datacenter/from-purchase-to-production-automate-full-stack-deployment-with-cisco/"
+        "title": "Cisco and Anthropic secure Claude Cowork with AI Defense",
+        "takeaway": "Cisco 架构要点：AI agents are no longer just for developers.",
+        "source": "Cisco Blog",
+        "published": "12-01 08:22",
+        "url": "https://blogs.cisco.com/ai/cisco-and-anthropic-secure-claude-cowork-with-ai-defense"
       },
       {
         "id": "work-02",
         "rank": "02",
         "tag": "NVIDIA 网络",
-        "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
-        "takeaway": "AI 互连要点：The elves don’t have to be the only ones busy in the workshop this holiday season.",
+        "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+        "takeaway": "AI 互连要点：NVIDIA and U.S.",
         "source": "NVIDIA Blog",
-        "published": "11-24 01:00",
-        "url": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/"
+        "published": "12-01 18:00",
+        "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
       },
       {
         "id": "work-03",
@@ -158,27 +158,83 @@
         "id": "work-04",
         "rank": "04",
         "tag": "AI 前沿",
-        "title": "ASUS Turbo Radeon AI PRO R9700 Review",
-        "takeaway": "模型/工程要点：Today we are taking a look at ASUS's high-end Radeon AI inference card for workstations, the Turbo Radeon AI Pro R9700.",
-        "source": "ServeTheHome",
-        "published": "11-25 00:00",
-        "url": "https://www.servethehome.com/asus-turbo-radeon-pro-ai-r9700-review/"
+        "title": "Cybersecurity Awareness Month: Video Recap",
+        "takeaway": "模型/工程要点：Three security incidents hit in one week as AI sped up both attack and defense.",
+        "source": "Cisco Blog",
+        "published": "11-24 00:13",
+        "url": "https://blogs.cisco.com/cisco-devnet/cybersecurity-awareness-month-video-recap"
       },
       {
         "id": "work-05",
         "rank": "05",
         "tag": "Cisco",
-        "title": "From connected factories to software-defined manufacturing: Building what’s next",
-        "takeaway": "Cisco 架构要点：Cisco and Rockwell Automation have worked together to help manufacturers modernize factory infrastructure.",
+        "title": "From purchase to production: Automate full-stack deployment with Cisco",
+        "takeaway": "Cisco 架构要点：A validated design proves the architecture works, but deploying it can still take weeks.",
         "source": "Cisco Data Center",
-        "published": "11-17 00:00",
-        "url": "https://blogs.cisco.com/datacenter/from-connected-factories-to-software-defined-manufacturing-building-whats-next/"
+        "published": "11-17 17:50",
+        "url": "https://blogs.cisco.com/datacenter/from-purchase-to-production-automate-full-stack-deployment-with-cisco/"
       }
     ]
   },
   "golf": {
     "is_live": true,
     "tours": [
+      {
+        "id": "pga",
+        "tour_name": "PGA Tour",
+        "tour_zh": "美巡赛",
+        "event_name": "Hero World Challenge",
+        "venue": "",
+        "state": "pre",
+        "state_zh": "即将开赛",
+        "status_detail": "Scheduled",
+        "leaders": [
+          {
+            "pos": "1",
+            "player": "Si Woo Kim",
+            "country": "South Korea",
+            "score": "E",
+            "rounds": "Scheduled"
+          },
+          {
+            "pos": "2",
+            "player": "Akshay Bhatia",
+            "country": "USA",
+            "score": "E",
+            "rounds": "Scheduled"
+          },
+          {
+            "pos": "3",
+            "player": "Michael Brennan",
+            "country": "USA",
+            "score": "E",
+            "rounds": "Scheduled"
+          },
+          {
+            "pos": "4",
+            "player": "Ryan Gerard",
+            "country": "USA",
+            "score": "E",
+            "rounds": "Scheduled"
+          },
+          {
+            "pos": "5",
+            "player": "Sepp Straka",
+            "country": "Austria",
+            "score": "E",
+            "rounds": "Scheduled"
+          },
+          {
+            "pos": "6",
+            "player": "Robert MacIntyre",
+            "country": "Scotland",
+            "score": "E",
+            "rounds": "Scheduled"
+          }
+        ],
+        "url": "https://www.espn.com/golf/leaderboard/_/tour/pga",
+        "is_live": true
+      },
       {
         "id": "lpga",
         "tour_name": "LPGA",
@@ -294,32 +350,32 @@
     ],
     "gear_news": [
       {
-        "title": "Worth It Used? L.A.B. Golf OZ.1i Putter At $350",
-        "summary": "This is Worth It Used?, our used-club edition of “deal or no deal.” Each week, I take one used club at a real …",
+        "title": "Callaway Goes All-In On 3D Printing With Six New Quantum 2 Drivers",
+        "summary": "Nirvana is the one to watch. The post Callaway Goes All-In On 3D Printing With Six New Quantum 2 Drivers appea…",
         "source": "MyGolfSpy",
-        "published": "11-29 19:54",
-        "url": "https://mygolfspy.com/news-opinion/worth-it-used-l-a-b-golf-oz-1i-putter-at-350/"
+        "published": "11-30 22:18",
+        "url": "https://mygolfspy.com/news-opinion/callaway-goes-all-in-on-3d-printing-with-six-new-quantum-2-drivers/"
       },
       {
-        "title": "If You’re Building a Golf Simulator Right Now, These Are the Golf Simulator Deals to Know About",
-        "summary": "If you’re in the middle of a golf simulator build, a handful of the current Indoor Golf Shop discounts are wor…",
+        "title": "COBRA’s SVT Driver Has A 3D-Printed Face. Here’s What We Know So Far",
+        "summary": "3D printing’s not going away, folks. The post COBRA’s SVT Driver Has A 3D-Printed Face. Here’s What We Know So…",
         "source": "MyGolfSpy",
-        "published": "11-29 19:54",
-        "url": "https://mygolfspy.com/news-opinion/if-youre-building-a-golf-simulator-right-now-these-are-the-golf-simulator-deals-to-know-about/"
+        "published": "11-30 21:00",
+        "url": "https://mygolfspy.com/news-opinion/cobras-svt-driver-has-a-3d-printed-face-heres-what-we-know-so-far/"
       },
       {
-        "title": "I’m Asking Santa For These Four Golf Accessories",
-        "summary": "Have you started listening to Christmas music yet? Yes? Hit the road, dude. Only kidding. I’m mere days away f…",
+        "title": "Avoda’s 412VB Irons Are Built For Everyone Bryson Isn’t",
+        "summary": "A new design, some intriguing features. The post Avoda’s 412VB Irons Are Built For Everyone Bryson Isn’t appea…",
         "source": "MyGolfSpy",
-        "published": "11-29 19:54",
-        "url": "https://mygolfspy.com/news-opinion/im-asking-santa-for-these-four-golf-accessories/"
+        "published": "11-30 20:05",
+        "url": "https://mygolfspy.com/news-opinion/avodas-412vb-irons-are-built-bor-everyone-bryson-isnt/"
       },
       {
-        "title": "Scratch By 50: A Proper Club Fitting",
-        "summary": "Graham Averill has turned 50 this year and he’s freaking out. Instead of buying a motorcycle or getting a tatt…",
+        "title": "The Top 5 Golf Ball Brands of 2026 According To MyGolfSpy Readers",
+        "summary": "Titleist is the most popular golf ball brand among our survey respondents by a wide margin but the race behind…",
         "source": "MyGolfSpy",
-        "published": "11-28 19:15",
-        "url": "https://mygolfspy.com/news-opinion/scratch-by-50-a-proper-club-fitting/"
+        "published": "11-30 20:04",
+        "url": "https://mygolfspy.com/news-opinion/the-top-5-golf-ball-brands-of-2026-according-to-mygolfspy-readers/"
       }
     ]
   },
@@ -332,7 +388,7 @@
         "tournament": "CS2 Major · 淘汰赛八强",
         "tier": "Major",
         "status": "completed",
-        "time_label": "昨夜 11-29 22:00",
+        "time_label": "昨夜 11-30 22:00",
         "format": "BO3",
         "team_a": "Team Vitality",
         "team_b": "Team Spirit",
@@ -349,7 +405,7 @@
         "tournament": "BLAST Premier · 焦点战",
         "tier": "BLAST",
         "status": "completed",
-        "time_label": "昨夜 11-29 19:30",
+        "time_label": "昨夜 11-30 19:30",
         "format": "BO3",
         "team_a": "NAVI",
         "team_b": "G2 Esports",
@@ -366,7 +422,7 @@
         "tournament": "LCK Cup / 焦点德比",
         "tier": "LCK",
         "status": "completed",
-        "time_label": "昨夜 11-29 18:00",
+        "time_label": "昨夜 11-30 18:00",
         "format": "BO3",
         "team_a": "T1",
         "team_b": "Gen.G",
@@ -383,7 +439,7 @@
         "tournament": "LPL 季前焦点对决",
         "tier": "LPL",
         "status": "completed",
-        "time_label": "昨夜 11-29 17:00",
+        "time_label": "昨夜 11-30 17:00",
         "format": "BO3",
         "team_a": "BLG",
         "team_b": "TES",
@@ -400,7 +456,7 @@
         "tournament": "IEM / Major · 半决赛预告",
         "tier": "IEM",
         "status": "upcoming",
-        "time_label": "今晚 11-30 21:00 (GMT+8)",
+        "time_label": "今晚 12-01 21:00 (GMT+8)",
         "format": "BO3",
         "team_a": "FaZe Clan",
         "team_b": "MOUZ",
@@ -417,7 +473,7 @@
         "tournament": "LCK / LPL 国际前哨赛程",
         "tier": "LCK",
         "status": "upcoming",
-        "time_label": "明日 12-01 17:00 (GMT+8)",
+        "time_label": "明日 12-02 17:00 (GMT+8)",
         "format": "BO3",
         "team_a": "HLE",
         "team_b": "DK",
@@ -432,31 +488,31 @@
     "news_ticker": [
       {
         "game": "CS2",
-        "title": "VINI on inexperience: \"When the time started ticking down, they got really nervous\"",
+        "title": "Short news: Week 47",
         "source": "HLTV",
-        "published": "11-30 02:30",
-        "url": "https://www.hltv.org/news/46101/vini-on-inexperience-when-the-time-started-ticking-down-they-got-really-nervous"
+        "published": "12-01 18:20",
+        "url": "https://www.hltv.org/news/46117/short-news-week-47"
       },
       {
         "game": "CS2",
-        "title": "stavn: \"adamb doesn't need a lot of resources, and you can always rely on him\"",
+        "title": "Sources: OG set to release team",
         "source": "HLTV",
-        "published": "11-30 01:15",
-        "url": "https://www.hltv.org/news/46092/stavn-adamb-doesnt-need-a-lot-of-resources-and-you-can-always-rely-on-him"
+        "published": "12-01 17:55",
+        "url": "https://www.hltv.org/news/46122/sources-og-set-to-release-team"
       },
       {
         "game": "CS2",
-        "title": "On the ground at PGL Major Singapore Stage 2",
+        "title": "Nemiga come back from 0-7 to secure Stage 3 spot over MIBR",
         "source": "HLTV",
-        "published": "11-30 00:58",
-        "url": "https://www.hltv.org/news/46080/on-the-ground-at-pgl-major-singapore-stage-2"
+        "published": "12-01 16:15",
+        "url": "https://www.hltv.org/news/46120/nemiga-come-back-from-0-7-to-secure-stage-3-spot-over-mibr"
       },
       {
         "game": "CS2",
-        "title": "Short news: Week 46",
+        "title": "sjuush: \"We always felt like we had the level of the tier-one teams\"",
         "source": "HLTV",
-        "published": "11-30 00:52",
-        "url": "https://www.hltv.org/news/46029/short-news-week-46"
+        "published": "12-01 06:06",
+        "url": "https://www.hltv.org/news/46115/sjuush-we-always-felt-like-we-had-the-level-of-the-tier-one-teams"
       }
     ]
   },
@@ -478,7 +534,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Dune+Part+Three",
-        "days_left": 18
+        "days_left": 17
       },
       {
         "id": "avengers-doomsday",
@@ -495,7 +551,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Doomsday",
-        "days_left": 18
+        "days_left": 17
       },
       {
         "id": "shenteng-cny-2027",
@@ -512,7 +568,7 @@
           "rt": "—"
         },
         "url": "https://movie.douban.com/",
-        "days_left": 68
+        "days_left": 67
       },
       {
         "id": "avengers-secret-wars",
@@ -529,7 +585,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Secret+Wars",
-        "days_left": 382
+        "days_left": 381
       },
       {
         "id": "the-odyssey",
@@ -546,7 +602,7 @@
           "rt": "92%"
         },
         "url": "https://www.imdb.com/find/?q=The+Odyssey+Christopher+Nolan",
-        "days_left": -136
+        "days_left": -137
       }
     ],
     "streaming_picks": [
