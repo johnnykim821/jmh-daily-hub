@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "JMH Daily Hub",
-    "edition_date": "2026-12-03",
-    "edition_label": "2026 年 12 月 03 日 · 周四",
-    "generated_at": "2026-12-03 01:41:07 GMT+8",
+    "edition_date": "2026-12-04",
+    "edition_label": "2026 年 12 月 04 日 · 周五",
+    "generated_at": "2026-12-04 05:40:04 GMT+8",
     "timezone": "Asia/Kuala_Lumpur (GMT+8)",
     "estimated_read_minutes": 5
   },
@@ -14,48 +14,48 @@
       "lon": 101.6917
     },
     "is_live": true,
-    "updated_at": "01:41 GMT+8",
+    "updated_at": "05:40 GMT+8",
     "current": {
-      "temp": 25.9,
-      "feels_like": 32.6,
-      "humidity": 96,
-      "wind_kmh": 1.1,
-      "desc": "大部晴朗",
-      "icon": "sun",
-      "temp_min": 25,
+      "temp": 24.7,
+      "feels_like": 29.6,
+      "humidity": 94,
+      "wind_kmh": 6.7,
+      "desc": "毛毛细雨",
+      "icon": "drizzle",
+      "temp_min": 24,
       "temp_max": 32,
-      "uv_max": 7.7,
+      "uv_max": 7.9,
       "sunrise": "07:04",
-      "sunset": "19:01"
+      "sunset": "19:02"
     },
     "storm_alert": {
       "level": "high",
       "label": "午后雷暴高发",
-      "detail": "13:00–18:00 最高降雨概率 99%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
+      "detail": "13:00–18:00 最高降雨概率 100%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
     },
     "range_verdict": {
       "status": "stop",
       "badge": "红灯 · 避雷歇脚",
       "headline": "今晚不建议去打 150 颗球",
-      "reason": "18:00–21:00 降雨/雷暴概率高达 100%（峰值 0.6mm），球场易拉雷暴警报，建议在家练推杆垫。"
+      "reason": "18:00–21:00 降雨/雷暴概率高达 100%（峰值 2.2mm），球场易拉雷暴警报，建议在家练推杆垫。"
     },
     "saturday_tee": {
       "date": "2026-12-05",
       "label": "周六早场 (12-05)",
-      "temp_range": "24°–31°C",
-      "rain_prob": 17,
+      "temp_range": "24°–32°C",
+      "rain_prob": 16,
       "verdict": "早场窗口极佳！建议抢 07:30 前第一波开球",
       "status": "go"
     },
     "hourly_slots": [
       {
         "hour": "06:00",
-        "temp": 25,
-        "rain_prob": 11,
-        "precip_mm": 0.0,
-        "code": 2,
-        "desc": "局部多云",
-        "icon": "partly-cloudy",
+        "temp": 24,
+        "rain_prob": 3,
+        "precip_mm": 0.1,
+        "code": 51,
+        "desc": "毛毛细雨",
+        "icon": "drizzle",
         "is_evening_range": false
       },
       {
@@ -63,46 +63,46 @@
         "temp": 26,
         "rain_prob": 0,
         "precip_mm": 0.0,
-        "code": 2,
-        "desc": "局部多云",
-        "icon": "partly-cloudy",
+        "code": 3,
+        "desc": "多云阴天",
+        "icon": "cloud",
         "is_evening_range": false
       },
       {
         "hour": "12:00",
         "temp": 31,
-        "rain_prob": 22,
+        "rain_prob": 15,
         "precip_mm": 0.0,
-        "code": 0,
-        "desc": "晴朗无云",
+        "code": 1,
+        "desc": "大部晴朗",
         "icon": "sun",
         "is_evening_range": false
       },
       {
         "hour": "15:00",
-        "temp": 30,
-        "rain_prob": 85,
-        "precip_mm": 0.4,
-        "code": 51,
-        "desc": "毛毛细雨",
-        "icon": "drizzle",
+        "temp": 29,
+        "rain_prob": 75,
+        "precip_mm": 2.0,
+        "code": 80,
+        "desc": "分散阵雨",
+        "icon": "rain",
         "is_evening_range": false
       },
       {
         "hour": "18:00",
-        "temp": 27,
-        "rain_prob": 99,
-        "precip_mm": 0.6,
-        "code": 53,
-        "desc": "小雨",
-        "icon": "drizzle",
+        "temp": 28,
+        "rain_prob": 100,
+        "precip_mm": 2.2,
+        "code": 80,
+        "desc": "分散阵雨",
+        "icon": "rain",
         "is_evening_range": true
       },
       {
         "hour": "21:00",
         "temp": 25,
-        "rain_prob": 83,
-        "precip_mm": 0.2,
+        "rain_prob": 71,
+        "precip_mm": 0.4,
         "code": 51,
         "desc": "毛毛细雨",
         "icon": "drizzle",
@@ -111,7 +111,7 @@
       {
         "hour": "23:00",
         "temp": 25,
-        "rain_prob": 51,
+        "rain_prob": 43,
         "precip_mm": 0.0,
         "code": 1,
         "desc": "大部晴朗",
@@ -128,31 +128,31 @@
         "id": "work-01",
         "rank": "01",
         "tag": "Cisco",
-        "title": "Bringing enterprise AI to private data with Cisco and H2O.ai",
-        "takeaway": "Cisco 架构要点：Cisco and H2O.ai are partnering to help organizations build AI applications around enterprise data with Cisco Secure AI Factory…",
-        "source": "Cisco Data Center",
-        "published": "12-02 00:00",
-        "url": "https://blogs.cisco.com/datacenter/bringing-enterprise-ai-to-private-data-with-cisco-and-h2o-ai/"
+        "title": "How global organizations are using Cisco to make their infrastructure AI-ready",
+        "takeaway": "Cisco 架构要点：The data center is no longer a single place.",
+        "source": "Cisco Blog",
+        "published": "12-04 03:00",
+        "url": "https://blogs.cisco.com/insidervoices/how-global-organizations-are-using-cisco-to-make-their-infrastructure-ai-ready"
       },
       {
         "id": "work-02",
         "rank": "02",
         "tag": "NVIDIA 网络",
-        "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-        "takeaway": "AI 互连要点：Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now…",
-        "source": "NVIDIA Blog",
-        "published": "12-02 02:00",
-        "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+        "title": "NVIDIA Kyber Galaxy is bringing Vera Rubin NVL72 to Space",
+        "takeaway": "AI 互连要点：This week, NVIDIA showed its purpose-built Vera Rubin NVL72 for space applications, the in what it calls the NVIDIA Kyber Galaxy…",
+        "source": "ServeTheHome",
+        "published": "12-03 11:23",
+        "url": "https://www.servethehome.com/nvidia-kyber-galaxy-is-bringing-vera-rubin-nvl72-to-space/"
       },
       {
         "id": "work-03",
         "rank": "03",
         "tag": "AI DC",
-        "title": "NextSilicon Arbel RISC-V CPU Shown at SC26",
-        "takeaway": "数据中心要点：At SC26 we saw the NextSilicon Arbel test chip.",
-        "source": "ServeTheHome",
-        "published": "11-29 04:52",
-        "url": "https://www.servethehome.com/nextsilicon-arbel-risc-v-cpu-shown-at-sc26/"
+        "title": "Australia's Queensland delays assessment of proposed 1.4GW Anthropic data center following local pushback",
+        "takeaway": "数据中心要点：State plans to tighten data center approval process",
+        "source": "Data Center Dynamics",
+        "published": "12-04 00:20",
+        "url": "https://www.datacenterdynamics.com/en/news/australias-queensland-delays-assessment-of-proposed-14gw-anthropic-data-center-following-local-pushback/"
       },
       {
         "id": "work-04",
@@ -167,12 +167,12 @@
       {
         "id": "work-05",
         "rank": "05",
-        "tag": "NVIDIA 网络",
-        "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
-        "takeaway": "AI 互连要点：NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C.",
-        "source": "NVIDIA Blog",
-        "published": "12-02 06:12",
-        "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
+        "tag": "Cisco",
+        "title": "Bringing enterprise AI to private data with Cisco and H2O.ai",
+        "takeaway": "Cisco 架构要点：Cisco and H2O.ai are partnering to help organizations build AI applications around enterprise data with Cisco Secure AI Factory…",
+        "source": "Cisco Data Center",
+        "published": "12-02 00:00",
+        "url": "https://blogs.cisco.com/datacenter/bringing-enterprise-ai-to-private-data-with-cisco-and-h2o-ai/"
       }
     ]
   },
@@ -185,51 +185,51 @@
         "tour_zh": "美巡赛",
         "event_name": "Hero World Challenge",
         "venue": "",
-        "state": "pre",
-        "state_zh": "即将开赛",
-        "status_detail": "Scheduled",
+        "state": "in",
+        "state_zh": "激战中",
+        "status_detail": "In Progress",
         "leaders": [
           {
             "pos": "1",
-            "player": "Si Woo Kim",
-            "country": "South Korea",
-            "score": "E",
-            "rounds": "Scheduled"
+            "player": "Matt Fitzpatrick",
+            "country": "England",
+            "score": "-7",
+            "rounds": "-7"
           },
           {
             "pos": "2",
-            "player": "Akshay Bhatia",
+            "player": "Xander Schauffele",
             "country": "USA",
-            "score": "E",
-            "rounds": "Scheduled"
+            "score": "-6",
+            "rounds": "-6"
           },
           {
             "pos": "3",
-            "player": "Michael Brennan",
+            "player": "Sam Burns",
             "country": "USA",
-            "score": "E",
-            "rounds": "Scheduled"
+            "score": "-5",
+            "rounds": "-5"
           },
           {
             "pos": "4",
-            "player": "Ryan Gerard",
+            "player": "Scottie Scheffler",
             "country": "USA",
-            "score": "E",
-            "rounds": "Scheduled"
+            "score": "-5",
+            "rounds": "-5"
           },
           {
             "pos": "5",
-            "player": "Sepp Straka",
-            "country": "Austria",
-            "score": "E",
-            "rounds": "Scheduled"
+            "player": "Michael Brennan",
+            "country": "USA",
+            "score": "-4",
+            "rounds": "-4"
           },
           {
             "pos": "6",
-            "player": "Robert MacIntyre",
-            "country": "Scotland",
-            "score": "E",
-            "rounds": "Scheduled"
+            "player": "Rickie Fowler",
+            "country": "USA",
+            "score": "-4",
+            "rounds": "-4"
           }
         ],
         "url": "https://www.espn.com/golf/leaderboard/_/tour/pga",
@@ -297,51 +297,51 @@
         "tour_zh": "欧巡赛",
         "event_name": "Capital.com Australian Open",
         "venue": "",
-        "state": "pre",
-        "state_zh": "即将开赛",
-        "status_detail": "Scheduled",
+        "state": "in",
+        "state_zh": "激战中",
+        "status_detail": "In Progress",
         "leaders": [
           {
             "pos": "1",
-            "player": "Peter Lonard",
+            "player": "Marc Leishman",
             "country": "Australia",
-            "score": "E",
-            "rounds": "Scheduled"
+            "score": "-5",
+            "rounds": "-5"
           },
           {
             "pos": "2",
-            "player": "Marc Warren",
-            "country": "Scotland",
-            "score": "E",
-            "rounds": "Scheduled"
+            "player": "Darius Van Driel",
+            "country": "Netherlands",
+            "score": "-5",
+            "rounds": "-5"
           },
           {
             "pos": "3",
-            "player": "Stephen Allan",
-            "country": "Australia",
-            "score": "E",
-            "rounds": "Scheduled"
+            "player": "Richard Mansell",
+            "country": "England",
+            "score": "-5",
+            "rounds": "-5"
           },
           {
             "pos": "4",
-            "player": "Daniel Gale",
-            "country": "Australia",
-            "score": "E",
-            "rounds": "Scheduled"
+            "player": "Joaquín Niemann",
+            "country": "Chile",
+            "score": "-5",
+            "rounds": "-5"
           },
           {
             "pos": "5",
-            "player": "Jannik De Bruyn",
-            "country": "Germany",
-            "score": "E",
-            "rounds": "Scheduled"
+            "player": "Ross Steelman",
+            "country": "USA",
+            "score": "-5",
+            "rounds": "-5"
           },
           {
             "pos": "6",
-            "player": "Sam Bairstow",
-            "country": "England",
-            "score": "E",
-            "rounds": "Scheduled"
+            "player": "Ryan Fox",
+            "country": "New Zealand",
+            "score": "-4",
+            "rounds": "-4"
           }
         ],
         "url": "https://www.espn.com/golf/leaderboard/_/tour/eur",
@@ -350,32 +350,32 @@
     ],
     "gear_news": [
       {
-        "title": "Sanfirth Golf Follows A Sellout With The Batch No. 3 Putter",
-        "summary": "Two sellouts in, Sanfirth Golf skipped the restock and built something new. Meet the $750 Batch No. 3 mid-mall…",
+        "title": "Tiger Plays Golf Today (And He Has New Gear)",
+        "summary": "It's his first on-course tournament in two years. The post Tiger Plays Golf Today (And He Has New Gear) appear…",
         "source": "MyGolfSpy",
-        "published": "12-02 23:21",
-        "url": "https://mygolfspy.com/news-opinion/sanfirth-golf-follows-a-sellout-with-the-batch-no-3-putter/"
+        "published": "12-03 20:05",
+        "url": "https://mygolfspy.com/news-opinion/tiger-plays-golf-today-and-he-has-new-gear/"
       },
       {
-        "title": "Srixon Soft Feel (2025) Ball Lab: The Best Cheap Golf Ball? Here’s What We Found",
-        "summary": "The 2025 Srixon Soft Feel is a ball with an interesting pitch. It’s a two-piece ionomer ball priced at $24.99 …",
+        "title": "Do Premium Golf Balls Go Farther? (2026 Robot Test Data)",
+        "summary": "Premium golf balls go farther but only for fast swingers. At 115 mph driver speed, balls priced at $45-plus av…",
         "source": "MyGolfSpy",
-        "published": "12-02 20:06",
-        "url": "https://mygolfspy.com/labs/srixon-soft-feel-2025-ball-lab-the-best-cheap-golf-ball-heres-what-we-found/"
+        "published": "12-03 20:04",
+        "url": "https://mygolfspy.com/news-opinion/do-premium-golf-balls-go-farther-2026-robot-test-data/"
       },
       {
-        "title": "Simulator Golf Is Getting Its Own Handicap. Here’s How It Will Work.",
-        "summary": "The R&A and USGA have announced that they’re developing a global handicap standard for simulator golf, with a …",
+        "title": "Would You Give Up A Club You Love If The Data Says You Should?",
+        "summary": "Earlier this month, we put a question to the Forum that a lot of us have quietly wrestled with: If the numbers…",
         "source": "MyGolfSpy",
-        "published": "12-02 20:05",
-        "url": "https://mygolfspy.com/news-opinion/simulator-golf-is-getting-its-own-handicap-heres-how-it-will-work/"
+        "published": "12-03 20:03",
+        "url": "https://mygolfspy.com/news-opinion/would-you-give-up-a-club-you-love-if-the-data-says-you-should/"
       },
       {
-        "title": "Back-To-Back Winners: 5 Products That Won Most Wanted Again In 2026",
-        "summary": "Five products went back-to-back in MyGolfSpy’s Most Wanted testing, winning in 2025 and winning again in 2026.…",
+        "title": "The Grass League Championship Is Here: Who Has The Edge In Tempe?",
+        "summary": "It's going down at Grass Clippings. The post The Grass League Championship Is Here: Who Has The Edge In Tempe?…",
         "source": "MyGolfSpy",
-        "published": "12-02 20:03",
-        "url": "https://mygolfspy.com/news-opinion/back-to-back-winners-5-products-that-won-most-wanted-again-in-2026/"
+        "published": "12-03 20:02",
+        "url": "https://mygolfspy.com/alternate-golf/the-grass-league-championship-is-here-who-has-the-edge-in-tempe/"
       }
     ]
   },
@@ -388,7 +388,7 @@
         "tournament": "CS2 Major · 淘汰赛八强",
         "tier": "Major",
         "status": "completed",
-        "time_label": "昨夜 12-02 22:00",
+        "time_label": "昨夜 12-03 22:00",
         "format": "BO3",
         "team_a": "Team Vitality",
         "team_b": "Team Spirit",
@@ -405,7 +405,7 @@
         "tournament": "BLAST Premier · 焦点战",
         "tier": "BLAST",
         "status": "completed",
-        "time_label": "昨夜 12-02 19:30",
+        "time_label": "昨夜 12-03 19:30",
         "format": "BO3",
         "team_a": "NAVI",
         "team_b": "G2 Esports",
@@ -422,7 +422,7 @@
         "tournament": "LCK Cup / 焦点德比",
         "tier": "LCK",
         "status": "completed",
-        "time_label": "昨夜 12-02 18:00",
+        "time_label": "昨夜 12-03 18:00",
         "format": "BO3",
         "team_a": "T1",
         "team_b": "Gen.G",
@@ -439,7 +439,7 @@
         "tournament": "LPL 季前焦点对决",
         "tier": "LPL",
         "status": "completed",
-        "time_label": "昨夜 12-02 17:00",
+        "time_label": "昨夜 12-03 17:00",
         "format": "BO3",
         "team_a": "BLG",
         "team_b": "TES",
@@ -456,7 +456,7 @@
         "tournament": "IEM / Major · 半决赛预告",
         "tier": "IEM",
         "status": "upcoming",
-        "time_label": "今晚 12-03 21:00 (GMT+8)",
+        "time_label": "今晚 12-04 21:00 (GMT+8)",
         "format": "BO3",
         "team_a": "FaZe Clan",
         "team_b": "MOUZ",
@@ -473,7 +473,7 @@
         "tournament": "LCK / LPL 国际前哨赛程",
         "tier": "LCK",
         "status": "upcoming",
-        "time_label": "明日 12-04 17:00 (GMT+8)",
+        "time_label": "明日 12-05 17:00 (GMT+8)",
         "format": "BO3",
         "team_a": "HLE",
         "team_b": "DK",
@@ -488,31 +488,31 @@
     "news_ticker": [
       {
         "game": "CS2",
-        "title": "ENCE brand sold to Swedish ownership",
+        "title": "nafany: \"When it was 2021 or 2022, making the Major was like a Happy New Year, but now it's like regular holidays\"",
         "source": "HLTV",
-        "published": "12-03 01:10",
-        "url": "https://www.hltv.org/news/46150/ence-brand-sold-to-swedish-ownership"
+        "published": "12-04 04:55",
+        "url": "https://www.hltv.org/news/46159/nafany-when-it-was-2021-or-2022-making-the-major-was-like-a-happy-new-year-but-now-its-like-regular-holidays"
       },
       {
         "game": "CS2",
-        "title": "MATYS on G2's struggles: \"It was really tough mentally; you start to question yourself, question everything\"",
+        "title": "On the ground at PGL Major Singapore Stage 3",
         "source": "HLTV",
-        "published": "12-03 00:42",
-        "url": "https://www.hltv.org/news/46144/matys-on-g2s-struggles-it-was-really-tough-mentally-you-start-to-question-yourself-question-everything"
+        "published": "12-04 04:03",
+        "url": "https://www.hltv.org/news/46135/on-the-ground-at-pgl-major-singapore-stage-3"
       },
       {
         "game": "CS2",
-        "title": "FURIA to face NAVI as round 2 matches are set",
+        "title": "ropz: \"To close out the season with a Major win would make everything else kind of meaningless, even if we had these bad results now\"",
         "source": "HLTV",
-        "published": "12-02 23:31",
-        "url": "https://www.hltv.org/news/46147/furia-to-face-navi-as-round-2-matches-are-set"
+        "published": "12-04 04:00",
+        "url": "https://www.hltv.org/news/46161/ropz-to-close-out-the-season-with-a-major-win-would-make-everything-else-kind-of-meaningless-even-if-we-had-these-bad-results-now"
       },
       {
         "game": "CS2",
-        "title": "FURIA start Major run with 2-0 victory over NIP",
+        "title": "latto on ksloks: \"We are trying to put him in more fights so he gets more confidence in his style\"",
         "source": "HLTV",
-        "published": "12-02 23:22",
-        "url": "https://www.hltv.org/news/46148/furia-start-major-run-with-2-0-victory-over-nip"
+        "published": "12-04 02:54",
+        "url": "https://www.hltv.org/news/46158/latto-on-ksloks-we-are-trying-to-put-him-in-more-fights-so-he-gets-more-confidence-in-his-style"
       }
     ]
   },
@@ -534,7 +534,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Dune+Part+Three",
-        "days_left": 15
+        "days_left": 14
       },
       {
         "id": "avengers-doomsday",
@@ -551,7 +551,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Doomsday",
-        "days_left": 15
+        "days_left": 14
       },
       {
         "id": "shenteng-cny-2027",
@@ -568,7 +568,7 @@
           "rt": "—"
         },
         "url": "https://movie.douban.com/",
-        "days_left": 65
+        "days_left": 64
       },
       {
         "id": "avengers-secret-wars",
@@ -585,7 +585,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Secret+Wars",
-        "days_left": 379
+        "days_left": 378
       },
       {
         "id": "the-odyssey",
@@ -602,7 +602,7 @@
           "rt": "92%"
         },
         "url": "https://www.imdb.com/find/?q=The+Odyssey+Christopher+Nolan",
-        "days_left": -139
+        "days_left": -140
       }
     ],
     "streaming_picks": [
