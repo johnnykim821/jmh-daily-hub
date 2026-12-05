@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "JMH Daily Hub",
-    "edition_date": "2026-12-04",
-    "edition_label": "2026 年 12 月 04 日 · 周五",
-    "generated_at": "2026-12-04 19:08:37 GMT+8",
+    "edition_date": "2026-12-05",
+    "edition_label": "2026 年 12 月 05 日 · 周六",
+    "generated_at": "2026-12-05 11:43:27 GMT+8",
     "timezone": "Asia/Kuala_Lumpur (GMT+8)",
     "estimated_read_minutes": 5
   },
@@ -14,95 +14,95 @@
       "lon": 101.6917
     },
     "is_live": true,
-    "updated_at": "19:08 GMT+8",
+    "updated_at": "11:43 GMT+8",
     "current": {
-      "temp": 25.7,
-      "feels_like": 31.4,
-      "humidity": 94,
-      "wind_kmh": 5.1,
-      "desc": "中等阵雨",
-      "icon": "rain",
+      "temp": 30.1,
+      "feels_like": 36.6,
+      "humidity": 68,
+      "wind_kmh": 1.0,
+      "desc": "局部多云",
+      "icon": "partly-cloudy",
       "temp_min": 24,
       "temp_max": 32,
-      "uv_max": 7.0,
-      "sunrise": "07:04",
+      "uv_max": 8.3,
+      "sunrise": "07:05",
       "sunset": "19:02"
     },
     "storm_alert": {
       "level": "high",
       "label": "午后雷暴高发",
-      "detail": "13:00–18:00 最高降雨概率 100%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
+      "detail": "13:00–18:00 最高降雨概率 76%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
     },
     "range_verdict": {
       "status": "stop",
       "badge": "红灯 · 避雷歇脚",
       "headline": "今晚不建议去打 150 颗球",
-      "reason": "18:00–21:00 降雨/雷暴概率高达 100%（峰值 2.7mm），球场易拉雷暴警报，建议在家练推杆垫。"
+      "reason": "18:00–21:00 降雨/雷暴概率高达 76%（峰值 3.8mm），球场易拉雷暴警报，建议在家练推杆垫。"
     },
     "saturday_tee": {
       "date": "2026-12-05",
       "label": "周六早场 (12-05)",
       "temp_range": "24°–32°C",
-      "rain_prob": 8,
-      "verdict": "早场窗口极佳！建议抢 07:30 前第一波开球",
-      "status": "go"
+      "rain_prob": 84,
+      "verdict": "早场降雨风险偏高，备好雨具或改订周日",
+      "status": "stop"
     },
     "hourly_slots": [
       {
         "hour": "06:00",
-        "temp": 24,
-        "rain_prob": 0,
+        "temp": 25,
+        "rain_prob": 39,
         "precip_mm": 0.0,
-        "code": 3,
-        "desc": "多云阴天",
+        "code": 45,
+        "desc": "轻雾",
         "icon": "cloud",
         "is_evening_range": false
       },
       {
         "hour": "09:00",
         "temp": 26,
-        "rain_prob": 10,
-        "precip_mm": 0.0,
-        "code": 3,
-        "desc": "多云阴天",
-        "icon": "cloud",
+        "rain_prob": 81,
+        "precip_mm": 0.1,
+        "code": 51,
+        "desc": "毛毛细雨",
+        "icon": "drizzle",
         "is_evening_range": false
       },
       {
         "hour": "12:00",
         "temp": 31,
-        "rain_prob": 41,
+        "rain_prob": 48,
         "precip_mm": 0.0,
-        "code": 3,
-        "desc": "多云阴天",
-        "icon": "cloud",
+        "code": 2,
+        "desc": "局部多云",
+        "icon": "partly-cloudy",
         "is_evening_range": false
       },
       {
         "hour": "15:00",
-        "temp": 27,
-        "rain_prob": 80,
-        "precip_mm": 1.8,
-        "code": 80,
-        "desc": "分散阵雨",
-        "icon": "rain",
+        "temp": 32,
+        "rain_prob": 50,
+        "precip_mm": 0.0,
+        "code": 2,
+        "desc": "局部多云",
+        "icon": "partly-cloudy",
         "is_evening_range": false
       },
       {
         "hour": "18:00",
-        "temp": 28,
-        "rain_prob": 100,
-        "precip_mm": 0.1,
-        "code": 51,
-        "desc": "毛毛细雨",
-        "icon": "drizzle",
+        "temp": 27,
+        "rain_prob": 76,
+        "precip_mm": 3.8,
+        "code": 95,
+        "desc": "雷阵雨",
+        "icon": "storm",
         "is_evening_range": true
       },
       {
         "hour": "21:00",
         "temp": 26,
-        "rain_prob": 68,
-        "precip_mm": 0.4,
+        "rain_prob": 54,
+        "precip_mm": 0.3,
         "code": 51,
         "desc": "毛毛细雨",
         "icon": "drizzle",
@@ -111,7 +111,7 @@
       {
         "hour": "23:00",
         "temp": 26,
-        "rain_prob": 31,
+        "rain_prob": 18,
         "precip_mm": 0.0,
         "code": 3,
         "desc": "多云阴天",
@@ -191,45 +191,45 @@
         "leaders": [
           {
             "pos": "1",
-            "player": "Matt Fitzpatrick",
-            "country": "England",
-            "score": "-7",
-            "rounds": "-7"
+            "player": "Scottie Scheffler",
+            "country": "USA",
+            "score": "-10",
+            "rounds": "-5 / -5"
           },
           {
             "pos": "2",
             "player": "Xander Schauffele",
             "country": "USA",
-            "score": "-6",
-            "rounds": "-6"
+            "score": "-9",
+            "rounds": "-6 / -3"
           },
           {
             "pos": "3",
-            "player": "Sam Burns",
+            "player": "J.J. Spaun",
             "country": "USA",
-            "score": "-5",
-            "rounds": "-5"
+            "score": "-8",
+            "rounds": "-2 / -6"
           },
           {
             "pos": "4",
-            "player": "Scottie Scheffler",
-            "country": "USA",
-            "score": "-5",
-            "rounds": "-5"
+            "player": "Matt Fitzpatrick",
+            "country": "England",
+            "score": "-7",
+            "rounds": "-7 / E"
           },
           {
             "pos": "5",
-            "player": "Michael Brennan",
-            "country": "USA",
-            "score": "-4",
-            "rounds": "-4"
+            "player": "Si Woo Kim",
+            "country": "South Korea",
+            "score": "-6",
+            "rounds": "-2 / -4"
           },
           {
             "pos": "6",
-            "player": "Rickie Fowler",
-            "country": "USA",
-            "score": "-4",
-            "rounds": "-4"
+            "player": "Hideki Matsuyama",
+            "country": "Japan",
+            "score": "-6",
+            "rounds": "-3 / -3"
           }
         ],
         "url": "https://www.espn.com/golf/leaderboard/_/tour/pga",
@@ -350,37 +350,37 @@
     ],
     "gear_news": [
       {
-        "title": "Tiger Plays Golf Today (And He Has New Gear)",
-        "summary": "It's his first on-course tournament in two years. The post Tiger Plays Golf Today (And He Has New Gear) appear…",
+        "title": "How To Get More Wedge Spin, According To 71,000 Shots Of Data",
+        "summary": "Most people read wedge data the same way: find the wedge that spins the most and move on. I think that misses …",
         "source": "MyGolfSpy",
-        "published": "12-03 20:05",
-        "url": "https://mygolfspy.com/news-opinion/tiger-plays-golf-today-and-he-has-new-gear/"
+        "published": "12-04 20:05",
+        "url": "https://mygolfspy.com/news-opinion/how-to-get-more-wedge-spin-according-to-71000-shots-of-data/"
       },
       {
-        "title": "Do Premium Golf Balls Go Farther? (2026 Robot Test Data)",
-        "summary": "Premium golf balls go farther but only for fast swingers. At 115 mph driver speed, balls priced at $45-plus av…",
+        "title": "How To Read Golf Club Specs (And Match Them When Replacing A Club)",
+        "summary": "You found a club you love but now you need another one. Maybe it wore out, maybe it went missing or maybe you …",
         "source": "MyGolfSpy",
-        "published": "12-03 20:04",
-        "url": "https://mygolfspy.com/news-opinion/do-premium-golf-balls-go-farther-2026-robot-test-data/"
+        "published": "12-04 20:04",
+        "url": "https://mygolfspy.com/news-opinion/how-to-read-golf-club-specs-and-match-them-when-replacing-a-club/"
       },
       {
-        "title": "Would You Give Up A Club You Love If The Data Says You Should?",
-        "summary": "Earlier this month, we put a question to the Forum that a lot of us have quietly wrestled with: If the numbers…",
+        "title": "Should You Pay for A Club Fitting? What 2,500 Golfers Actually Paid",
+        "summary": "In our survey of about 2,500 golfers, 52 percent said their fitting cost nothing, 16 percent paid less than $1…",
         "source": "MyGolfSpy",
-        "published": "12-03 20:03",
-        "url": "https://mygolfspy.com/news-opinion/would-you-give-up-a-club-you-love-if-the-data-says-you-should/"
+        "published": "12-04 20:03",
+        "url": "https://mygolfspy.com/news-opinion/should-you-pay-for-a-club-fitting-what-2500-golfers-actually-paid/"
       },
       {
-        "title": "The Grass League Championship Is Here: Who Has The Edge In Tempe?",
-        "summary": "It's going down at Grass Clippings. The post The Grass League Championship Is Here: Who Has The Edge In Tempe?…",
+        "title": "Nice Doesn’t Mean Right: 7 “Polite” Golf Habits That Backfire",
+        "summary": "There's being nice and being overly polite. The post Nice Doesn’t Mean Right: 7 “Polite” Golf Habits That Back…",
         "source": "MyGolfSpy",
-        "published": "12-03 20:02",
-        "url": "https://mygolfspy.com/alternate-golf/the-grass-league-championship-is-here-who-has-the-edge-in-tempe/"
+        "published": "12-04 20:03",
+        "url": "https://mygolfspy.com/news-opinion/nice-doesnt-mean-right-7-polite-golf-habits-that-backfire/"
       }
     ]
   },
   "esports": {
-    "is_live": true,
+    "is_live": false,
     "matches": [
       {
         "id": "cs2-res-1",
@@ -388,7 +388,7 @@
         "tournament": "CS2 Major · 淘汰赛八强",
         "tier": "Major",
         "status": "completed",
-        "time_label": "昨夜 12-03 22:00",
+        "time_label": "昨夜 12-04 22:00",
         "format": "BO3",
         "team_a": "Team Vitality",
         "team_b": "Team Spirit",
@@ -405,7 +405,7 @@
         "tournament": "BLAST Premier · 焦点战",
         "tier": "BLAST",
         "status": "completed",
-        "time_label": "昨夜 12-03 19:30",
+        "time_label": "昨夜 12-04 19:30",
         "format": "BO3",
         "team_a": "NAVI",
         "team_b": "G2 Esports",
@@ -422,7 +422,7 @@
         "tournament": "LCK Cup / 焦点德比",
         "tier": "LCK",
         "status": "completed",
-        "time_label": "昨夜 12-03 18:00",
+        "time_label": "昨夜 12-04 18:00",
         "format": "BO3",
         "team_a": "T1",
         "team_b": "Gen.G",
@@ -439,7 +439,7 @@
         "tournament": "LPL 季前焦点对决",
         "tier": "LPL",
         "status": "completed",
-        "time_label": "昨夜 12-03 17:00",
+        "time_label": "昨夜 12-04 17:00",
         "format": "BO3",
         "team_a": "BLG",
         "team_b": "TES",
@@ -456,7 +456,7 @@
         "tournament": "IEM / Major · 半决赛预告",
         "tier": "IEM",
         "status": "upcoming",
-        "time_label": "今晚 12-04 21:00 (GMT+8)",
+        "time_label": "今晚 12-05 21:00 (GMT+8)",
         "format": "BO3",
         "team_a": "FaZe Clan",
         "team_b": "MOUZ",
@@ -473,7 +473,7 @@
         "tournament": "LCK / LPL 国际前哨赛程",
         "tier": "LCK",
         "status": "upcoming",
-        "time_label": "明日 12-05 17:00 (GMT+8)",
+        "time_label": "明日 12-06 17:00 (GMT+8)",
         "format": "BO3",
         "team_a": "HLE",
         "team_b": "DK",
@@ -488,31 +488,17 @@
     "news_ticker": [
       {
         "game": "CS2",
-        "title": "Vitality clinch barnburner against NAVI to make it to 2-1 pool",
+        "title": "Major 淘汰赛地图池与首轮 BO3 对阵出炉，Mirage 与 Ancient 成焦点抢图",
         "source": "HLTV",
-        "published": "12-04 18:57",
-        "url": "https://www.hltv.org/news/46171/vitality-clinch-barnburner-against-navi-to-make-it-to-2-1-pool"
+        "published": "今日",
+        "url": "https://www.hltv.org/"
       },
       {
-        "game": "CS2",
-        "title": "NIP annihilate Falcons for second win in Stage 3",
-        "source": "HLTV",
-        "published": "12-04 17:56",
-        "url": "https://www.hltv.org/news/46169/nip-annihilate-falcons-for-second-win-in-stage-3"
-      },
-      {
-        "game": "CS2",
-        "title": "G2 outlast Legacy to go within a win from playoffs",
-        "source": "HLTV",
-        "published": "12-04 15:39",
-        "url": "https://www.hltv.org/news/46167/g2-outlast-legacy-to-go-within-a-win-from-playoffs"
-      },
-      {
-        "game": "CS2",
-        "title": "MOUZ edge past Nemiga to reach 2-1 pool",
-        "source": "HLTV",
-        "published": "12-04 15:05",
-        "url": "https://www.hltv.org/news/46168/mouz-edge-past-nemiga-to-reach-2-1-pool"
+        "game": "LoL",
+        "title": "LPL / LCK 冬季转会与德玛西亚杯/KeSPA 阵容磨合进入关键期",
+        "source": "LoL Esports",
+        "published": "今日",
+        "url": "https://lolesports.com/"
       }
     ]
   },
@@ -534,7 +520,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Dune+Part+Three",
-        "days_left": 14
+        "days_left": 13
       },
       {
         "id": "avengers-doomsday",
@@ -551,7 +537,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Doomsday",
-        "days_left": 14
+        "days_left": 13
       },
       {
         "id": "shenteng-cny-2027",
@@ -568,7 +554,7 @@
           "rt": "—"
         },
         "url": "https://movie.douban.com/",
-        "days_left": 64
+        "days_left": 63
       },
       {
         "id": "avengers-secret-wars",
@@ -585,7 +571,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Secret+Wars",
-        "days_left": 378
+        "days_left": 377
       },
       {
         "id": "the-odyssey",
@@ -602,7 +588,7 @@
           "rt": "92%"
         },
         "url": "https://www.imdb.com/find/?q=The+Odyssey+Christopher+Nolan",
-        "days_left": -140
+        "days_left": -141
       }
     ],
     "streaming_picks": [
