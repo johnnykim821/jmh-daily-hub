@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "JMH Daily Hub",
-    "edition_date": "2026-12-06",
-    "edition_label": "2026 年 12 月 06 日 · 周日",
-    "generated_at": "2026-12-06 11:22:14 GMT+8",
+    "edition_date": "2026-12-07",
+    "edition_label": "2026 年 12 月 07 日 · 周一",
+    "generated_at": "2026-12-07 11:40:43 GMT+8",
     "timezone": "Asia/Kuala_Lumpur (GMT+8)",
     "estimated_read_minutes": 5
   },
@@ -14,36 +14,36 @@
       "lon": 101.6917
     },
     "is_live": true,
-    "updated_at": "11:22 GMT+8",
+    "updated_at": "11:40 GMT+8",
     "current": {
-      "temp": 30.2,
-      "feels_like": 37.0,
+      "temp": 29.9,
+      "feels_like": 36.7,
       "humidity": 71,
-      "wind_kmh": 3.2,
+      "wind_kmh": 1.9,
       "desc": "毛毛细雨",
       "icon": "drizzle",
-      "temp_min": 25,
+      "temp_min": 24,
       "temp_max": 32,
-      "uv_max": 8.2,
-      "sunrise": "07:05",
-      "sunset": "19:02"
+      "uv_max": 6.5,
+      "sunrise": "07:06",
+      "sunset": "19:03"
     },
     "storm_alert": {
       "level": "high",
       "label": "午后雷暴高发",
-      "detail": "13:00–18:00 最高降雨概率 98%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
+      "detail": "13:00–18:00 最高降雨概率 94%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
     },
     "range_verdict": {
       "status": "stop",
       "badge": "红灯 · 避雷歇脚",
       "headline": "今晚不建议去打 150 颗球",
-      "reason": "18:00–21:00 降雨/雷暴概率高达 96%（峰值 1.1mm），球场易拉雷暴警报，建议在家练推杆垫。"
+      "reason": "18:00–21:00 降雨/雷暴概率高达 88%（峰值 0.8mm），球场易拉雷暴警报，建议在家练推杆垫。"
     },
     "saturday_tee": {
       "date": "2026-12-12",
       "label": "周六早场 (12-12)",
-      "temp_range": "24°–32°C",
-      "rain_prob": 22,
+      "temp_range": "24°–31°C",
+      "rain_prob": 24,
       "verdict": "早场窗口极佳！建议抢 07:30 前第一波开球",
       "status": "go"
     },
@@ -51,28 +51,28 @@
       {
         "hour": "06:00",
         "temp": 25,
-        "rain_prob": 29,
+        "rain_prob": 30,
         "precip_mm": 0.0,
-        "code": 3,
-        "desc": "多云阴天",
+        "code": 45,
+        "desc": "轻雾",
         "icon": "cloud",
         "is_evening_range": false
       },
       {
         "hour": "09:00",
-        "temp": 28,
-        "rain_prob": 20,
-        "precip_mm": 0.0,
-        "code": 3,
-        "desc": "多云阴天",
-        "icon": "cloud",
+        "temp": 25,
+        "rain_prob": 40,
+        "precip_mm": 0.6,
+        "code": 53,
+        "desc": "小雨",
+        "icon": "drizzle",
         "is_evening_range": false
       },
       {
         "hour": "12:00",
         "temp": 30,
-        "rain_prob": 48,
-        "precip_mm": 0.2,
+        "rain_prob": 43,
+        "precip_mm": 0.1,
         "code": 51,
         "desc": "毛毛细雨",
         "icon": "drizzle",
@@ -80,8 +80,8 @@
       },
       {
         "hour": "15:00",
-        "temp": 30,
-        "rain_prob": 88,
+        "temp": 32,
+        "rain_prob": 82,
         "precip_mm": 0.3,
         "code": 51,
         "desc": "毛毛细雨",
@@ -90,9 +90,9 @@
       },
       {
         "hour": "18:00",
-        "temp": 28,
-        "rain_prob": 96,
-        "precip_mm": 0.1,
+        "temp": 29,
+        "rain_prob": 88,
+        "precip_mm": 0.3,
         "code": 51,
         "desc": "毛毛细雨",
         "icon": "drizzle",
@@ -100,22 +100,22 @@
       },
       {
         "hour": "21:00",
-        "temp": 26,
-        "rain_prob": 66,
+        "temp": 27,
+        "rain_prob": 56,
         "precip_mm": 0.0,
-        "code": 3,
-        "desc": "多云阴天",
-        "icon": "cloud",
+        "code": 2,
+        "desc": "局部多云",
+        "icon": "partly-cloudy",
         "is_evening_range": true
       },
       {
         "hour": "23:00",
         "temp": 26,
-        "rain_prob": 35,
+        "rain_prob": 41,
         "precip_mm": 0.0,
-        "code": 3,
-        "desc": "多云阴天",
-        "icon": "cloud",
+        "code": 1,
+        "desc": "大部晴朗",
+        "icon": "sun",
         "is_evening_range": false
       }
     ]
@@ -185,51 +185,51 @@
         "tour_zh": "美巡赛",
         "event_name": "Hero World Challenge",
         "venue": "",
-        "state": "in",
-        "state_zh": "激战中",
-        "status_detail": "In Progress",
+        "state": "post",
+        "state_zh": "已完赛",
+        "status_detail": "Final",
         "leaders": [
           {
             "pos": "1",
-            "player": "Sam Burns",
+            "player": "Scottie Scheffler",
             "country": "USA",
-            "score": "-14",
-            "rounds": "-5 / -1 / -8"
+            "score": "-22",
+            "rounds": "-5 / -5 / -4 / -8"
           },
           {
             "pos": "2",
-            "player": "Scottie Scheffler",
+            "player": "Cameron Young",
             "country": "USA",
-            "score": "-14",
-            "rounds": "-5 / -5 / -4"
+            "score": "-20",
+            "rounds": "-2 / -3 / -8 / -7"
           },
           {
             "pos": "3",
-            "player": "Cameron Young",
-            "country": "USA",
-            "score": "-13",
-            "rounds": "-2 / -3 / -8"
+            "player": "Si Woo Kim",
+            "country": "South Korea",
+            "score": "-14",
+            "rounds": "-2 / -4 / -6 / -2"
           },
           {
             "pos": "4",
-            "player": "Matt Fitzpatrick",
-            "country": "England",
-            "score": "-13",
-            "rounds": "-7 / E / -6"
+            "player": "Xander Schauffele",
+            "country": "USA",
+            "score": "-14",
+            "rounds": "-6 / -3 / -4 / -1"
           },
           {
             "pos": "5",
-            "player": "Xander Schauffele",
+            "player": "Sam Burns",
             "country": "USA",
-            "score": "-13",
-            "rounds": "-6 / -3 / -4"
+            "score": "-14",
+            "rounds": "-5 / -1 / -8 / E"
           },
           {
             "pos": "6",
-            "player": "Si Woo Kim",
-            "country": "South Korea",
-            "score": "-12",
-            "rounds": "-2 / -4 / -6"
+            "player": "J.J. Spaun",
+            "country": "USA",
+            "score": "-13",
+            "rounds": "-2 / -6 / -4 / -1"
           }
         ],
         "url": "https://www.espn.com/golf/leaderboard/_/tour/pga",
@@ -297,51 +297,51 @@
         "tour_zh": "欧巡赛",
         "event_name": "Capital.com Australian Open",
         "venue": "",
-        "state": "in",
-        "state_zh": "激战中",
-        "status_detail": "In Progress",
+        "state": "post",
+        "state_zh": "已完赛",
+        "status_detail": "Final",
         "leaders": [
           {
             "pos": "1",
             "player": "Joaquín Niemann",
             "country": "Chile",
-            "score": "-13",
-            "rounds": "-5 / -3 / -5"
+            "score": "-14",
+            "rounds": "-5 / -3 / -5 / -1"
           },
           {
             "pos": "2",
-            "player": "Elvis Smylie",
-            "country": "Australia",
-            "score": "-9",
-            "rounds": "-2 / E / -7"
+            "player": "Ryo Hisatsune",
+            "country": "Japan",
+            "score": "-14",
+            "rounds": "-3 / +1 / -4 / -8"
           },
           {
             "pos": "3",
-            "player": "Byeong Hun An",
-            "country": "South Korea",
-            "score": "-9",
-            "rounds": "-3 / -2 / -4"
+            "player": "Min Woo Lee",
+            "country": "Australia",
+            "score": "-13",
+            "rounds": "-1 / -1 / -5 / -6"
           },
           {
             "pos": "4",
             "player": "Marc Leishman",
             "country": "Australia",
-            "score": "-9",
-            "rounds": "-5 / -2 / -2"
+            "score": "-12",
+            "rounds": "-5 / -2 / -2 / -3"
           },
           {
             "pos": "5",
-            "player": "Kiradech Aphibarnrat",
-            "country": "Thailand",
-            "score": "-8",
-            "rounds": "-3 / -1 / -4"
+            "player": "Elvis Smylie",
+            "country": "Australia",
+            "score": "-11",
+            "rounds": "-2 / E / -7 / -2"
           },
           {
             "pos": "6",
-            "player": "Min Woo Lee",
-            "country": "Australia",
-            "score": "-7",
-            "rounds": "-1 / -1 / -5"
+            "player": "Byeong Hun An",
+            "country": "South Korea",
+            "score": "-11",
+            "rounds": "-3 / -2 / -4 / -2"
           }
         ],
         "url": "https://www.espn.com/golf/leaderboard/_/tour/eur",
@@ -349,6 +349,20 @@
       }
     ],
     "gear_news": [
+      {
+        "title": "Worth It Used? Titleist Vokey SM10 Wedge For $125",
+        "summary": "Welcome back to Worth It Used?, our used-club edition of “Deal or No Deal.” Each week, we take one used club a…",
+        "source": "MyGolfSpy",
+        "published": "12-06 20:10",
+        "url": "https://mygolfspy.com/news-opinion/worth-it-used-titleist-vokey-sm10-wedge-for-125/"
+      },
+      {
+        "title": "How To Know When To Repair, Re-Shaft Or Replace A Golf Club",
+        "summary": "There comes a time in the lifespan of a golf club when you might have to make the decision to repair, re-shaft…",
+        "source": "MyGolfSpy",
+        "published": "12-06 20:09",
+        "url": "https://mygolfspy.com/news-opinion/how-to-know-when-to-repair-re-shaft-or-replace-a-golf-club/"
+      },
       {
         "title": "Champions Tour Stars Weigh In On Golf Ball Rollback: “A Band-Aid”",
         "summary": "Golf’s governing bodies are moving to limit how far the pros hit it. Several of the players who would be affec…",
@@ -362,20 +376,6 @@
         "source": "MyGolfSpy",
         "published": "12-05 20:00",
         "url": "https://mygolfspy.com/news-opinion/mygolfspy-drill-of-the-week-the-wedge-drill-zach-johnson-used-before-his-masters-win/"
-      },
-      {
-        "title": "How To Get More Wedge Spin, According To 71,000 Shots Of Data",
-        "summary": "Most people read wedge data the same way: find the wedge that spins the most and move on. I think that misses …",
-        "source": "MyGolfSpy",
-        "published": "12-04 20:05",
-        "url": "https://mygolfspy.com/news-opinion/how-to-get-more-wedge-spin-according-to-71000-shots-of-data/"
-      },
-      {
-        "title": "How To Read Golf Club Specs (And Match Them When Replacing A Club)",
-        "summary": "You found a club you love but now you need another one. Maybe it wore out, maybe it went missing or maybe you …",
-        "source": "MyGolfSpy",
-        "published": "12-04 20:04",
-        "url": "https://mygolfspy.com/news-opinion/how-to-read-golf-club-specs-and-match-them-when-replacing-a-club/"
       }
     ]
   },
@@ -388,7 +388,7 @@
         "tournament": "CS2 Major · 淘汰赛八强",
         "tier": "Major",
         "status": "completed",
-        "time_label": "昨夜 12-05 22:00",
+        "time_label": "昨夜 12-06 22:00",
         "format": "BO3",
         "team_a": "Team Vitality",
         "team_b": "Team Spirit",
@@ -405,7 +405,7 @@
         "tournament": "BLAST Premier · 焦点战",
         "tier": "BLAST",
         "status": "completed",
-        "time_label": "昨夜 12-05 19:30",
+        "time_label": "昨夜 12-06 19:30",
         "format": "BO3",
         "team_a": "NAVI",
         "team_b": "G2 Esports",
@@ -422,7 +422,7 @@
         "tournament": "LCK Cup / 焦点德比",
         "tier": "LCK",
         "status": "completed",
-        "time_label": "昨夜 12-05 18:00",
+        "time_label": "昨夜 12-06 18:00",
         "format": "BO3",
         "team_a": "T1",
         "team_b": "Gen.G",
@@ -439,7 +439,7 @@
         "tournament": "LPL 季前焦点对决",
         "tier": "LPL",
         "status": "completed",
-        "time_label": "昨夜 12-05 17:00",
+        "time_label": "昨夜 12-06 17:00",
         "format": "BO3",
         "team_a": "BLG",
         "team_b": "TES",
@@ -456,7 +456,7 @@
         "tournament": "IEM / Major · 半决赛预告",
         "tier": "IEM",
         "status": "upcoming",
-        "time_label": "今晚 12-06 21:00 (GMT+8)",
+        "time_label": "今晚 12-07 21:00 (GMT+8)",
         "format": "BO3",
         "team_a": "FaZe Clan",
         "team_b": "MOUZ",
@@ -473,7 +473,7 @@
         "tournament": "LCK / LPL 国际前哨赛程",
         "tier": "LCK",
         "status": "upcoming",
-        "time_label": "明日 12-07 17:00 (GMT+8)",
+        "time_label": "明日 12-08 17:00 (GMT+8)",
         "format": "BO3",
         "team_a": "HLE",
         "team_b": "DK",
@@ -488,36 +488,36 @@
     "news_ticker": [
       {
         "game": "CS2",
-        "title": "BIG eclipse SAW to lift ROG JOURNEY Winter trophy",
+        "title": "b1t: \"I'm glad that we managed to show good CS, we weren't over this long journey and we understood that our potential was much higher\"",
         "source": "HLTV",
-        "published": "12-06 05:40",
-        "url": "https://www.hltv.org/news/46191/big-eclipse-saw-to-lift-rog-journey-winter-trophy"
+        "published": "12-07 02:30",
+        "url": "https://www.hltv.org/news/46197/b1t-im-glad-that-we-managed-to-show-good-cs-we-werent-over-this-long-journey-and-we-understood-that-our-potential-was-much-higher"
       },
       {
         "game": "CS2",
-        "title": "fame: \"With nafany and groove, they give you space so you can come to them and bring your ideas\"",
+        "title": "Europe gains extra Stage 3 invite for Buenos Aires",
         "source": "HLTV",
-        "published": "12-06 02:25",
-        "url": "https://www.hltv.org/news/46186/fame-with-nafany-and-groove-they-give-you-space-so-you-can-come-to-them-and-bring-your-ideas"
-      },
-      {
-        "game": "CS2",
-        "title": "On the ground at PGL Major Singapore Stage 3",
-        "source": "HLTV",
-        "published": "12-06 01:12",
-        "url": "https://www.hltv.org/news/46135/on-the-ground-at-pgl-major-singapore-stage-3"
+        "published": "12-07 01:53",
+        "url": "https://www.hltv.org/news/46201/europe-gains-extra-stage-3-invite-for-buenos-aires"
       },
       {
         "game": "CS2",
         "title": "Short news: Week 47",
         "source": "HLTV",
-        "published": "12-06 01:11",
+        "published": "12-07 01:05",
         "url": "https://www.hltv.org/news/46117/short-news-week-47"
+      },
+      {
+        "game": "CS2",
+        "title": "Media: kyousuke to be benched by Falcons",
+        "source": "HLTV",
+        "published": "12-07 00:40",
+        "url": "https://www.hltv.org/news/46199/media-kyousuke-to-be-benched-by-falcons"
       }
     ]
   },
   "cinema": {
-    "updated_week": "2026 第 49 周",
+    "updated_week": "2026 第 50 周",
     "countdown": [
       {
         "id": "dune-part-three",
@@ -534,7 +534,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Dune+Part+Three",
-        "days_left": 12
+        "days_left": 11
       },
       {
         "id": "avengers-doomsday",
@@ -551,7 +551,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Doomsday",
-        "days_left": 12
+        "days_left": 11
       },
       {
         "id": "shenteng-cny-2027",
@@ -568,7 +568,7 @@
           "rt": "—"
         },
         "url": "https://movie.douban.com/",
-        "days_left": 62
+        "days_left": 61
       },
       {
         "id": "avengers-secret-wars",
@@ -585,7 +585,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Secret+Wars",
-        "days_left": 376
+        "days_left": 375
       },
       {
         "id": "the-odyssey",
@@ -602,7 +602,7 @@
           "rt": "92%"
         },
         "url": "https://www.imdb.com/find/?q=The+Odyssey+Christopher+Nolan",
-        "days_left": -142
+        "days_left": -143
       }
     ],
     "streaming_picks": [
