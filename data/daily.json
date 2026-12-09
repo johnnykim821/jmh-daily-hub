@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "JMH Daily Hub",
-    "edition_date": "2026-12-08",
-    "edition_label": "2026 年 12 月 08 日 · 周二",
-    "generated_at": "2026-12-08 15:47:48 GMT+8",
+    "edition_date": "2026-12-09",
+    "edition_label": "2026 年 12 月 09 日 · 周三",
+    "generated_at": "2026-12-09 14:54:34 GMT+8",
     "timezone": "Asia/Kuala_Lumpur (GMT+8)",
     "estimated_read_minutes": 5
   },
@@ -14,54 +14,54 @@
       "lon": 101.6917
     },
     "is_live": true,
-    "updated_at": "15:47 GMT+8",
+    "updated_at": "14:54 GMT+8",
     "current": {
-      "temp": 27.1,
-      "feels_like": 33.2,
-      "humidity": 90,
-      "wind_kmh": 4.7,
+      "temp": 28.9,
+      "feels_like": 35.0,
+      "humidity": 80,
+      "wind_kmh": 4.5,
       "desc": "分散阵雨",
       "icon": "rain",
-      "temp_min": 24,
+      "temp_min": 25,
       "temp_max": 32,
-      "uv_max": 8.0,
+      "uv_max": 8.1,
       "sunrise": "07:06",
-      "sunset": "19:03"
+      "sunset": "19:04"
     },
     "storm_alert": {
       "level": "high",
       "label": "午后雷暴高发",
-      "detail": "13:00–18:00 最高降雨概率 99%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
+      "detail": "13:00–18:00 最高降雨概率 94%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
     },
     "range_verdict": {
       "status": "stop",
       "badge": "红灯 · 避雷歇脚",
       "headline": "今晚不建议去打 150 颗球",
-      "reason": "18:00–21:00 降雨/雷暴概率高达 98%（峰值 1.7mm），球场易拉雷暴警报，建议在家练推杆垫。"
+      "reason": "18:00–21:00 降雨/雷暴概率高达 92%（峰值 2.8mm），球场易拉雷暴警报，建议在家练推杆垫。"
     },
     "saturday_tee": {
       "date": "2026-12-12",
       "label": "周六早场 (12-12)",
       "temp_range": "24°–32°C",
-      "rain_prob": 11,
+      "rain_prob": 6,
       "verdict": "早场窗口极佳！建议抢 07:30 前第一波开球",
       "status": "go"
     },
     "hourly_slots": [
       {
         "hour": "06:00",
-        "temp": 26,
-        "rain_prob": 52,
+        "temp": 25,
+        "rain_prob": 5,
         "precip_mm": 0.0,
-        "code": 3,
-        "desc": "多云阴天",
+        "code": 45,
+        "desc": "轻雾",
         "icon": "cloud",
         "is_evening_range": false
       },
       {
         "hour": "09:00",
         "temp": 28,
-        "rain_prob": 14,
+        "rain_prob": 13,
         "precip_mm": 0.0,
         "code": 3,
         "desc": "多云阴天",
@@ -71,18 +71,18 @@
       {
         "hour": "12:00",
         "temp": 32,
-        "rain_prob": 39,
-        "precip_mm": 0.2,
-        "code": 51,
-        "desc": "毛毛细雨",
-        "icon": "drizzle",
+        "rain_prob": 30,
+        "precip_mm": 0.0,
+        "code": 3,
+        "desc": "多云阴天",
+        "icon": "cloud",
         "is_evening_range": false
       },
       {
         "hour": "15:00",
-        "temp": 28,
-        "rain_prob": 98,
-        "precip_mm": 2.1,
+        "temp": 29,
+        "rain_prob": 67,
+        "precip_mm": 1.4,
         "code": 80,
         "desc": "分散阵雨",
         "icon": "rain",
@@ -90,32 +90,32 @@
       },
       {
         "hour": "18:00",
-        "temp": 26,
-        "rain_prob": 98,
-        "precip_mm": 1.2,
-        "code": 55,
-        "desc": "持续细雨",
-        "icon": "rain",
-        "is_evening_range": true
-      },
-      {
-        "hour": "21:00",
-        "temp": 25,
-        "rain_prob": 72,
-        "precip_mm": 0.3,
+        "temp": 29,
+        "rain_prob": 92,
+        "precip_mm": 0.1,
         "code": 51,
         "desc": "毛毛细雨",
         "icon": "drizzle",
         "is_evening_range": true
       },
       {
+        "hour": "21:00",
+        "temp": 25,
+        "rain_prob": 67,
+        "precip_mm": 2.8,
+        "code": 81,
+        "desc": "中等阵雨",
+        "icon": "rain",
+        "is_evening_range": true
+      },
+      {
         "hour": "23:00",
-        "temp": 24,
-        "rain_prob": 35,
-        "precip_mm": 0.0,
-        "code": 3,
-        "desc": "多云阴天",
-        "icon": "cloud",
+        "temp": 25,
+        "rain_prob": 55,
+        "precip_mm": 1.1,
+        "code": 55,
+        "desc": "持续细雨",
+        "icon": "rain",
         "is_evening_range": false
       }
     ]
@@ -128,11 +128,11 @@
         "id": "work-01",
         "rank": "01",
         "tag": "Cisco",
-        "title": "Bringing enterprise AI to private data with Cisco and H2O.ai",
-        "takeaway": "Cisco 架构要点：Cisco and H2O.ai are partnering to help organizations build AI applications around enterprise data with Cisco Secure AI Factory…",
+        "title": "Data center modernization: The potential $21.7M impact of Cisco UCS",
+        "takeaway": "Cisco 架构要点：You can’t build an AI-ready future on rigid legacy infrastructure.",
         "source": "Cisco Data Center",
-        "published": "12-02 00:00",
-        "url": "https://blogs.cisco.com/datacenter/bringing-enterprise-ai-to-private-data-with-cisco-and-h2o-ai/"
+        "published": "12-09 04:33",
+        "url": "https://blogs.cisco.com/datacenter/data-center-modernization-the-potential-21-7m-impact-of-cisco-ucs/"
       },
       {
         "id": "work-02",
@@ -148,31 +148,31 @@
         "id": "work-03",
         "rank": "03",
         "tag": "AI DC",
-        "title": "Anthropic is recruiting data center community engagement managers across Australia, Canada, and the US",
-        "takeaway": "数据中心要点：Successful applicants would serve as an “on-the-ground presence” in the communities where Anthropic’s data centers are built and…",
+        "title": "Sponsored: Why your liquid cooling investment needs dedicated power protection",
+        "takeaway": "数据中心要点：Most enterprise operators don't ask about CDU backup power until it's too late.",
         "source": "Data Center Dynamics",
-        "published": "12-08 00:45",
-        "url": "https://www.datacenterdynamics.com/en/news/anthropic-is-recruiting-data-center-community-engagement-managers-across-australia-canada-and-the-us/"
+        "published": "12-09 00:00",
+        "url": "https://www.datacenterdynamics.com/en/opinions/why-your-liquid-cooling-investment-needs-dedicated-power-protection/"
       },
       {
         "id": "work-04",
         "rank": "04",
         "tag": "AI 前沿",
-        "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-        "takeaway": "模型/工程要点：New algorithm is wildly impractical.",
-        "source": "Ars Technica",
-        "published": "12-02 03:17",
-        "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+        "title": "Agent Experience: New features for you and your AI agent in developer docs",
+        "takeaway": "模型/工程要点：New For AI features in DevNet docs help your AI agent read them: copy a page as Markdown, download full docs, or pass a link to…",
+        "source": "Cisco Blog",
+        "published": "12-09 00:42",
+        "url": "https://blogs.cisco.com/cisco-devnet/agent-experience-features"
       },
       {
         "id": "work-05",
         "rank": "05",
-        "tag": "NVIDIA 网络",
-        "title": "NVIDIA Kyber Galaxy is bringing Vera Rubin NVL72 to Space",
-        "takeaway": "AI 互连要点：This week, NVIDIA showed its purpose-built Vera Rubin NVL72 for space applications, the in what it calls the NVIDIA Kyber Galaxy…",
-        "source": "ServeTheHome",
-        "published": "12-03 11:23",
-        "url": "https://www.servethehome.com/nvidia-kyber-galaxy-is-bringing-vera-rubin-nvl72-to-space/"
+        "tag": "Cisco",
+        "title": "Bringing enterprise AI to private data with Cisco and H2O.ai",
+        "takeaway": "Cisco 架构要点：Cisco and H2O.ai are partnering to help organizations build AI applications around enterprise data with Cisco Secure AI Factory…",
+        "source": "Cisco Data Center",
+        "published": "12-02 00:00",
+        "url": "https://blogs.cisco.com/datacenter/bringing-enterprise-ai-to-private-data-with-cisco-and-h2o-ai/"
       }
     ]
   },
@@ -183,53 +183,53 @@
         "id": "pga",
         "tour_name": "PGA Tour",
         "tour_zh": "美巡赛",
-        "event_name": "Hero World Challenge",
+        "event_name": "PGA Tour Q-School presented by Korn Ferry",
         "venue": "",
-        "state": "post",
-        "state_zh": "已完赛",
-        "status_detail": "Final",
+        "state": "pre",
+        "state_zh": "即将开赛",
+        "status_detail": "Scheduled",
         "leaders": [
           {
             "pos": "1",
-            "player": "Scottie Scheffler",
+            "player": "Kevin Tway",
             "country": "USA",
-            "score": "-22",
-            "rounds": "-5 / -5 / -4 / -8"
+            "score": "E",
+            "rounds": "Scheduled"
           },
           {
             "pos": "2",
-            "player": "Cameron Young",
+            "player": "Peter Malnati",
             "country": "USA",
-            "score": "-20",
-            "rounds": "-2 / -3 / -8 / -7"
+            "score": "E",
+            "rounds": "Scheduled"
           },
           {
             "pos": "3",
-            "player": "Si Woo Kim",
-            "country": "South Korea",
-            "score": "-14",
-            "rounds": "-2 / -4 / -6 / -2"
+            "player": "Tommy Cocha",
+            "country": "Argentina",
+            "score": "E",
+            "rounds": "Scheduled"
           },
           {
             "pos": "4",
-            "player": "Xander Schauffele",
+            "player": "Zack Fischer",
             "country": "USA",
-            "score": "-14",
-            "rounds": "-6 / -3 / -4 / -1"
+            "score": "E",
+            "rounds": "Scheduled"
           },
           {
             "pos": "5",
-            "player": "Sam Burns",
-            "country": "USA",
-            "score": "-14",
-            "rounds": "-5 / -1 / -8 / E"
+            "player": "Alejandro Tosti",
+            "country": "Argentina",
+            "score": "E",
+            "rounds": "Scheduled"
           },
           {
             "pos": "6",
-            "player": "J.J. Spaun",
-            "country": "USA",
-            "score": "-13",
-            "rounds": "-2 / -6 / -4 / -1"
+            "player": "Joey Savoie",
+            "country": "Canada",
+            "score": "E",
+            "rounds": "Scheduled"
           }
         ],
         "url": "https://www.espn.com/golf/leaderboard/_/tour/pga",
@@ -295,53 +295,53 @@
         "id": "eur",
         "tour_name": "DP World Tour",
         "tour_zh": "欧巡赛",
-        "event_name": "Capital.com Australian Open",
+        "event_name": "AfrAsia Bank Mauritius Open",
         "venue": "",
-        "state": "post",
-        "state_zh": "已完赛",
-        "status_detail": "Final",
+        "state": "pre",
+        "state_zh": "即将开赛",
+        "status_detail": "Scheduled",
         "leaders": [
           {
             "pos": "1",
-            "player": "Joaquín Niemann",
-            "country": "Chile",
-            "score": "-14",
-            "rounds": "-5 / -3 / -5 / -1"
+            "player": "Renato Paratore",
+            "country": "Italy",
+            "score": "E",
+            "rounds": "Scheduled"
           },
           {
             "pos": "2",
-            "player": "Ryo Hisatsune",
-            "country": "Japan",
-            "score": "-14",
-            "rounds": "-3 / +1 / -4 / -8"
+            "player": "Jaco Prinsloo",
+            "country": "South Africa",
+            "score": "E",
+            "rounds": "Scheduled"
           },
           {
             "pos": "3",
-            "player": "Min Woo Lee",
-            "country": "Australia",
-            "score": "-13",
-            "rounds": "-1 / -1 / -5 / -6"
+            "player": "Allen John",
+            "country": "Germany",
+            "score": "E",
+            "rounds": "Scheduled"
           },
           {
             "pos": "4",
-            "player": "Marc Leishman",
+            "player": "Cameron John",
             "country": "Australia",
-            "score": "-12",
-            "rounds": "-5 / -2 / -2 / -3"
+            "score": "E",
+            "rounds": "Scheduled"
           },
           {
             "pos": "5",
-            "player": "Elvis Smylie",
-            "country": "Australia",
-            "score": "-11",
-            "rounds": "-2 / E / -7 / -2"
+            "player": "Pablo Ereño",
+            "country": "Spain",
+            "score": "E",
+            "rounds": "Scheduled"
           },
           {
             "pos": "6",
-            "player": "Byeong Hun An",
-            "country": "South Korea",
-            "score": "-11",
-            "rounds": "-3 / -2 / -4 / -2"
+            "player": "Ben Van Wyk",
+            "country": "South Africa",
+            "score": "E",
+            "rounds": "Scheduled"
           }
         ],
         "url": "https://www.espn.com/golf/leaderboard/_/tour/eur",
@@ -350,32 +350,32 @@
     ],
     "gear_news": [
       {
-        "title": "TaylorMade Reportedly Sold for $2.85 Billion",
-        "summary": "It’s not a done deal yet. The post TaylorMade Reportedly Sold for $2.85 Billion appeared first on MyGolfSpy .",
+        "title": "It’s Not Easy Following Up A Smash Hit But Don’t Tour Edge That",
+        "summary": "Meet the 2027 Exotics 2.0 drivers The post It’s Not Easy Following Up A Smash Hit But Don’t Tour Edge That app…",
         "source": "MyGolfSpy",
-        "published": "12-08 08:39",
+        "published": "12-08 22:01",
+        "url": "https://mygolfspy.com/news-opinion/its-not-easy-following-up-a-smash-hit-but-dont-tour-edge-that/"
+      },
+      {
+        "title": "Combo Brazing Is Back: What Tour Edge’s New Exotics 2.0 Fairways Are Really Chasing",
+        "summary": "Combo Brazing is back. The post Combo Brazing Is Back: What Tour Edge’s New Exotics 2.0 Fairways Are Really Ch…",
+        "source": "MyGolfSpy",
+        "published": "12-08 22:00",
+        "url": "https://mygolfspy.com/news-opinion/combo-brazing-is-back-what-tour-edges-new-exotics-2-0-fairways-are-really-chasing/"
+      },
+      {
+        "title": "TaylorMade Reportedly Sold For $2.85 Billion",
+        "summary": "It’s not a done deal yet. The post TaylorMade Reportedly Sold For $2.85 Billion appeared first on MyGolfSpy .",
+        "source": "MyGolfSpy",
+        "published": "12-08 20:38",
         "url": "https://mygolfspy.com/news-opinion/taylormade-reportedly-sold-for-2-85-billion/"
       },
       {
-        "title": "Attention Costco Shoppers! A new Kirkland 4-piece golf ball is coming",
-        "summary": "The Kirkland Signature Tour Performance just landed on the USGA conforming list. If you’re keeping score at ho…",
+        "title": "The 10 Biggest Golf Equipment Surprises Of 2026",
+        "summary": "A full year of testing produces dozens of small surprises: a budget club manufacturer that outshines a flagshi…",
         "source": "MyGolfSpy",
-        "published": "12-08 01:35",
-        "url": "https://mygolfspy.com/news-opinion/attention-costco-shoppers-a-new-kirkland-4-piece-golf-ball-is-coming/"
-      },
-      {
-        "title": "7-Wood, Hybrid, 4-Iron, Utility: Which Club Should You Play?",
-        "summary": "Is a 7-wood worth the hype? The post 7-Wood, Hybrid, 4-Iron, Utility: Which Club Should You Play? appeared fir…",
-        "source": "MyGolfSpy",
-        "published": "12-07 20:05",
-        "url": "https://mygolfspy.com/labs/7-wood-vs-hybrid-vs-4-iron-test/"
-      },
-      {
-        "title": "“Don’t Sway Off the Ball.” Myth Or Fact? Here’s What Tour Players Do",
-        "summary": "I’m not sure I’ve ever found a place where my love of math and my love of golf overlap the way they do in some…",
-        "source": "MyGolfSpy",
-        "published": "12-07 20:04",
-        "url": "https://mygolfspy.com/news-opinion/dont-sway-off-the-ball-myth-or-fact-heres-what-tour-players-do/"
+        "published": "12-08 20:05",
+        "url": "https://mygolfspy.com/news-opinion/the-10-biggest-golf-equipment-surprises-of-2026/"
       }
     ]
   },
@@ -388,7 +388,7 @@
         "tournament": "CS2 Major · 淘汰赛八强",
         "tier": "Major",
         "status": "completed",
-        "time_label": "昨夜 12-07 22:00",
+        "time_label": "昨夜 12-08 22:00",
         "format": "BO3",
         "team_a": "Team Vitality",
         "team_b": "Team Spirit",
@@ -405,7 +405,7 @@
         "tournament": "BLAST Premier · 焦点战",
         "tier": "BLAST",
         "status": "completed",
-        "time_label": "昨夜 12-07 19:30",
+        "time_label": "昨夜 12-08 19:30",
         "format": "BO3",
         "team_a": "NAVI",
         "team_b": "G2 Esports",
@@ -422,7 +422,7 @@
         "tournament": "LCK Cup / 焦点德比",
         "tier": "LCK",
         "status": "completed",
-        "time_label": "昨夜 12-07 18:00",
+        "time_label": "昨夜 12-08 18:00",
         "format": "BO3",
         "team_a": "T1",
         "team_b": "Gen.G",
@@ -439,7 +439,7 @@
         "tournament": "LPL 季前焦点对决",
         "tier": "LPL",
         "status": "completed",
-        "time_label": "昨夜 12-07 17:00",
+        "time_label": "昨夜 12-08 17:00",
         "format": "BO3",
         "team_a": "BLG",
         "team_b": "TES",
@@ -456,7 +456,7 @@
         "tournament": "IEM / Major · 半决赛预告",
         "tier": "IEM",
         "status": "upcoming",
-        "time_label": "今晚 12-08 21:00 (GMT+8)",
+        "time_label": "今晚 12-09 21:00 (GMT+8)",
         "format": "BO3",
         "team_a": "FaZe Clan",
         "team_b": "MOUZ",
@@ -473,7 +473,7 @@
         "tournament": "LCK / LPL 国际前哨赛程",
         "tier": "LCK",
         "status": "upcoming",
-        "time_label": "明日 12-09 17:00 (GMT+8)",
+        "time_label": "明日 12-10 17:00 (GMT+8)",
         "format": "BO3",
         "team_a": "HLE",
         "team_b": "DK",
@@ -488,31 +488,31 @@
     "news_ticker": [
       {
         "game": "CS2",
-        "title": "Valve releases December VRS",
-        "source": "HLTV",
-        "published": "12-08 06:01",
-        "url": "https://www.hltv.org/news/46206/valve-releases-december-vrs"
-      },
-      {
-        "game": "CS2",
-        "title": "daps parts ways with NRG",
-        "source": "HLTV",
-        "published": "12-08 03:16",
-        "url": "https://www.hltv.org/news/46205/daps-parts-ways-with-nrg"
-      },
-      {
-        "game": "CS2",
-        "title": "Xizt on Krimbo: \"He's been a leader for us since day one\"",
-        "source": "HLTV",
-        "published": "12-08 00:48",
-        "url": "https://www.hltv.org/news/46193/xizt-on-krimbo-hes-been-a-leader-for-us-since-day-one"
-      },
-      {
-        "game": "CS2",
         "title": "Short news: Week 47",
         "source": "HLTV",
-        "published": "12-07 21:37",
+        "published": "12-09 04:00",
         "url": "https://www.hltv.org/news/46117/short-news-week-47"
+      },
+      {
+        "game": "CS2",
+        "title": "Media: Legacy turn to luchov as insani alternative",
+        "source": "HLTV",
+        "published": "12-09 00:50",
+        "url": "https://www.hltv.org/news/46208/media-legacy-turn-to-luchov-as-insani-alternative"
+      },
+      {
+        "game": "CS2",
+        "title": "huNter-: \"The last couple of months were one of the toughest periods in my career, but we just kept believing\"",
+        "source": "HLTV",
+        "published": "12-08 20:30",
+        "url": "https://www.hltv.org/news/46190/hunter-the-last-couple-of-months-were-one-of-the-toughest-periods-in-my-career-but-we-just-kept-believing"
+      },
+      {
+        "game": "CS2",
+        "title": "mithR leaves JiJieHao",
+        "source": "HLTV",
+        "published": "12-08 18:58",
+        "url": "https://www.hltv.org/news/46207/mithr-leaves-jijiehao"
       }
     ]
   },
@@ -534,7 +534,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Dune+Part+Three",
-        "days_left": 10
+        "days_left": 9
       },
       {
         "id": "avengers-doomsday",
@@ -551,7 +551,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Doomsday",
-        "days_left": 10
+        "days_left": 9
       },
       {
         "id": "shenteng-cny-2027",
@@ -568,7 +568,7 @@
           "rt": "—"
         },
         "url": "https://movie.douban.com/",
-        "days_left": 60
+        "days_left": 59
       },
       {
         "id": "avengers-secret-wars",
@@ -585,7 +585,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Secret+Wars",
-        "days_left": 374
+        "days_left": 373
       },
       {
         "id": "the-odyssey",
@@ -602,7 +602,7 @@
           "rt": "92%"
         },
         "url": "https://www.imdb.com/find/?q=The+Odyssey+Christopher+Nolan",
-        "days_left": -144
+        "days_left": -145
       }
     ],
     "streaming_picks": [
