@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "JMH Daily Hub",
-    "edition_date": "2026-12-09",
-    "edition_label": "2026 年 12 月 09 日 · 周三",
-    "generated_at": "2026-12-09 14:54:34 GMT+8",
+    "edition_date": "2026-12-10",
+    "edition_label": "2026 年 12 月 10 日 · 周四",
+    "generated_at": "2026-12-10 18:34:42 GMT+8",
     "timezone": "Asia/Kuala_Lumpur (GMT+8)",
     "estimated_read_minutes": 5
   },
@@ -14,36 +14,36 @@
       "lon": 101.6917
     },
     "is_live": true,
-    "updated_at": "14:54 GMT+8",
+    "updated_at": "18:34 GMT+8",
     "current": {
-      "temp": 28.9,
-      "feels_like": 35.0,
-      "humidity": 80,
-      "wind_kmh": 4.5,
-      "desc": "分散阵雨",
-      "icon": "rain",
+      "temp": 26.3,
+      "feels_like": 32.3,
+      "humidity": 90,
+      "wind_kmh": 2.7,
+      "desc": "毛毛细雨",
+      "icon": "drizzle",
       "temp_min": 25,
       "temp_max": 32,
-      "uv_max": 8.1,
-      "sunrise": "07:06",
+      "uv_max": 7.3,
+      "sunrise": "07:07",
       "sunset": "19:04"
     },
     "storm_alert": {
       "level": "high",
       "label": "午后雷暴高发",
-      "detail": "13:00–18:00 最高降雨概率 94%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
+      "detail": "13:00–18:00 最高降雨概率 93%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
     },
     "range_verdict": {
       "status": "stop",
       "badge": "红灯 · 避雷歇脚",
       "headline": "今晚不建议去打 150 颗球",
-      "reason": "18:00–21:00 降雨/雷暴概率高达 92%（峰值 2.8mm），球场易拉雷暴警报，建议在家练推杆垫。"
+      "reason": "18:00–21:00 降雨/雷暴概率高达 93%（峰值 0.4mm），球场易拉雷暴警报，建议在家练推杆垫。"
     },
     "saturday_tee": {
       "date": "2026-12-12",
       "label": "周六早场 (12-12)",
-      "temp_range": "24°–32°C",
-      "rain_prob": 6,
+      "temp_range": "25°–31°C",
+      "rain_prob": 18,
       "verdict": "早场窗口极佳！建议抢 07:30 前第一波开球",
       "status": "go"
     },
@@ -51,17 +51,17 @@
       {
         "hour": "06:00",
         "temp": 25,
-        "rain_prob": 5,
+        "rain_prob": 4,
         "precip_mm": 0.0,
-        "code": 45,
-        "desc": "轻雾",
+        "code": 3,
+        "desc": "多云阴天",
         "icon": "cloud",
         "is_evening_range": false
       },
       {
         "hour": "09:00",
         "temp": 28,
-        "rain_prob": 13,
+        "rain_prob": 0,
         "precip_mm": 0.0,
         "code": 3,
         "desc": "多云阴天",
@@ -70,8 +70,8 @@
       },
       {
         "hour": "12:00",
-        "temp": 32,
-        "rain_prob": 30,
+        "temp": 31,
+        "rain_prob": 17,
         "precip_mm": 0.0,
         "code": 3,
         "desc": "多云阴天",
@@ -80,19 +80,19 @@
       },
       {
         "hour": "15:00",
-        "temp": 29,
-        "rain_prob": 67,
-        "precip_mm": 1.4,
-        "code": 80,
-        "desc": "分散阵雨",
-        "icon": "rain",
+        "temp": 30,
+        "rain_prob": 71,
+        "precip_mm": 0.7,
+        "code": 53,
+        "desc": "小雨",
+        "icon": "drizzle",
         "is_evening_range": false
       },
       {
         "hour": "18:00",
-        "temp": 29,
-        "rain_prob": 92,
-        "precip_mm": 0.1,
+        "temp": 26,
+        "rain_prob": 93,
+        "precip_mm": 0.4,
         "code": 51,
         "desc": "毛毛细雨",
         "icon": "drizzle",
@@ -100,21 +100,21 @@
       },
       {
         "hour": "21:00",
-        "temp": 25,
+        "temp": 26,
         "rain_prob": 67,
-        "precip_mm": 2.8,
-        "code": 81,
-        "desc": "中等阵雨",
-        "icon": "rain",
+        "precip_mm": 0.0,
+        "code": 3,
+        "desc": "多云阴天",
+        "icon": "cloud",
         "is_evening_range": true
       },
       {
         "hour": "23:00",
         "temp": 25,
-        "rain_prob": 55,
-        "precip_mm": 1.1,
-        "code": 55,
-        "desc": "持续细雨",
+        "rain_prob": 27,
+        "precip_mm": 1.5,
+        "code": 80,
+        "desc": "分散阵雨",
         "icon": "rain",
         "is_evening_range": false
       }
@@ -148,21 +148,21 @@
         "id": "work-03",
         "rank": "03",
         "tag": "AI DC",
-        "title": "Sponsored: Why your liquid cooling investment needs dedicated power protection",
-        "takeaway": "数据中心要点：Most enterprise operators don't ask about CDU backup power until it's too late.",
+        "title": "Meta vows off NDAs for data center projects",
+        "takeaway": "数据中心要点：Follows suit of fellow hyperscalers",
         "source": "Data Center Dynamics",
-        "published": "12-09 00:00",
-        "url": "https://www.datacenterdynamics.com/en/opinions/why-your-liquid-cooling-investment-needs-dedicated-power-protection/"
+        "published": "12-10 18:07",
+        "url": "https://www.datacenterdynamics.com/en/news/meta-vows-off-ndas-for-data-center-projects/"
       },
       {
         "id": "work-04",
         "rank": "04",
         "tag": "AI 前沿",
-        "title": "Agent Experience: New features for you and your AI agent in developer docs",
-        "takeaway": "模型/工程要点：New For AI features in DevNet docs help your AI agent read them: copy a page as Markdown, download full docs, or pass a link to…",
-        "source": "Cisco Blog",
-        "published": "12-09 00:42",
-        "url": "https://blogs.cisco.com/cisco-devnet/agent-experience-features"
+        "title": "Nscale and Anyscale end acquisition talks, construction paused at Anthropic Monarch campus",
+        "takeaway": "模型/工程要点：Neocloud's IPO also delayed",
+        "source": "Data Center Dynamics",
+        "published": "12-10 18:27",
+        "url": "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/"
       },
       {
         "id": "work-05",
@@ -350,32 +350,32 @@
     ],
     "gear_news": [
       {
-        "title": "It’s Not Easy Following Up A Smash Hit But Don’t Tour Edge That",
-        "summary": "Meet the 2027 Exotics 2.0 drivers The post It’s Not Easy Following Up A Smash Hit But Don’t Tour Edge That app…",
+        "title": "Clearlake Buys Troon Golf for $2 Billion, Golf’s PE Merry-Go-Round Keeps Spinning",
+        "summary": "Deal includes some familiar names. The post Clearlake Buys Troon Golf for $2 Billion, Golf’s PE Merry-Go-Round…",
         "source": "MyGolfSpy",
-        "published": "12-08 22:01",
-        "url": "https://mygolfspy.com/news-opinion/its-not-easy-following-up-a-smash-hit-but-dont-tour-edge-that/"
+        "published": "12-09 23:39",
+        "url": "https://mygolfspy.com/news-opinion/clearlake-buys-troon-golf-for-2-billion-golfs-pe-merry-go-round-keeps-spinning/"
       },
       {
-        "title": "Combo Brazing Is Back: What Tour Edge’s New Exotics 2.0 Fairways Are Really Chasing",
-        "summary": "Combo Brazing is back. The post Combo Brazing Is Back: What Tour Edge’s New Exotics 2.0 Fairways Are Really Ch…",
+        "title": "These 5 Tour Players Gained The Most Distance In 2026. Here’s What They Changed.",
+        "summary": "Cobra has two players who saw big distance gains. The post These 5 Tour Players Gained The Most Distance In 20…",
         "source": "MyGolfSpy",
-        "published": "12-08 22:00",
-        "url": "https://mygolfspy.com/news-opinion/combo-brazing-is-back-what-tour-edges-new-exotics-2-0-fairways-are-really-chasing/"
+        "published": "12-09 20:05",
+        "url": "https://mygolfspy.com/news-opinion/these-5-tour-players-gained-the-most-distance-in-2026-heres-what-they-changed/"
       },
       {
-        "title": "TaylorMade Reportedly Sold For $2.85 Billion",
-        "summary": "It’s not a done deal yet. The post TaylorMade Reportedly Sold For $2.85 Billion appeared first on MyGolfSpy .",
+        "title": "5 Things Our Testing Taught Us That Marketing Won’t Tell You",
+        "summary": "It’s that time of year again. New golf clubs are starting to come to market and with them comes the annual wav…",
         "source": "MyGolfSpy",
-        "published": "12-08 20:38",
-        "url": "https://mygolfspy.com/news-opinion/taylormade-reportedly-sold-for-2-85-billion/"
+        "published": "12-09 20:04",
+        "url": "https://mygolfspy.com/news-opinion/5-things-our-testing-taught-us-that-marketing-wont-tell-you/"
       },
       {
-        "title": "The 10 Biggest Golf Equipment Surprises Of 2026",
-        "summary": "A full year of testing produces dozens of small surprises: a budget club manufacturer that outshines a flagshi…",
+        "title": "Titleist TruFeel (2026) Ball Lab: What The Data Says About Titleist’s $25 Ball",
+        "summary": "The 2026 Titleist TruFeel is a two-piece ionomer ball priced at $24.99 a dozen. It’s built for feel-focused go…",
         "source": "MyGolfSpy",
-        "published": "12-08 20:05",
-        "url": "https://mygolfspy.com/news-opinion/the-10-biggest-golf-equipment-surprises-of-2026/"
+        "published": "12-09 20:04",
+        "url": "https://mygolfspy.com/labs/titleist-trufeel-2026-ball-lab-what-the-data-says-about-titleists-25-ball/"
       }
     ]
   },
@@ -388,7 +388,7 @@
         "tournament": "CS2 Major · 淘汰赛八强",
         "tier": "Major",
         "status": "completed",
-        "time_label": "昨夜 12-08 22:00",
+        "time_label": "昨夜 12-09 22:00",
         "format": "BO3",
         "team_a": "Team Vitality",
         "team_b": "Team Spirit",
@@ -405,7 +405,7 @@
         "tournament": "BLAST Premier · 焦点战",
         "tier": "BLAST",
         "status": "completed",
-        "time_label": "昨夜 12-08 19:30",
+        "time_label": "昨夜 12-09 19:30",
         "format": "BO3",
         "team_a": "NAVI",
         "team_b": "G2 Esports",
@@ -422,7 +422,7 @@
         "tournament": "LCK Cup / 焦点德比",
         "tier": "LCK",
         "status": "completed",
-        "time_label": "昨夜 12-08 18:00",
+        "time_label": "昨夜 12-09 18:00",
         "format": "BO3",
         "team_a": "T1",
         "team_b": "Gen.G",
@@ -439,7 +439,7 @@
         "tournament": "LPL 季前焦点对决",
         "tier": "LPL",
         "status": "completed",
-        "time_label": "昨夜 12-08 17:00",
+        "time_label": "昨夜 12-09 17:00",
         "format": "BO3",
         "team_a": "BLG",
         "team_b": "TES",
@@ -456,7 +456,7 @@
         "tournament": "IEM / Major · 半决赛预告",
         "tier": "IEM",
         "status": "upcoming",
-        "time_label": "今晚 12-09 21:00 (GMT+8)",
+        "time_label": "今晚 12-10 21:00 (GMT+8)",
         "format": "BO3",
         "team_a": "FaZe Clan",
         "team_b": "MOUZ",
@@ -473,7 +473,7 @@
         "tournament": "LCK / LPL 国际前哨赛程",
         "tier": "LCK",
         "status": "upcoming",
-        "time_label": "明日 12-10 17:00 (GMT+8)",
+        "time_label": "明日 12-11 17:00 (GMT+8)",
         "format": "BO3",
         "team_a": "HLE",
         "team_b": "DK",
@@ -490,29 +490,29 @@
         "game": "CS2",
         "title": "Short news: Week 47",
         "source": "HLTV",
-        "published": "12-09 04:00",
+        "published": "12-10 17:42",
         "url": "https://www.hltv.org/news/46117/short-news-week-47"
       },
       {
         "game": "CS2",
-        "title": "Media: Legacy turn to luchov as insani alternative",
+        "title": "Live updates from PGL Major Singapore quarter-finals",
         "source": "HLTV",
-        "published": "12-09 00:50",
-        "url": "https://www.hltv.org/news/46208/media-legacy-turn-to-luchov-as-insani-alternative"
+        "published": "12-10 16:30",
+        "url": "https://www.hltv.org/news/46220/live-updates-from-pgl-major-singapore-quarter-finals"
       },
       {
         "game": "CS2",
-        "title": "huNter-: \"The last couple of months were one of the toughest periods in my career, but we just kept believing\"",
+        "title": "On the ground at PGL Major Singapore playoffs",
         "source": "HLTV",
-        "published": "12-08 20:30",
-        "url": "https://www.hltv.org/news/46190/hunter-the-last-couple-of-months-were-one-of-the-toughest-periods-in-my-career-but-we-just-kept-believing"
+        "published": "12-10 16:09",
+        "url": "https://www.hltv.org/news/46219/on-the-ground-at-pgl-major-singapore-playoffs"
       },
       {
         "game": "CS2",
-        "title": "mithR leaves JiJieHao",
+        "title": "dumau on missing playoffs: \"It was a very big deal personally; it's like the second step to be a Major champion. But I believe one day I will make it\"",
         "source": "HLTV",
-        "published": "12-08 18:58",
-        "url": "https://www.hltv.org/news/46207/mithr-leaves-jijiehao"
+        "published": "12-10 04:33",
+        "url": "https://www.hltv.org/news/46194/dumau-on-missing-playoffs-it-was-a-very-big-deal-personally-its-like-the-second-step-to-be-a-major-champion-but-i-believe-one-day-i-will-make-it"
       }
     ]
   },
@@ -534,7 +534,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Dune+Part+Three",
-        "days_left": 9
+        "days_left": 8
       },
       {
         "id": "avengers-doomsday",
@@ -551,7 +551,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Doomsday",
-        "days_left": 9
+        "days_left": 8
       },
       {
         "id": "shenteng-cny-2027",
@@ -568,7 +568,7 @@
           "rt": "—"
         },
         "url": "https://movie.douban.com/",
-        "days_left": 59
+        "days_left": 58
       },
       {
         "id": "avengers-secret-wars",
@@ -585,7 +585,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Secret+Wars",
-        "days_left": 373
+        "days_left": 372
       },
       {
         "id": "the-odyssey",
@@ -602,7 +602,7 @@
           "rt": "92%"
         },
         "url": "https://www.imdb.com/find/?q=The+Odyssey+Christopher+Nolan",
-        "days_left": -145
+        "days_left": -146
       }
     ],
     "streaming_picks": [
