@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "JMH Daily Hub",
-    "edition_date": "2026-12-10",
-    "edition_label": "2026 年 12 月 10 日 · 周四",
-    "generated_at": "2026-12-10 18:34:42 GMT+8",
+    "edition_date": "2026-12-11",
+    "edition_label": "2026 年 12 月 11 日 · 周五",
+    "generated_at": "2026-12-11 19:39:36 GMT+8",
     "timezone": "Asia/Kuala_Lumpur (GMT+8)",
     "estimated_read_minutes": 5
   },
@@ -14,44 +14,44 @@
       "lon": 101.6917
     },
     "is_live": true,
-    "updated_at": "18:34 GMT+8",
+    "updated_at": "19:39 GMT+8",
     "current": {
-      "temp": 26.3,
-      "feels_like": 32.3,
+      "temp": 26.9,
+      "feels_like": 33.3,
       "humidity": 90,
-      "wind_kmh": 2.7,
-      "desc": "毛毛细雨",
-      "icon": "drizzle",
+      "wind_kmh": 2.2,
+      "desc": "多云阴天",
+      "icon": "cloud",
       "temp_min": 25,
       "temp_max": 32,
-      "uv_max": 7.3,
+      "uv_max": 7.8,
       "sunrise": "07:07",
       "sunset": "19:04"
     },
     "storm_alert": {
       "level": "high",
       "label": "午后雷暴高发",
-      "detail": "13:00–18:00 最高降雨概率 93%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
+      "detail": "13:00–18:00 最高降雨概率 99%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
     },
     "range_verdict": {
       "status": "stop",
       "badge": "红灯 · 避雷歇脚",
       "headline": "今晚不建议去打 150 颗球",
-      "reason": "18:00–21:00 降雨/雷暴概率高达 93%（峰值 0.4mm），球场易拉雷暴警报，建议在家练推杆垫。"
+      "reason": "18:00–21:00 降雨/雷暴概率高达 93%（峰值 0.1mm），球场易拉雷暴警报，建议在家练推杆垫。"
     },
     "saturday_tee": {
       "date": "2026-12-12",
       "label": "周六早场 (12-12)",
       "temp_range": "25°–31°C",
-      "rain_prob": 18,
+      "rain_prob": 10,
       "verdict": "早场窗口极佳！建议抢 07:30 前第一波开球",
       "status": "go"
     },
     "hourly_slots": [
       {
         "hour": "06:00",
-        "temp": 25,
-        "rain_prob": 4,
+        "temp": 26,
+        "rain_prob": 31,
         "precip_mm": 0.0,
         "code": 3,
         "desc": "多云阴天",
@@ -60,8 +60,8 @@
       },
       {
         "hour": "09:00",
-        "temp": 28,
-        "rain_prob": 0,
+        "temp": 26,
+        "rain_prob": 35,
         "precip_mm": 0.0,
         "code": 3,
         "desc": "多云阴天",
@@ -71,28 +71,28 @@
       {
         "hour": "12:00",
         "temp": 31,
-        "rain_prob": 17,
-        "precip_mm": 0.0,
-        "code": 3,
-        "desc": "多云阴天",
-        "icon": "cloud",
-        "is_evening_range": false
-      },
-      {
-        "hour": "15:00",
-        "temp": 30,
-        "rain_prob": 71,
-        "precip_mm": 0.7,
-        "code": 53,
-        "desc": "小雨",
+        "rain_prob": 37,
+        "precip_mm": 0.1,
+        "code": 51,
+        "desc": "毛毛细雨",
         "icon": "drizzle",
         "is_evening_range": false
       },
       {
+        "hour": "15:00",
+        "temp": 28,
+        "rain_prob": 95,
+        "precip_mm": 4.0,
+        "code": 95,
+        "desc": "雷阵雨",
+        "icon": "storm",
+        "is_evening_range": false
+      },
+      {
         "hour": "18:00",
-        "temp": 26,
+        "temp": 27,
         "rain_prob": 93,
-        "precip_mm": 0.4,
+        "precip_mm": 0.1,
         "code": 51,
         "desc": "毛毛细雨",
         "icon": "drizzle",
@@ -100,8 +100,8 @@
       },
       {
         "hour": "21:00",
-        "temp": 26,
-        "rain_prob": 67,
+        "temp": 27,
+        "rain_prob": 58,
         "precip_mm": 0.0,
         "code": 3,
         "desc": "多云阴天",
@@ -110,12 +110,12 @@
       },
       {
         "hour": "23:00",
-        "temp": 25,
-        "rain_prob": 27,
-        "precip_mm": 1.5,
-        "code": 80,
-        "desc": "分散阵雨",
-        "icon": "rain",
+        "temp": 26,
+        "rain_prob": 29,
+        "precip_mm": 0.0,
+        "code": 3,
+        "desc": "多云阴天",
+        "icon": "cloud",
         "is_evening_range": false
       }
     ]
@@ -148,21 +148,21 @@
         "id": "work-03",
         "rank": "03",
         "tag": "AI DC",
-        "title": "Meta vows off NDAs for data center projects",
-        "takeaway": "数据中心要点：Follows suit of fellow hyperscalers",
+        "title": "CDC plans 480MW data center campus outside Melbourne, Australia",
+        "takeaway": "数据中心要点：Takes over HyperDC's project near Geelong",
         "source": "Data Center Dynamics",
-        "published": "12-10 18:07",
-        "url": "https://www.datacenterdynamics.com/en/news/meta-vows-off-ndas-for-data-center-projects/"
+        "published": "12-11 16:59",
+        "url": "https://www.datacenterdynamics.com/en/news/cdc-plans-480mw-data-center-campus-outside-melbourne-australia/"
       },
       {
         "id": "work-04",
         "rank": "04",
         "tag": "AI 前沿",
-        "title": "Nscale and Anyscale end acquisition talks, construction paused at Anthropic Monarch campus",
-        "takeaway": "模型/工程要点：Neocloud's IPO also delayed",
-        "source": "Data Center Dynamics",
-        "published": "12-10 18:27",
-        "url": "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/"
+        "title": "Intel Arc Pro B70 Review: Fighting For Workstation Inference",
+        "takeaway": "模型/工程要点：Today we are taking a loot at Intel's top workstation video card for graphics and AI inference, the Arc Pro B70.",
+        "source": "ServeTheHome",
+        "published": "12-11 08:09",
+        "url": "https://www.servethehome.com/intel-arc-pro-b70-review-fighting-for-workstation-inference/"
       },
       {
         "id": "work-05",
@@ -185,51 +185,51 @@
         "tour_zh": "美巡赛",
         "event_name": "PGA Tour Q-School presented by Korn Ferry",
         "venue": "",
-        "state": "pre",
-        "state_zh": "即将开赛",
-        "status_detail": "Scheduled",
+        "state": "in",
+        "state_zh": "激战中",
+        "status_detail": "In Progress",
         "leaders": [
           {
             "pos": "1",
-            "player": "Kevin Tway",
+            "player": "Travis Trace",
             "country": "USA",
-            "score": "E",
-            "rounds": "Scheduled"
+            "score": "-6",
+            "rounds": "-6"
           },
           {
             "pos": "2",
-            "player": "Peter Malnati",
+            "player": "John Pak",
             "country": "USA",
-            "score": "E",
-            "rounds": "Scheduled"
+            "score": "-6",
+            "rounds": "-6"
           },
           {
             "pos": "3",
-            "player": "Tommy Cocha",
-            "country": "Argentina",
-            "score": "E",
-            "rounds": "Scheduled"
+            "player": "Adrien Dumont de Chassart",
+            "country": "Belgium",
+            "score": "-6",
+            "rounds": "-6"
           },
           {
             "pos": "4",
-            "player": "Zack Fischer",
+            "player": "Noah Goodwin",
             "country": "USA",
-            "score": "E",
-            "rounds": "Scheduled"
+            "score": "-5",
+            "rounds": "-5"
           },
           {
             "pos": "5",
-            "player": "Alejandro Tosti",
-            "country": "Argentina",
-            "score": "E",
-            "rounds": "Scheduled"
+            "player": "Charlie Crockett",
+            "country": "England",
+            "score": "-5",
+            "rounds": "-5"
           },
           {
             "pos": "6",
-            "player": "Joey Savoie",
-            "country": "Canada",
-            "score": "E",
-            "rounds": "Scheduled"
+            "player": "Luke Potter",
+            "country": "USA",
+            "score": "-5",
+            "rounds": "-5"
           }
         ],
         "url": "https://www.espn.com/golf/leaderboard/_/tour/pga",
@@ -297,51 +297,51 @@
         "tour_zh": "欧巡赛",
         "event_name": "AfrAsia Bank Mauritius Open",
         "venue": "",
-        "state": "pre",
-        "state_zh": "即将开赛",
-        "status_detail": "Scheduled",
+        "state": "in",
+        "state_zh": "激战中",
+        "status_detail": "In Progress",
         "leaders": [
           {
             "pos": "1",
-            "player": "Renato Paratore",
-            "country": "Italy",
-            "score": "E",
-            "rounds": "Scheduled"
+            "player": "Oihan Guillamoundeguy",
+            "country": "France",
+            "score": "-9",
+            "rounds": "-9"
           },
           {
             "pos": "2",
-            "player": "Jaco Prinsloo",
-            "country": "South Africa",
-            "score": "E",
-            "rounds": "Scheduled"
+            "player": "Julien Sale",
+            "country": "France",
+            "score": "-9",
+            "rounds": "-9"
           },
           {
             "pos": "3",
-            "player": "Allen John",
-            "country": "Germany",
-            "score": "E",
-            "rounds": "Scheduled"
+            "player": "Maxence Giboudot",
+            "country": "France",
+            "score": "-8",
+            "rounds": "-8"
           },
           {
             "pos": "4",
-            "player": "Cameron John",
-            "country": "Australia",
-            "score": "E",
-            "rounds": "Scheduled"
+            "player": "Jaco Ahlers",
+            "country": "South Africa",
+            "score": "-7",
+            "rounds": "-7"
           },
           {
             "pos": "5",
-            "player": "Pablo Ereño",
-            "country": "Spain",
-            "score": "E",
-            "rounds": "Scheduled"
+            "player": "Brandon Stone",
+            "country": "South Africa",
+            "score": "-7",
+            "rounds": "-7"
           },
           {
             "pos": "6",
-            "player": "Ben Van Wyk",
+            "player": "Hennie Du Plessis",
             "country": "South Africa",
-            "score": "E",
-            "rounds": "Scheduled"
+            "score": "-7",
+            "rounds": "-7"
           }
         ],
         "url": "https://www.espn.com/golf/leaderboard/_/tour/eur",
@@ -350,32 +350,32 @@
     ],
     "gear_news": [
       {
-        "title": "Clearlake Buys Troon Golf for $2 Billion, Golf’s PE Merry-Go-Round Keeps Spinning",
-        "summary": "Deal includes some familiar names. The post Clearlake Buys Troon Golf for $2 Billion, Golf’s PE Merry-Go-Round…",
+        "title": "TaylorMade Has A New Owner",
+        "summary": "TaylorMade goes to a Korean apparel company, not private equity. The post TaylorMade Has A New Owner appeared …",
         "source": "MyGolfSpy",
-        "published": "12-09 23:39",
-        "url": "https://mygolfspy.com/news-opinion/clearlake-buys-troon-golf-for-2-billion-golfs-pe-merry-go-round-keeps-spinning/"
+        "published": "12-11 00:49",
+        "url": "https://mygolfspy.com/news-opinion/ff-exercises-its-right-taylormade-has-a-new-owner/"
       },
       {
-        "title": "These 5 Tour Players Gained The Most Distance In 2026. Here’s What They Changed.",
-        "summary": "Cobra has two players who saw big distance gains. The post These 5 Tour Players Gained The Most Distance In 20…",
+        "title": "TaylorMade Tipped Its Hand On Two New Irons",
+        "summary": "Spotted during WTGL... The post TaylorMade Tipped Its Hand On Two New Irons appeared first on MyGolfSpy .",
         "source": "MyGolfSpy",
-        "published": "12-09 20:05",
-        "url": "https://mygolfspy.com/news-opinion/these-5-tour-players-gained-the-most-distance-in-2026-heres-what-they-changed/"
+        "published": "12-10 20:03",
+        "url": "https://mygolfspy.com/news-opinion/taylormade-tipped-its-hand-on-two-new-irons/"
       },
       {
-        "title": "5 Things Our Testing Taught Us That Marketing Won’t Tell You",
-        "summary": "It’s that time of year again. New golf clubs are starting to come to market and with them comes the annual wav…",
+        "title": "We Tested Driver Attack Angle With Three Different Golf Balls. Here’s What Changed",
+        "summary": "During our 2026 Ball Test, we ran a special lab with our robot. What happens to your driver numbers when you h…",
         "source": "MyGolfSpy",
-        "published": "12-09 20:04",
-        "url": "https://mygolfspy.com/news-opinion/5-things-our-testing-taught-us-that-marketing-wont-tell-you/"
+        "published": "12-10 20:02",
+        "url": "https://mygolfspy.com/news-opinion/we-tested-driver-attack-angle-with-three-golf-balls-heres-what-changed/"
       },
       {
-        "title": "Titleist TruFeel (2026) Ball Lab: What The Data Says About Titleist’s $25 Ball",
-        "summary": "The 2026 Titleist TruFeel is a two-piece ionomer ball priced at $24.99 a dozen. It’s built for feel-focused go…",
+        "title": "Why Are Pros So Good In Bunkers? (What They Do Differently)",
+        "summary": "PGA Tour pros get up and down from greenside bunkers about 58 percent of the time. Scratch amateurs manage aro…",
         "source": "MyGolfSpy",
-        "published": "12-09 20:04",
-        "url": "https://mygolfspy.com/labs/titleist-trufeel-2026-ball-lab-what-the-data-says-about-titleists-25-ball/"
+        "published": "12-10 20:01",
+        "url": "https://mygolfspy.com/news-opinion/instruction/why-are-pros-so-good-in-bunkers-what-they-do-differently/"
       }
     ]
   },
@@ -388,7 +388,7 @@
         "tournament": "CS2 Major · 淘汰赛八强",
         "tier": "Major",
         "status": "completed",
-        "time_label": "昨夜 12-09 22:00",
+        "time_label": "昨夜 12-10 22:00",
         "format": "BO3",
         "team_a": "Team Vitality",
         "team_b": "Team Spirit",
@@ -405,7 +405,7 @@
         "tournament": "BLAST Premier · 焦点战",
         "tier": "BLAST",
         "status": "completed",
-        "time_label": "昨夜 12-09 19:30",
+        "time_label": "昨夜 12-10 19:30",
         "format": "BO3",
         "team_a": "NAVI",
         "team_b": "G2 Esports",
@@ -422,7 +422,7 @@
         "tournament": "LCK Cup / 焦点德比",
         "tier": "LCK",
         "status": "completed",
-        "time_label": "昨夜 12-09 18:00",
+        "time_label": "昨夜 12-10 18:00",
         "format": "BO3",
         "team_a": "T1",
         "team_b": "Gen.G",
@@ -439,7 +439,7 @@
         "tournament": "LPL 季前焦点对决",
         "tier": "LPL",
         "status": "completed",
-        "time_label": "昨夜 12-09 17:00",
+        "time_label": "昨夜 12-10 17:00",
         "format": "BO3",
         "team_a": "BLG",
         "team_b": "TES",
@@ -456,7 +456,7 @@
         "tournament": "IEM / Major · 半决赛预告",
         "tier": "IEM",
         "status": "upcoming",
-        "time_label": "今晚 12-10 21:00 (GMT+8)",
+        "time_label": "今晚 12-11 21:00 (GMT+8)",
         "format": "BO3",
         "team_a": "FaZe Clan",
         "team_b": "MOUZ",
@@ -473,7 +473,7 @@
         "tournament": "LCK / LPL 国际前哨赛程",
         "tier": "LCK",
         "status": "upcoming",
-        "time_label": "明日 12-11 17:00 (GMT+8)",
+        "time_label": "明日 12-12 17:00 (GMT+8)",
         "format": "BO3",
         "team_a": "HLE",
         "team_b": "DK",
@@ -488,31 +488,31 @@
     "news_ticker": [
       {
         "game": "CS2",
+        "title": "1win stun Vitality to reach Singapore Major semi-finals",
+        "source": "HLTV",
+        "published": "12-11 19:33",
+        "url": "https://www.hltv.org/news/46227/1win-stun-vitality-to-reach-singapore-major-semi-finals"
+      },
+      {
+        "game": "CS2",
         "title": "Short news: Week 47",
         "source": "HLTV",
-        "published": "12-10 17:42",
+        "published": "12-11 05:06",
         "url": "https://www.hltv.org/news/46117/short-news-week-47"
       },
       {
         "game": "CS2",
-        "title": "Live updates from PGL Major Singapore quarter-finals",
+        "title": "Aleksib: \"I feel happy for makazze, I know it's slightly personal and I think the NAVI Junior guys feel it as well\"",
         "source": "HLTV",
-        "published": "12-10 16:30",
-        "url": "https://www.hltv.org/news/46220/live-updates-from-pgl-major-singapore-quarter-finals"
+        "published": "12-11 03:59",
+        "url": "https://www.hltv.org/news/46226/aleksib-i-feel-happy-for-makazze-i-know-its-slightly-personal-and-i-think-the-navi-junior-guys-feel-it-as-well"
       },
       {
         "game": "CS2",
         "title": "On the ground at PGL Major Singapore playoffs",
         "source": "HLTV",
-        "published": "12-10 16:09",
+        "published": "12-11 02:59",
         "url": "https://www.hltv.org/news/46219/on-the-ground-at-pgl-major-singapore-playoffs"
-      },
-      {
-        "game": "CS2",
-        "title": "dumau on missing playoffs: \"It was a very big deal personally; it's like the second step to be a Major champion. But I believe one day I will make it\"",
-        "source": "HLTV",
-        "published": "12-10 04:33",
-        "url": "https://www.hltv.org/news/46194/dumau-on-missing-playoffs-it-was-a-very-big-deal-personally-its-like-the-second-step-to-be-a-major-champion-but-i-believe-one-day-i-will-make-it"
       }
     ]
   },
@@ -534,7 +534,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Dune+Part+Three",
-        "days_left": 8
+        "days_left": 7
       },
       {
         "id": "avengers-doomsday",
@@ -551,7 +551,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Doomsday",
-        "days_left": 8
+        "days_left": 7
       },
       {
         "id": "shenteng-cny-2027",
@@ -568,7 +568,7 @@
           "rt": "—"
         },
         "url": "https://movie.douban.com/",
-        "days_left": 58
+        "days_left": 57
       },
       {
         "id": "avengers-secret-wars",
@@ -585,7 +585,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Secret+Wars",
-        "days_left": 372
+        "days_left": 371
       },
       {
         "id": "the-odyssey",
@@ -602,7 +602,7 @@
           "rt": "92%"
         },
         "url": "https://www.imdb.com/find/?q=The+Odyssey+Christopher+Nolan",
-        "days_left": -146
+        "days_left": -147
       }
     ],
     "streaming_picks": [
