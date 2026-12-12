@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "JMH Daily Hub",
-    "edition_date": "2026-12-11",
-    "edition_label": "2026 年 12 月 11 日 · 周五",
-    "generated_at": "2026-12-11 19:39:36 GMT+8",
+    "edition_date": "2026-12-12",
+    "edition_label": "2026 年 12 月 12 日 · 周六",
+    "generated_at": "2026-12-12 19:54:55 GMT+8",
     "timezone": "Asia/Kuala_Lumpur (GMT+8)",
     "estimated_read_minutes": 5
   },
@@ -14,44 +14,44 @@
       "lon": 101.6917
     },
     "is_live": true,
-    "updated_at": "19:39 GMT+8",
+    "updated_at": "19:54 GMT+8",
     "current": {
-      "temp": 26.9,
-      "feels_like": 33.3,
-      "humidity": 90,
-      "wind_kmh": 2.2,
-      "desc": "多云阴天",
-      "icon": "cloud",
+      "temp": 26.0,
+      "feels_like": 32.4,
+      "humidity": 95,
+      "wind_kmh": 2.3,
+      "desc": "毛毛细雨",
+      "icon": "drizzle",
       "temp_min": 25,
-      "temp_max": 32,
-      "uv_max": 7.8,
-      "sunrise": "07:07",
-      "sunset": "19:04"
+      "temp_max": 31,
+      "uv_max": 8.1,
+      "sunrise": "07:08",
+      "sunset": "19:05"
     },
     "storm_alert": {
       "level": "high",
       "label": "午后雷暴高发",
-      "detail": "13:00–18:00 最高降雨概率 99%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
+      "detail": "13:00–18:00 最高降雨概率 98%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
     },
     "range_verdict": {
       "status": "stop",
       "badge": "红灯 · 避雷歇脚",
       "headline": "今晚不建议去打 150 颗球",
-      "reason": "18:00–21:00 降雨/雷暴概率高达 93%（峰值 0.1mm），球场易拉雷暴警报，建议在家练推杆垫。"
+      "reason": "18:00–21:00 降雨/雷暴概率高达 98%（峰值 1.8mm），球场易拉雷暴警报，建议在家练推杆垫。"
     },
     "saturday_tee": {
       "date": "2026-12-12",
       "label": "周六早场 (12-12)",
       "temp_range": "25°–31°C",
-      "rain_prob": 10,
-      "verdict": "早场窗口极佳！建议抢 07:30 前第一波开球",
-      "status": "go"
+      "rain_prob": 67,
+      "verdict": "早场降雨风险偏高，备好雨具或改订周日",
+      "status": "stop"
     },
     "hourly_slots": [
       {
         "hour": "06:00",
         "temp": 26,
-        "rain_prob": 31,
+        "rain_prob": 33,
         "precip_mm": 0.0,
         "code": 3,
         "desc": "多云阴天",
@@ -60,8 +60,8 @@
       },
       {
         "hour": "09:00",
-        "temp": 26,
-        "rain_prob": 35,
+        "temp": 28,
+        "rain_prob": 50,
         "precip_mm": 0.0,
         "code": 3,
         "desc": "多云阴天",
@@ -70,38 +70,38 @@
       },
       {
         "hour": "12:00",
-        "temp": 31,
-        "rain_prob": 37,
-        "precip_mm": 0.1,
-        "code": 51,
-        "desc": "毛毛细雨",
-        "icon": "drizzle",
+        "temp": 28,
+        "rain_prob": 73,
+        "precip_mm": 2.6,
+        "code": 81,
+        "desc": "中等阵雨",
+        "icon": "rain",
         "is_evening_range": false
       },
       {
         "hour": "15:00",
-        "temp": 28,
-        "rain_prob": 95,
-        "precip_mm": 4.0,
-        "code": 95,
-        "desc": "雷阵雨",
-        "icon": "storm",
+        "temp": 30,
+        "rain_prob": 89,
+        "precip_mm": 0.1,
+        "code": 51,
+        "desc": "毛毛细雨",
+        "icon": "drizzle",
         "is_evening_range": false
       },
       {
         "hour": "18:00",
         "temp": 27,
-        "rain_prob": 93,
-        "precip_mm": 0.1,
-        "code": 51,
-        "desc": "毛毛细雨",
-        "icon": "drizzle",
+        "rain_prob": 98,
+        "precip_mm": 1.8,
+        "code": 80,
+        "desc": "分散阵雨",
+        "icon": "rain",
         "is_evening_range": true
       },
       {
         "hour": "21:00",
-        "temp": 27,
-        "rain_prob": 58,
+        "temp": 26,
+        "rain_prob": 83,
         "precip_mm": 0.0,
         "code": 3,
         "desc": "多云阴天",
@@ -110,12 +110,12 @@
       },
       {
         "hour": "23:00",
-        "temp": 26,
-        "rain_prob": 29,
-        "precip_mm": 0.0,
-        "code": 3,
-        "desc": "多云阴天",
-        "icon": "cloud",
+        "temp": 25,
+        "rain_prob": 55,
+        "precip_mm": 0.1,
+        "code": 51,
+        "desc": "毛毛细雨",
+        "icon": "drizzle",
         "is_evening_range": false
       }
     ]
@@ -148,11 +148,11 @@
         "id": "work-03",
         "rank": "03",
         "tag": "AI DC",
-        "title": "CDC plans 480MW data center campus outside Melbourne, Australia",
-        "takeaway": "数据中心要点：Takes over HyperDC's project near Geelong",
+        "title": "Sea gets approval for 40MW data center in Singapore",
+        "takeaway": "数据中心要点：Will be located in Jurong Island Data Center Park",
         "source": "Data Center Dynamics",
-        "published": "12-11 16:59",
-        "url": "https://www.datacenterdynamics.com/en/news/cdc-plans-480mw-data-center-campus-outside-melbourne-australia/"
+        "published": "12-12 01:23",
+        "url": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/"
       },
       {
         "id": "work-04",
@@ -191,45 +191,45 @@
         "leaders": [
           {
             "pos": "1",
-            "player": "Travis Trace",
+            "player": "Davis Riley",
             "country": "USA",
-            "score": "-6",
-            "rounds": "-6"
+            "score": "-8",
+            "rounds": "-3 / -5"
           },
           {
             "pos": "2",
-            "player": "John Pak",
+            "player": "Travis Trace",
             "country": "USA",
-            "score": "-6",
-            "rounds": "-6"
+            "score": "-8",
+            "rounds": "-6 / -2"
           },
           {
             "pos": "3",
-            "player": "Adrien Dumont de Chassart",
-            "country": "Belgium",
-            "score": "-6",
-            "rounds": "-6"
+            "player": "Rico Hoey",
+            "country": "Philippines",
+            "score": "-7",
+            "rounds": "-2 / -5"
           },
           {
             "pos": "4",
-            "player": "Noah Goodwin",
+            "player": "John Marshall Butler",
             "country": "USA",
-            "score": "-5",
-            "rounds": "-5"
+            "score": "-6",
+            "rounds": "-1 / -5"
           },
           {
             "pos": "5",
-            "player": "Charlie Crockett",
-            "country": "England",
-            "score": "-5",
-            "rounds": "-5"
+            "player": "Thomas Ponder",
+            "country": "USA",
+            "score": "-6",
+            "rounds": "-2 / -4"
           },
           {
             "pos": "6",
-            "player": "Luke Potter",
+            "player": "Bryan Lee",
             "country": "USA",
-            "score": "-5",
-            "rounds": "-5"
+            "score": "-6",
+            "rounds": "-3 / -3"
           }
         ],
         "url": "https://www.espn.com/golf/leaderboard/_/tour/pga",
@@ -305,43 +305,43 @@
             "pos": "1",
             "player": "Oihan Guillamoundeguy",
             "country": "France",
-            "score": "-9",
-            "rounds": "-9"
+            "score": "-15",
+            "rounds": "-9 / -6"
           },
           {
             "pos": "2",
-            "player": "Julien Sale",
-            "country": "France",
-            "score": "-9",
-            "rounds": "-9"
+            "player": "George Coetzee",
+            "country": "South Africa",
+            "score": "-13",
+            "rounds": "-5 / -8"
           },
           {
             "pos": "3",
-            "player": "Maxence Giboudot",
+            "player": "Julien Sale",
             "country": "France",
-            "score": "-8",
-            "rounds": "-8"
+            "score": "-13",
+            "rounds": "-9 / -4"
           },
           {
             "pos": "4",
-            "player": "Jaco Ahlers",
+            "player": "Hennie Du Plessis",
             "country": "South Africa",
-            "score": "-7",
-            "rounds": "-7"
+            "score": "-12",
+            "rounds": "-7 / -5"
           },
           {
             "pos": "5",
-            "player": "Brandon Stone",
-            "country": "South Africa",
-            "score": "-7",
-            "rounds": "-7"
+            "player": "Maxence Giboudot",
+            "country": "France",
+            "score": "-12",
+            "rounds": "-8 / -4"
           },
           {
             "pos": "6",
-            "player": "Hennie Du Plessis",
+            "player": "Brandon Stone",
             "country": "South Africa",
-            "score": "-7",
-            "rounds": "-7"
+            "score": "-11",
+            "rounds": "-7 / -4"
           }
         ],
         "url": "https://www.espn.com/golf/leaderboard/_/tour/eur",
@@ -350,32 +350,32 @@
     ],
     "gear_news": [
       {
-        "title": "TaylorMade Has A New Owner",
-        "summary": "TaylorMade goes to a Korean apparel company, not private equity. The post TaylorMade Has A New Owner appeared …",
+        "title": "We Tested It: Your Golf Ball Changes Your Short-Game Flight More Than Your Wedge Does",
+        "summary": "We compared the spread in our 2026 Most Wanted wedge and ball tests, looking at launch, spin and descent on sh…",
         "source": "MyGolfSpy",
-        "published": "12-11 00:49",
-        "url": "https://mygolfspy.com/news-opinion/ff-exercises-its-right-taylormade-has-a-new-owner/"
+        "published": "12-11 20:05",
+        "url": "https://mygolfspy.com/news-opinion/we-tested-it-your-golf-ball-changes-your-short-game-flight-more-than-your-wedge-does/"
       },
       {
-        "title": "TaylorMade Tipped Its Hand On Two New Irons",
-        "summary": "Spotted during WTGL... The post TaylorMade Tipped Its Hand On Two New Irons appeared first on MyGolfSpy .",
+        "title": "Does Paying For A Club Fitting Get You Better Clubs? We Asked 2,500 Golfers",
+        "summary": "When we put together our fitting survey, one of the things I was most curious about was whether golfers think …",
         "source": "MyGolfSpy",
-        "published": "12-10 20:03",
-        "url": "https://mygolfspy.com/news-opinion/taylormade-tipped-its-hand-on-two-new-irons/"
+        "published": "12-11 20:04",
+        "url": "https://mygolfspy.com/news-opinion/does-paying-for-a-club-fitting-get-you-better-clubs-we-asked-2500-golfers/"
       },
       {
-        "title": "We Tested Driver Attack Angle With Three Different Golf Balls. Here’s What Changed",
-        "summary": "During our 2026 Ball Test, we ran a special lab with our robot. What happens to your driver numbers when you h…",
+        "title": "How To Be Single: My 7 Unwritten Rules Of Solo Golf",
+        "summary": "The rules of engagement for playing on your own. The post How To Be Single: My 7 Unwritten Rules Of Solo Golf …",
         "source": "MyGolfSpy",
-        "published": "12-10 20:02",
-        "url": "https://mygolfspy.com/news-opinion/we-tested-driver-attack-angle-with-three-golf-balls-heres-what-changed/"
+        "published": "12-11 20:04",
+        "url": "https://mygolfspy.com/news-opinion/how-to-be-single-my-7-unwritten-rules-of-solo-golf/"
       },
       {
-        "title": "Why Are Pros So Good In Bunkers? (What They Do Differently)",
-        "summary": "PGA Tour pros get up and down from greenside bunkers about 58 percent of the time. Scratch amateurs manage aro…",
+        "title": "Callaway Quantum Mini Spinner Review: Why All Six Forum Testers Kept It",
+        "summary": "All six testers said “Play it.” The five who scored it averaged 92/100, and the Mini Spinner pushed a 4-iron, …",
         "source": "MyGolfSpy",
-        "published": "12-10 20:01",
-        "url": "https://mygolfspy.com/news-opinion/instruction/why-are-pros-so-good-in-bunkers-what-they-do-differently/"
+        "published": "12-11 20:03",
+        "url": "https://mygolfspy.com/news-opinion/callaway-quantum-mini-spinner-review-why-all-six-forum-testers-kept-it/"
       }
     ]
   },
@@ -388,7 +388,7 @@
         "tournament": "CS2 Major · 淘汰赛八强",
         "tier": "Major",
         "status": "completed",
-        "time_label": "昨夜 12-10 22:00",
+        "time_label": "昨夜 12-11 22:00",
         "format": "BO3",
         "team_a": "Team Vitality",
         "team_b": "Team Spirit",
@@ -405,7 +405,7 @@
         "tournament": "BLAST Premier · 焦点战",
         "tier": "BLAST",
         "status": "completed",
-        "time_label": "昨夜 12-10 19:30",
+        "time_label": "昨夜 12-11 19:30",
         "format": "BO3",
         "team_a": "NAVI",
         "team_b": "G2 Esports",
@@ -422,7 +422,7 @@
         "tournament": "LCK Cup / 焦点德比",
         "tier": "LCK",
         "status": "completed",
-        "time_label": "昨夜 12-10 18:00",
+        "time_label": "昨夜 12-11 18:00",
         "format": "BO3",
         "team_a": "T1",
         "team_b": "Gen.G",
@@ -439,7 +439,7 @@
         "tournament": "LPL 季前焦点对决",
         "tier": "LPL",
         "status": "completed",
-        "time_label": "昨夜 12-10 17:00",
+        "time_label": "昨夜 12-11 17:00",
         "format": "BO3",
         "team_a": "BLG",
         "team_b": "TES",
@@ -456,7 +456,7 @@
         "tournament": "IEM / Major · 半决赛预告",
         "tier": "IEM",
         "status": "upcoming",
-        "time_label": "今晚 12-11 21:00 (GMT+8)",
+        "time_label": "今晚 12-12 21:00 (GMT+8)",
         "format": "BO3",
         "team_a": "FaZe Clan",
         "team_b": "MOUZ",
@@ -473,7 +473,7 @@
         "tournament": "LCK / LPL 国际前哨赛程",
         "tier": "LCK",
         "status": "upcoming",
-        "time_label": "明日 12-12 17:00 (GMT+8)",
+        "time_label": "明日 12-13 17:00 (GMT+8)",
         "format": "BO3",
         "team_a": "HLE",
         "team_b": "DK",
@@ -488,31 +488,31 @@
     "news_ticker": [
       {
         "game": "CS2",
-        "title": "1win stun Vitality to reach Singapore Major semi-finals",
+        "title": "NAVI beat G2 to reach Singapore Major final",
         "source": "HLTV",
-        "published": "12-11 19:33",
-        "url": "https://www.hltv.org/news/46227/1win-stun-vitality-to-reach-singapore-major-semi-finals"
+        "published": "12-12 19:14",
+        "url": "https://www.hltv.org/news/46235/navi-beat-g2-to-reach-singapore-major-final"
       },
       {
         "game": "CS2",
-        "title": "Short news: Week 47",
+        "title": "Live updates from PGL Major Singapore semi-finals",
         "source": "HLTV",
-        "published": "12-11 05:06",
-        "url": "https://www.hltv.org/news/46117/short-news-week-47"
+        "published": "12-12 16:37",
+        "url": "https://www.hltv.org/news/46234/live-updates-from-pgl-major-singapore-semi-finals"
       },
       {
         "game": "CS2",
-        "title": "Aleksib: \"I feel happy for makazze, I know it's slightly personal and I think the NAVI Junior guys feel it as well\"",
+        "title": "YEKINDAR: \"I feel like today everybody was nervous on the server\"",
         "source": "HLTV",
-        "published": "12-11 03:59",
-        "url": "https://www.hltv.org/news/46226/aleksib-i-feel-happy-for-makazze-i-know-its-slightly-personal-and-i-think-the-navi-junior-guys-feel-it-as-well"
+        "published": "12-12 04:37",
+        "url": "https://www.hltv.org/news/46233/yekindar-i-feel-like-today-everybody-was-nervous-on-the-server"
       },
       {
         "game": "CS2",
-        "title": "On the ground at PGL Major Singapore playoffs",
+        "title": "magixx: \"It's a difficult period of time; we are just not playing well enough\"",
         "source": "HLTV",
-        "published": "12-11 02:59",
-        "url": "https://www.hltv.org/news/46219/on-the-ground-at-pgl-major-singapore-playoffs"
+        "published": "12-12 03:30",
+        "url": "https://www.hltv.org/news/46232/magixx-its-a-difficult-period-of-time-we-are-just-not-playing-well-enough"
       }
     ]
   },
@@ -534,7 +534,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Dune+Part+Three",
-        "days_left": 7
+        "days_left": 6
       },
       {
         "id": "avengers-doomsday",
@@ -551,7 +551,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Doomsday",
-        "days_left": 7
+        "days_left": 6
       },
       {
         "id": "shenteng-cny-2027",
@@ -568,7 +568,7 @@
           "rt": "—"
         },
         "url": "https://movie.douban.com/",
-        "days_left": 57
+        "days_left": 56
       },
       {
         "id": "avengers-secret-wars",
@@ -585,7 +585,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Secret+Wars",
-        "days_left": 371
+        "days_left": 370
       },
       {
         "id": "the-odyssey",
@@ -602,7 +602,7 @@
           "rt": "92%"
         },
         "url": "https://www.imdb.com/find/?q=The+Odyssey+Christopher+Nolan",
-        "days_left": -147
+        "days_left": -148
       }
     ],
     "streaming_picks": [
