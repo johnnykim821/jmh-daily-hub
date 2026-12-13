@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "JMH Daily Hub",
-    "edition_date": "2026-12-12",
-    "edition_label": "2026 年 12 月 12 日 · 周六",
-    "generated_at": "2026-12-12 19:54:55 GMT+8",
+    "edition_date": "2026-12-13",
+    "edition_label": "2026 年 12 月 13 日 · 周日",
+    "generated_at": "2026-12-13 17:42:55 GMT+8",
     "timezone": "Asia/Kuala_Lumpur (GMT+8)",
     "estimated_read_minutes": 5
   },
@@ -14,17 +14,17 @@
       "lon": 101.6917
     },
     "is_live": true,
-    "updated_at": "19:54 GMT+8",
+    "updated_at": "17:42 GMT+8",
     "current": {
-      "temp": 26.0,
-      "feels_like": 32.4,
-      "humidity": 95,
-      "wind_kmh": 2.3,
+      "temp": 29.1,
+      "feels_like": 34.9,
+      "humidity": 73,
+      "wind_kmh": 0.8,
       "desc": "毛毛细雨",
       "icon": "drizzle",
       "temp_min": 25,
-      "temp_max": 31,
-      "uv_max": 8.1,
+      "temp_max": 32,
+      "uv_max": 7.5,
       "sunrise": "07:08",
       "sunset": "19:05"
     },
@@ -37,31 +37,31 @@
       "status": "stop",
       "badge": "红灯 · 避雷歇脚",
       "headline": "今晚不建议去打 150 颗球",
-      "reason": "18:00–21:00 降雨/雷暴概率高达 98%（峰值 1.8mm），球场易拉雷暴警报，建议在家练推杆垫。"
+      "reason": "18:00–21:00 降雨/雷暴概率高达 96%（峰值 0.5mm），球场易拉雷暴警报，建议在家练推杆垫。"
     },
     "saturday_tee": {
-      "date": "2026-12-12",
-      "label": "周六早场 (12-12)",
-      "temp_range": "25°–31°C",
-      "rain_prob": 67,
-      "verdict": "早场降雨风险偏高，备好雨具或改订周日",
-      "status": "stop"
+      "date": "2026-12-19",
+      "label": "周六早场 (12-19)",
+      "temp_range": "24°–31°C",
+      "rain_prob": 31,
+      "verdict": "早场窗口极佳！建议抢 07:30 前第一波开球",
+      "status": "go"
     },
     "hourly_slots": [
       {
         "hour": "06:00",
         "temp": 26,
-        "rain_prob": 33,
+        "rain_prob": 19,
         "precip_mm": 0.0,
-        "code": 3,
-        "desc": "多云阴天",
-        "icon": "cloud",
+        "code": 2,
+        "desc": "局部多云",
+        "icon": "partly-cloudy",
         "is_evening_range": false
       },
       {
         "hour": "09:00",
-        "temp": 28,
-        "rain_prob": 50,
+        "temp": 26,
+        "rain_prob": 5,
         "precip_mm": 0.0,
         "code": 3,
         "desc": "多云阴天",
@@ -70,38 +70,38 @@
       },
       {
         "hour": "12:00",
-        "temp": 28,
-        "rain_prob": 73,
-        "precip_mm": 2.6,
-        "code": 81,
-        "desc": "中等阵雨",
-        "icon": "rain",
+        "temp": 32,
+        "rain_prob": 15,
+        "precip_mm": 0.0,
+        "code": 2,
+        "desc": "局部多云",
+        "icon": "partly-cloudy",
         "is_evening_range": false
       },
       {
         "hour": "15:00",
-        "temp": 30,
-        "rain_prob": 89,
-        "precip_mm": 0.1,
-        "code": 51,
-        "desc": "毛毛细雨",
-        "icon": "drizzle",
+        "temp": 28,
+        "rain_prob": 71,
+        "precip_mm": 1.0,
+        "code": 55,
+        "desc": "持续细雨",
+        "icon": "rain",
         "is_evening_range": false
       },
       {
         "hour": "18:00",
-        "temp": 27,
-        "rain_prob": 98,
-        "precip_mm": 1.8,
-        "code": 80,
-        "desc": "分散阵雨",
-        "icon": "rain",
+        "temp": 29,
+        "rain_prob": 96,
+        "precip_mm": 0.3,
+        "code": 51,
+        "desc": "毛毛细雨",
+        "icon": "drizzle",
         "is_evening_range": true
       },
       {
         "hour": "21:00",
         "temp": 26,
-        "rain_prob": 83,
+        "rain_prob": 59,
         "precip_mm": 0.0,
         "code": 3,
         "desc": "多云阴天",
@@ -110,12 +110,12 @@
       },
       {
         "hour": "23:00",
-        "temp": 25,
-        "rain_prob": 55,
-        "precip_mm": 0.1,
-        "code": 51,
-        "desc": "毛毛细雨",
-        "icon": "drizzle",
+        "temp": 26,
+        "rain_prob": 29,
+        "precip_mm": 0.0,
+        "code": 3,
+        "desc": "多云阴天",
+        "icon": "cloud",
         "is_evening_range": false
       }
     ]
@@ -191,45 +191,45 @@
         "leaders": [
           {
             "pos": "1",
-            "player": "Davis Riley",
-            "country": "USA",
-            "score": "-8",
-            "rounds": "-3 / -5"
+            "player": "Rico Hoey",
+            "country": "Philippines",
+            "score": "-13",
+            "rounds": "-2 / -5 / -6"
           },
           {
             "pos": "2",
-            "player": "Travis Trace",
+            "player": "Cole Hammer",
             "country": "USA",
-            "score": "-8",
-            "rounds": "-6 / -2"
+            "score": "-10",
+            "rounds": "-3 / +1 / -8"
           },
           {
             "pos": "3",
-            "player": "Rico Hoey",
-            "country": "Philippines",
-            "score": "-7",
-            "rounds": "-2 / -5"
+            "player": "Greyson Sigg",
+            "country": "USA",
+            "score": "-9",
+            "rounds": "+1 / -4 / -6"
           },
           {
             "pos": "4",
-            "player": "John Marshall Butler",
-            "country": "USA",
-            "score": "-6",
-            "rounds": "-1 / -5"
+            "player": "Adam Svensson",
+            "country": "Canada",
+            "score": "-9",
+            "rounds": "-3 / -1 / -5"
           },
           {
             "pos": "5",
-            "player": "Thomas Ponder",
+            "player": "John Pak",
             "country": "USA",
-            "score": "-6",
-            "rounds": "-2 / -4"
+            "score": "-9",
+            "rounds": "-6 / E / -3"
           },
           {
             "pos": "6",
-            "player": "Bryan Lee",
-            "country": "USA",
-            "score": "-6",
-            "rounds": "-3 / -3"
+            "player": "Adrien Dumont de Chassart",
+            "country": "Belgium",
+            "score": "-9",
+            "rounds": "-6 / E / -3"
           }
         ],
         "url": "https://www.espn.com/golf/leaderboard/_/tour/pga",
@@ -303,45 +303,45 @@
         "leaders": [
           {
             "pos": "1",
-            "player": "Oihan Guillamoundeguy",
-            "country": "France",
-            "score": "-15",
-            "rounds": "-9 / -6"
+            "player": "Grant Forrest",
+            "country": "Scotland",
+            "score": "-17",
+            "rounds": "-5 / -5 / -7"
           },
           {
             "pos": "2",
-            "player": "George Coetzee",
+            "player": "Malan Potgieter",
             "country": "South Africa",
-            "score": "-13",
-            "rounds": "-5 / -8"
+            "score": "-16",
+            "rounds": "-7 / -3 / -6"
           },
           {
             "pos": "3",
-            "player": "Julien Sale",
+            "player": "Oihan Guillamoundeguy",
             "country": "France",
-            "score": "-13",
-            "rounds": "-9 / -4"
+            "score": "-16",
+            "rounds": "-9 / -6 / -1"
           },
           {
             "pos": "4",
-            "player": "Hennie Du Plessis",
-            "country": "South Africa",
-            "score": "-12",
-            "rounds": "-7 / -5"
+            "player": "Austin Bautista",
+            "country": "Australia",
+            "score": "-15",
+            "rounds": "-4 / -4 / -7"
           },
           {
             "pos": "5",
-            "player": "Maxence Giboudot",
+            "player": "Julien Sale",
             "country": "France",
-            "score": "-12",
-            "rounds": "-8 / -4"
+            "score": "-14",
+            "rounds": "-9 / -4 / -1"
           },
           {
             "pos": "6",
-            "player": "Brandon Stone",
-            "country": "South Africa",
-            "score": "-11",
-            "rounds": "-7 / -4"
+            "player": "Philipp Katich",
+            "country": "Germany",
+            "score": "-13",
+            "rounds": "-6 / -2 / -5"
           }
         ],
         "url": "https://www.espn.com/golf/leaderboard/_/tour/eur",
@@ -350,32 +350,32 @@
     ],
     "gear_news": [
       {
-        "title": "We Tested It: Your Golf Ball Changes Your Short-Game Flight More Than Your Wedge Does",
-        "summary": "We compared the spread in our 2026 Most Wanted wedge and ball tests, looking at launch, spin and descent on sh…",
+        "title": "How Do Golfers Choose A Golf Ball? What Nearly 4,000 Of Our Readers Said",
+        "summary": "If you had asked me why golfers pick the ball they play, I would have guessed greenside spin and price. That’s…",
         "source": "MyGolfSpy",
-        "published": "12-11 20:05",
-        "url": "https://mygolfspy.com/news-opinion/we-tested-it-your-golf-ball-changes-your-short-game-flight-more-than-your-wedge-does/"
+        "published": "12-12 20:02",
+        "url": "https://mygolfspy.com/news-opinion/how-do-golfers-choose-a-golf-ball-what-nearly-4000-of-our-readers-said/"
       },
       {
-        "title": "Does Paying For A Club Fitting Get You Better Clubs? We Asked 2,500 Golfers",
-        "summary": "When we put together our fitting survey, one of the things I was most curious about was whether golfers think …",
+        "title": "The Best Golf Shoes On Sale Before Christmas",
+        "summary": "Christmastime is special. Hot cocoa, unlimited NFL football and NBA hoops, family game nights and, most import…",
         "source": "MyGolfSpy",
-        "published": "12-11 20:04",
-        "url": "https://mygolfspy.com/news-opinion/does-paying-for-a-club-fitting-get-you-better-clubs-we-asked-2500-golfers/"
+        "published": "12-12 20:01",
+        "url": "https://mygolfspy.com/news-opinion/the-best-golf-shoes-on-sale-before-christmas/"
       },
       {
-        "title": "How To Be Single: My 7 Unwritten Rules Of Solo Golf",
-        "summary": "The rules of engagement for playing on your own. The post How To Be Single: My 7 Unwritten Rules Of Solo Golf …",
+        "title": "Only Play A Few Times Each Year? This Is The Golf Bag You Should Buy",
+        "summary": "If you play golf a few times a year, you don’t need the newest and greatest golf bag. You’re better off with s…",
         "source": "MyGolfSpy",
-        "published": "12-11 20:04",
-        "url": "https://mygolfspy.com/news-opinion/how-to-be-single-my-7-unwritten-rules-of-solo-golf/"
+        "published": "12-12 20:00",
+        "url": "https://mygolfspy.com/news-opinion/only-play-a-few-times-each-year-this-is-the-golf-bag-you-should-buy/"
       },
       {
-        "title": "Callaway Quantum Mini Spinner Review: Why All Six Forum Testers Kept It",
-        "summary": "All six testers said “Play it.” The five who scored it averaged 92/100, and the Mini Spinner pushed a 4-iron, …",
+        "title": "Golf Ball Dos and Don’ts",
+        "summary": "A few simple guidelines The post Golf Ball Dos and Don’ts appeared first on MyGolfSpy .",
         "source": "MyGolfSpy",
-        "published": "12-11 20:03",
-        "url": "https://mygolfspy.com/news-opinion/callaway-quantum-mini-spinner-review-why-all-six-forum-testers-kept-it/"
+        "published": "12-12 19:59",
+        "url": "https://mygolfspy.com/news-opinion/golf-ball-dos-and-donts/"
       }
     ]
   },
@@ -388,7 +388,7 @@
         "tournament": "CS2 Major · 淘汰赛八强",
         "tier": "Major",
         "status": "completed",
-        "time_label": "昨夜 12-11 22:00",
+        "time_label": "昨夜 12-12 22:00",
         "format": "BO3",
         "team_a": "Team Vitality",
         "team_b": "Team Spirit",
@@ -405,7 +405,7 @@
         "tournament": "BLAST Premier · 焦点战",
         "tier": "BLAST",
         "status": "completed",
-        "time_label": "昨夜 12-11 19:30",
+        "time_label": "昨夜 12-12 19:30",
         "format": "BO3",
         "team_a": "NAVI",
         "team_b": "G2 Esports",
@@ -422,7 +422,7 @@
         "tournament": "LCK Cup / 焦点德比",
         "tier": "LCK",
         "status": "completed",
-        "time_label": "昨夜 12-11 18:00",
+        "time_label": "昨夜 12-12 18:00",
         "format": "BO3",
         "team_a": "T1",
         "team_b": "Gen.G",
@@ -439,7 +439,7 @@
         "tournament": "LPL 季前焦点对决",
         "tier": "LPL",
         "status": "completed",
-        "time_label": "昨夜 12-11 17:00",
+        "time_label": "昨夜 12-12 17:00",
         "format": "BO3",
         "team_a": "BLG",
         "team_b": "TES",
@@ -456,7 +456,7 @@
         "tournament": "IEM / Major · 半决赛预告",
         "tier": "IEM",
         "status": "upcoming",
-        "time_label": "今晚 12-12 21:00 (GMT+8)",
+        "time_label": "今晚 12-13 21:00 (GMT+8)",
         "format": "BO3",
         "team_a": "FaZe Clan",
         "team_b": "MOUZ",
@@ -473,7 +473,7 @@
         "tournament": "LCK / LPL 国际前哨赛程",
         "tier": "LCK",
         "status": "upcoming",
-        "time_label": "明日 12-13 17:00 (GMT+8)",
+        "time_label": "明日 12-14 17:00 (GMT+8)",
         "format": "BO3",
         "team_a": "HLE",
         "team_b": "DK",
@@ -488,31 +488,31 @@
     "news_ticker": [
       {
         "game": "CS2",
-        "title": "NAVI beat G2 to reach Singapore Major final",
+        "title": "Live updates from the PGL Major Singapore grand final",
         "source": "HLTV",
-        "published": "12-12 19:14",
-        "url": "https://www.hltv.org/news/46235/navi-beat-g2-to-reach-singapore-major-final"
+        "published": "12-13 15:23",
+        "url": "https://www.hltv.org/news/46240/live-updates-from-the-pgl-major-singapore-grand-final"
       },
       {
         "game": "CS2",
-        "title": "Live updates from PGL Major Singapore semi-finals",
+        "title": "Short news: Week 47",
         "source": "HLTV",
-        "published": "12-12 16:37",
-        "url": "https://www.hltv.org/news/46234/live-updates-from-pgl-major-singapore-semi-finals"
+        "published": "12-13 14:52",
+        "url": "https://www.hltv.org/news/46117/short-news-week-47"
       },
       {
         "game": "CS2",
-        "title": "YEKINDAR: \"I feel like today everybody was nervous on the server\"",
+        "title": "On the ground at PGL Major Singapore playoffs",
         "source": "HLTV",
-        "published": "12-12 04:37",
-        "url": "https://www.hltv.org/news/46233/yekindar-i-feel-like-today-everybody-was-nervous-on-the-server"
+        "published": "12-13 02:00",
+        "url": "https://www.hltv.org/news/46219/on-the-ground-at-pgl-major-singapore-playoffs"
       },
       {
         "game": "CS2",
-        "title": "magixx: \"It's a difficult period of time; we are just not playing well enough\"",
+        "title": "sidde on FURIA's season: \"We need this cherry on top with the Major\"",
         "source": "HLTV",
-        "published": "12-12 03:30",
-        "url": "https://www.hltv.org/news/46232/magixx-its-a-difficult-period-of-time-we-are-just-not-playing-well-enough"
+        "published": "12-13 01:00",
+        "url": "https://www.hltv.org/news/46239/sidde-on-furias-season-we-need-this-cherry-on-top-with-the-major"
       }
     ]
   },
@@ -534,7 +534,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Dune+Part+Three",
-        "days_left": 6
+        "days_left": 5
       },
       {
         "id": "avengers-doomsday",
@@ -551,7 +551,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Doomsday",
-        "days_left": 6
+        "days_left": 5
       },
       {
         "id": "shenteng-cny-2027",
@@ -568,7 +568,7 @@
           "rt": "—"
         },
         "url": "https://movie.douban.com/",
-        "days_left": 56
+        "days_left": 55
       },
       {
         "id": "avengers-secret-wars",
@@ -585,7 +585,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Secret+Wars",
-        "days_left": 370
+        "days_left": 369
       },
       {
         "id": "the-odyssey",
@@ -602,7 +602,7 @@
           "rt": "92%"
         },
         "url": "https://www.imdb.com/find/?q=The+Odyssey+Christopher+Nolan",
-        "days_left": -148
+        "days_left": -149
       }
     ],
     "streaming_picks": [
