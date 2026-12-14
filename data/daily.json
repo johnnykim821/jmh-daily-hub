@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "JMH Daily Hub",
-    "edition_date": "2026-12-13",
-    "edition_label": "2026 年 12 月 13 日 · 周日",
-    "generated_at": "2026-12-13 17:42:55 GMT+8",
+    "edition_date": "2026-12-14",
+    "edition_label": "2026 年 12 月 14 日 · 周一",
+    "generated_at": "2026-12-14 18:04:26 GMT+8",
     "timezone": "Asia/Kuala_Lumpur (GMT+8)",
     "estimated_read_minutes": 5
   },
@@ -14,54 +14,54 @@
       "lon": 101.6917
     },
     "is_live": true,
-    "updated_at": "17:42 GMT+8",
+    "updated_at": "18:04 GMT+8",
     "current": {
-      "temp": 29.1,
-      "feels_like": 34.9,
-      "humidity": 73,
-      "wind_kmh": 0.8,
-      "desc": "毛毛细雨",
-      "icon": "drizzle",
+      "temp": 27.5,
+      "feels_like": 33.9,
+      "humidity": 87,
+      "wind_kmh": 2.5,
+      "desc": "分散阵雨",
+      "icon": "rain",
       "temp_min": 25,
-      "temp_max": 32,
-      "uv_max": 7.5,
-      "sunrise": "07:08",
-      "sunset": "19:05"
+      "temp_max": 34,
+      "uv_max": 7.4,
+      "sunrise": "07:09",
+      "sunset": "19:06"
     },
     "storm_alert": {
       "level": "high",
       "label": "午后雷暴高发",
-      "detail": "13:00–18:00 最高降雨概率 98%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
+      "detail": "13:00–18:00 最高降雨概率 100%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
     },
     "range_verdict": {
       "status": "stop",
       "badge": "红灯 · 避雷歇脚",
       "headline": "今晚不建议去打 150 颗球",
-      "reason": "18:00–21:00 降雨/雷暴概率高达 96%（峰值 0.5mm），球场易拉雷暴警报，建议在家练推杆垫。"
+      "reason": "18:00–21:00 降雨/雷暴概率高达 100%（峰值 1.3mm），球场易拉雷暴警报，建议在家练推杆垫。"
     },
     "saturday_tee": {
       "date": "2026-12-19",
       "label": "周六早场 (12-19)",
       "temp_range": "24°–31°C",
-      "rain_prob": 31,
+      "rain_prob": 15,
       "verdict": "早场窗口极佳！建议抢 07:30 前第一波开球",
       "status": "go"
     },
     "hourly_slots": [
       {
         "hour": "06:00",
-        "temp": 26,
-        "rain_prob": 19,
+        "temp": 25,
+        "rain_prob": 0,
         "precip_mm": 0.0,
-        "code": 2,
-        "desc": "局部多云",
-        "icon": "partly-cloudy",
+        "code": 3,
+        "desc": "多云阴天",
+        "icon": "cloud",
         "is_evening_range": false
       },
       {
         "hour": "09:00",
-        "temp": 26,
-        "rain_prob": 5,
+        "temp": 28,
+        "rain_prob": 0,
         "precip_mm": 0.0,
         "code": 3,
         "desc": "多云阴天",
@@ -70,52 +70,52 @@
       },
       {
         "hour": "12:00",
-        "temp": 32,
-        "rain_prob": 15,
+        "temp": 33,
+        "rain_prob": 16,
         "precip_mm": 0.0,
-        "code": 2,
-        "desc": "局部多云",
-        "icon": "partly-cloudy",
+        "code": 3,
+        "desc": "多云阴天",
+        "icon": "cloud",
         "is_evening_range": false
       },
       {
         "hour": "15:00",
-        "temp": 28,
-        "rain_prob": 71,
-        "precip_mm": 1.0,
-        "code": 55,
-        "desc": "持续细雨",
-        "icon": "rain",
-        "is_evening_range": false
-      },
-      {
-        "hour": "18:00",
-        "temp": 29,
-        "rain_prob": 96,
+        "temp": 33,
+        "rain_prob": 73,
         "precip_mm": 0.3,
         "code": 51,
         "desc": "毛毛细雨",
         "icon": "drizzle",
+        "is_evening_range": false
+      },
+      {
+        "hour": "18:00",
+        "temp": 28,
+        "rain_prob": 100,
+        "precip_mm": 1.3,
+        "code": 80,
+        "desc": "分散阵雨",
+        "icon": "rain",
         "is_evening_range": true
       },
       {
         "hour": "21:00",
         "temp": 26,
-        "rain_prob": 59,
+        "rain_prob": 61,
         "precip_mm": 0.0,
-        "code": 3,
-        "desc": "多云阴天",
-        "icon": "cloud",
+        "code": 2,
+        "desc": "局部多云",
+        "icon": "partly-cloudy",
         "is_evening_range": true
       },
       {
         "hour": "23:00",
         "temp": 26,
-        "rain_prob": 29,
+        "rain_prob": 8,
         "precip_mm": 0.0,
-        "code": 3,
-        "desc": "多云阴天",
-        "icon": "cloud",
+        "code": 1,
+        "desc": "大部晴朗",
+        "icon": "sun",
         "is_evening_range": false
       }
     ]
@@ -138,11 +138,11 @@
         "id": "work-02",
         "rank": "02",
         "tag": "NVIDIA 网络",
-        "title": "MSI EdgeXpert MS-C931 Review: MSI’s Expert Take on GB10",
-        "takeaway": "AI 互连要点：We test the MSI EdgeXpert MS-C931, a NVIDIA GB10-based 128GB small AI workstation with a fast Arm CPU, Blackwell GPU, and 200G n…",
-        "source": "ServeTheHome",
-        "published": "12-08 04:33",
-        "url": "https://www.servethehome.com/msi-edgexpert-ms-c931-review-msis-expert-take-on-gb10/"
+        "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+        "takeaway": "AI 互连要点：Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated comp…",
+        "source": "NVIDIA Blog",
+        "published": "12-09 00:12",
+        "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
       },
       {
         "id": "work-03",
@@ -185,51 +185,51 @@
         "tour_zh": "美巡赛",
         "event_name": "PGA Tour Q-School presented by Korn Ferry",
         "venue": "",
-        "state": "in",
-        "state_zh": "激战中",
-        "status_detail": "In Progress",
+        "state": "post",
+        "state_zh": "已完赛",
+        "status_detail": "Final",
         "leaders": [
           {
             "pos": "1",
             "player": "Rico Hoey",
             "country": "Philippines",
-            "score": "-13",
-            "rounds": "-2 / -5 / -6"
+            "score": "-14",
+            "rounds": "-2 / -5 / -6 / -1"
           },
           {
             "pos": "2",
-            "player": "Cole Hammer",
-            "country": "USA",
-            "score": "-10",
-            "rounds": "-3 / +1 / -8"
+            "player": "Adrien Dumont de Chassart",
+            "country": "Belgium",
+            "score": "-13",
+            "rounds": "-6 / E / -3 / -4"
           },
           {
             "pos": "3",
-            "player": "Greyson Sigg",
+            "player": "Matthew Watkins",
             "country": "USA",
-            "score": "-9",
-            "rounds": "+1 / -4 / -6"
+            "score": "-11",
+            "rounds": "-1 / -4 / -1 / -5"
           },
           {
             "pos": "4",
-            "player": "Adam Svensson",
-            "country": "Canada",
-            "score": "-9",
-            "rounds": "-3 / -1 / -5"
+            "player": "Thomas Ponder",
+            "country": "USA",
+            "score": "-11",
+            "rounds": "-2 / -4 / -2 / -3"
           },
           {
             "pos": "5",
-            "player": "John Pak",
+            "player": "Greyson Sigg",
             "country": "USA",
-            "score": "-9",
-            "rounds": "-6 / E / -3"
+            "score": "-11",
+            "rounds": "+1 / -4 / -6 / -2"
           },
           {
             "pos": "6",
-            "player": "Adrien Dumont de Chassart",
-            "country": "Belgium",
-            "score": "-9",
-            "rounds": "-6 / E / -3"
+            "player": "Adam Svensson",
+            "country": "Canada",
+            "score": "-10",
+            "rounds": "-3 / -1 / -5 / -1"
           }
         ],
         "url": "https://www.espn.com/golf/leaderboard/_/tour/pga",
@@ -297,51 +297,51 @@
         "tour_zh": "欧巡赛",
         "event_name": "AfrAsia Bank Mauritius Open",
         "venue": "",
-        "state": "in",
-        "state_zh": "激战中",
-        "status_detail": "In Progress",
+        "state": "post",
+        "state_zh": "已完赛",
+        "status_detail": "Final",
         "leaders": [
           {
             "pos": "1",
-            "player": "Grant Forrest",
-            "country": "Scotland",
-            "score": "-17",
-            "rounds": "-5 / -5 / -7"
+            "player": "Julien Sale",
+            "country": "France",
+            "score": "-20",
+            "rounds": "-9 / -4 / -1 / -6"
           },
           {
             "pos": "2",
-            "player": "Malan Potgieter",
-            "country": "South Africa",
-            "score": "-16",
-            "rounds": "-7 / -3 / -6"
+            "player": "Austin Bautista",
+            "country": "Australia",
+            "score": "-19",
+            "rounds": "-4 / -4 / -7 / -4"
           },
           {
             "pos": "3",
-            "player": "Oihan Guillamoundeguy",
-            "country": "France",
-            "score": "-16",
-            "rounds": "-9 / -6 / -1"
+            "player": "Wenyi Ding",
+            "country": "China",
+            "score": "-18",
+            "rounds": "-3 / -6 / -3 / -6"
           },
           {
             "pos": "4",
-            "player": "Austin Bautista",
-            "country": "Australia",
-            "score": "-15",
-            "rounds": "-4 / -4 / -7"
+            "player": "Alejandro Del Rey",
+            "country": "Spain",
+            "score": "-17",
+            "rounds": "-3 / -6 / -4 / -4"
           },
           {
             "pos": "5",
-            "player": "Julien Sale",
-            "country": "France",
-            "score": "-14",
-            "rounds": "-9 / -4 / -1"
+            "player": "Malan Potgieter",
+            "country": "South Africa",
+            "score": "-16",
+            "rounds": "-7 / -3 / -6 / E"
           },
           {
             "pos": "6",
-            "player": "Philipp Katich",
-            "country": "Germany",
-            "score": "-13",
-            "rounds": "-6 / -2 / -5"
+            "player": "George Coetzee",
+            "country": "South Africa",
+            "score": "-15",
+            "rounds": "-5 / -8 / +1 / -3"
           }
         ],
         "url": "https://www.espn.com/golf/leaderboard/_/tour/eur",
@@ -349,6 +349,20 @@
       }
     ],
     "gear_news": [
+      {
+        "title": "Worth It Used? COBRA DS-Adapt Hybrid At $75",
+        "summary": "Welcome back to Worth It Used?, our used-club edition of “Deal or No Deal.” Each week, we take one used club a…",
+        "source": "MyGolfSpy",
+        "published": "12-13 20:06",
+        "url": "https://mygolfspy.com/news-opinion/worth-it-used-cobra-ds-adapt-hybrid-at-75/"
+      },
+      {
+        "title": "How to Hit a Bunker Shot Out of a Footprint",
+        "summary": "A size 12 footprint in a greenside bunker can leave you a perfectly good lie. If the ball is sitting up at the…",
+        "source": "MyGolfSpy",
+        "published": "12-13 20:05",
+        "url": "https://mygolfspy.com/news-opinion/instruction/how-to-hit-a-bunker-shot-out-of-a-footprint/"
+      },
       {
         "title": "How Do Golfers Choose A Golf Ball? What Nearly 4,000 Of Our Readers Said",
         "summary": "If you had asked me why golfers pick the ball they play, I would have guessed greenside spin and price. That’s…",
@@ -362,20 +376,6 @@
         "source": "MyGolfSpy",
         "published": "12-12 20:01",
         "url": "https://mygolfspy.com/news-opinion/the-best-golf-shoes-on-sale-before-christmas/"
-      },
-      {
-        "title": "Only Play A Few Times Each Year? This Is The Golf Bag You Should Buy",
-        "summary": "If you play golf a few times a year, you don’t need the newest and greatest golf bag. You’re better off with s…",
-        "source": "MyGolfSpy",
-        "published": "12-12 20:00",
-        "url": "https://mygolfspy.com/news-opinion/only-play-a-few-times-each-year-this-is-the-golf-bag-you-should-buy/"
-      },
-      {
-        "title": "Golf Ball Dos and Don’ts",
-        "summary": "A few simple guidelines The post Golf Ball Dos and Don’ts appeared first on MyGolfSpy .",
-        "source": "MyGolfSpy",
-        "published": "12-12 19:59",
-        "url": "https://mygolfspy.com/news-opinion/golf-ball-dos-and-donts/"
       }
     ]
   },
@@ -388,7 +388,7 @@
         "tournament": "CS2 Major · 淘汰赛八强",
         "tier": "Major",
         "status": "completed",
-        "time_label": "昨夜 12-12 22:00",
+        "time_label": "昨夜 12-13 22:00",
         "format": "BO3",
         "team_a": "Team Vitality",
         "team_b": "Team Spirit",
@@ -405,7 +405,7 @@
         "tournament": "BLAST Premier · 焦点战",
         "tier": "BLAST",
         "status": "completed",
-        "time_label": "昨夜 12-12 19:30",
+        "time_label": "昨夜 12-13 19:30",
         "format": "BO3",
         "team_a": "NAVI",
         "team_b": "G2 Esports",
@@ -422,7 +422,7 @@
         "tournament": "LCK Cup / 焦点德比",
         "tier": "LCK",
         "status": "completed",
-        "time_label": "昨夜 12-12 18:00",
+        "time_label": "昨夜 12-13 18:00",
         "format": "BO3",
         "team_a": "T1",
         "team_b": "Gen.G",
@@ -439,7 +439,7 @@
         "tournament": "LPL 季前焦点对决",
         "tier": "LPL",
         "status": "completed",
-        "time_label": "昨夜 12-12 17:00",
+        "time_label": "昨夜 12-13 17:00",
         "format": "BO3",
         "team_a": "BLG",
         "team_b": "TES",
@@ -456,7 +456,7 @@
         "tournament": "IEM / Major · 半决赛预告",
         "tier": "IEM",
         "status": "upcoming",
-        "time_label": "今晚 12-13 21:00 (GMT+8)",
+        "time_label": "今晚 12-14 21:00 (GMT+8)",
         "format": "BO3",
         "team_a": "FaZe Clan",
         "team_b": "MOUZ",
@@ -473,7 +473,7 @@
         "tournament": "LCK / LPL 国际前哨赛程",
         "tier": "LCK",
         "status": "upcoming",
-        "time_label": "明日 12-14 17:00 (GMT+8)",
+        "time_label": "明日 12-15 17:00 (GMT+8)",
         "format": "BO3",
         "team_a": "HLE",
         "team_b": "DK",
@@ -488,36 +488,36 @@
     "news_ticker": [
       {
         "game": "CS2",
-        "title": "Live updates from the PGL Major Singapore grand final",
-        "source": "HLTV",
-        "published": "12-13 15:23",
-        "url": "https://www.hltv.org/news/46240/live-updates-from-the-pgl-major-singapore-grand-final"
-      },
-      {
-        "game": "CS2",
-        "title": "Short news: Week 47",
-        "source": "HLTV",
-        "published": "12-13 14:52",
-        "url": "https://www.hltv.org/news/46117/short-news-week-47"
-      },
-      {
-        "game": "CS2",
         "title": "On the ground at PGL Major Singapore playoffs",
         "source": "HLTV",
-        "published": "12-13 02:00",
+        "published": "12-14 04:00",
         "url": "https://www.hltv.org/news/46219/on-the-ground-at-pgl-major-singapore-playoffs"
       },
       {
         "game": "CS2",
-        "title": "sidde on FURIA's season: \"We need this cherry on top with the Major\"",
+        "title": "FalleN: \"I want to enjoy this bond that this team has as much as I can and once this bond is broken, I think I'll stop\"",
         "source": "HLTV",
-        "published": "12-13 01:00",
-        "url": "https://www.hltv.org/news/46239/sidde-on-furias-season-we-need-this-cherry-on-top-with-the-major"
+        "published": "12-14 02:40",
+        "url": "https://www.hltv.org/news/46248/fallen-i-want-to-enjoy-this-bond-that-this-team-has-as-much-as-i-can-and-once-this-bond-is-broken-i-think-ill-stop"
+      },
+      {
+        "game": "CS2",
+        "title": "FURIA-NAVI final takes Singapore Major to third in CS viewership history",
+        "source": "HLTV",
+        "published": "12-14 02:06",
+        "url": "https://www.hltv.org/news/46251/furia-navi-final-takes-singapore-major-to-third-in-cs-viewership-history"
+      },
+      {
+        "game": "CS2",
+        "title": "molodoy on FalleN: \"Without him, I wouldn't be here\"",
+        "source": "HLTV",
+        "published": "12-14 01:32",
+        "url": "https://www.hltv.org/news/46247/molodoy-on-fallen-without-him-i-wouldnt-be-here"
       }
     ]
   },
   "cinema": {
-    "updated_week": "2026 第 50 周",
+    "updated_week": "2026 第 51 周",
     "countdown": [
       {
         "id": "dune-part-three",
@@ -534,7 +534,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Dune+Part+Three",
-        "days_left": 5
+        "days_left": 4
       },
       {
         "id": "avengers-doomsday",
@@ -551,7 +551,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Doomsday",
-        "days_left": 5
+        "days_left": 4
       },
       {
         "id": "shenteng-cny-2027",
@@ -568,7 +568,7 @@
           "rt": "—"
         },
         "url": "https://movie.douban.com/",
-        "days_left": 55
+        "days_left": 54
       },
       {
         "id": "avengers-secret-wars",
@@ -585,7 +585,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Secret+Wars",
-        "days_left": 369
+        "days_left": 368
       },
       {
         "id": "the-odyssey",
@@ -602,7 +602,7 @@
           "rt": "92%"
         },
         "url": "https://www.imdb.com/find/?q=The+Odyssey+Christopher+Nolan",
-        "days_left": -149
+        "days_left": -150
       }
     ],
     "streaming_picks": [
