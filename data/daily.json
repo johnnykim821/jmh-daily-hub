@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "JMH Daily Hub",
-    "edition_date": "2026-12-14",
-    "edition_label": "2026 年 12 月 14 日 · 周一",
-    "generated_at": "2026-12-14 18:04:26 GMT+8",
+    "edition_date": "2026-12-16",
+    "edition_label": "2026 年 12 月 16 日 · 周三",
+    "generated_at": "2026-12-16 00:07:20 GMT+8",
     "timezone": "Asia/Kuala_Lumpur (GMT+8)",
     "estimated_read_minutes": 5
   },
@@ -14,44 +14,44 @@
       "lon": 101.6917
     },
     "is_live": true,
-    "updated_at": "18:04 GMT+8",
+    "updated_at": "00:07 GMT+8",
     "current": {
-      "temp": 27.5,
-      "feels_like": 33.9,
-      "humidity": 87,
-      "wind_kmh": 2.5,
-      "desc": "分散阵雨",
-      "icon": "rain",
-      "temp_min": 25,
-      "temp_max": 34,
-      "uv_max": 7.4,
-      "sunrise": "07:09",
-      "sunset": "19:06"
+      "temp": 26.7,
+      "feels_like": 33.3,
+      "humidity": 95,
+      "wind_kmh": 3.8,
+      "desc": "多云阴天",
+      "icon": "cloud",
+      "temp_min": 24,
+      "temp_max": 31,
+      "uv_max": 5.0,
+      "sunrise": "07:10",
+      "sunset": "19:07"
     },
     "storm_alert": {
       "level": "high",
       "label": "午后雷暴高发",
-      "detail": "13:00–18:00 最高降雨概率 100%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
+      "detail": "13:00–18:00 最高降雨概率 99%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
     },
     "range_verdict": {
       "status": "stop",
       "badge": "红灯 · 避雷歇脚",
       "headline": "今晚不建议去打 150 颗球",
-      "reason": "18:00–21:00 降雨/雷暴概率高达 100%（峰值 1.3mm），球场易拉雷暴警报，建议在家练推杆垫。"
+      "reason": "18:00–21:00 降雨/雷暴概率高达 100%（峰值 1.1mm），球场易拉雷暴警报，建议在家练推杆垫。"
     },
     "saturday_tee": {
       "date": "2026-12-19",
       "label": "周六早场 (12-19)",
       "temp_range": "24°–31°C",
-      "rain_prob": 15,
+      "rain_prob": 10,
       "verdict": "早场窗口极佳！建议抢 07:30 前第一波开球",
       "status": "go"
     },
     "hourly_slots": [
       {
         "hour": "06:00",
-        "temp": 25,
-        "rain_prob": 0,
+        "temp": 26,
+        "rain_prob": 12,
         "precip_mm": 0.0,
         "code": 3,
         "desc": "多云阴天",
@@ -60,8 +60,8 @@
       },
       {
         "hour": "09:00",
-        "temp": 28,
-        "rain_prob": 0,
+        "temp": 27,
+        "rain_prob": 7,
         "precip_mm": 0.0,
         "code": 3,
         "desc": "多云阴天",
@@ -70,8 +70,8 @@
       },
       {
         "hour": "12:00",
-        "temp": 33,
-        "rain_prob": 16,
+        "temp": 31,
+        "rain_prob": 29,
         "precip_mm": 0.0,
         "code": 3,
         "desc": "多云阴天",
@@ -80,42 +80,42 @@
       },
       {
         "hour": "15:00",
-        "temp": 33,
-        "rain_prob": 73,
-        "precip_mm": 0.3,
-        "code": 51,
-        "desc": "毛毛细雨",
-        "icon": "drizzle",
+        "temp": 27,
+        "rain_prob": 92,
+        "precip_mm": 3.9,
+        "code": 81,
+        "desc": "中等阵雨",
+        "icon": "rain",
         "is_evening_range": false
       },
       {
         "hour": "18:00",
-        "temp": 28,
-        "rain_prob": 100,
-        "precip_mm": 1.3,
-        "code": 80,
-        "desc": "分散阵雨",
-        "icon": "rain",
+        "temp": 27,
+        "rain_prob": 99,
+        "precip_mm": 0.4,
+        "code": 51,
+        "desc": "毛毛细雨",
+        "icon": "drizzle",
         "is_evening_range": true
       },
       {
         "hour": "21:00",
-        "temp": 26,
-        "rain_prob": 61,
-        "precip_mm": 0.0,
-        "code": 2,
-        "desc": "局部多云",
-        "icon": "partly-cloudy",
+        "temp": 25,
+        "rain_prob": 89,
+        "precip_mm": 0.9,
+        "code": 53,
+        "desc": "小雨",
+        "icon": "drizzle",
         "is_evening_range": true
       },
       {
         "hour": "23:00",
-        "temp": 26,
-        "rain_prob": 8,
-        "precip_mm": 0.0,
-        "code": 1,
-        "desc": "大部晴朗",
-        "icon": "sun",
+        "temp": 24,
+        "rain_prob": 63,
+        "precip_mm": 1.2,
+        "code": 55,
+        "desc": "持续细雨",
+        "icon": "rain",
         "is_evening_range": false
       }
     ]
@@ -148,11 +148,11 @@
         "id": "work-03",
         "rank": "03",
         "tag": "AI DC",
-        "title": "Sea gets approval for 40MW data center in Singapore",
-        "takeaway": "数据中心要点：Will be located in Jurong Island Data Center Park",
+        "title": "Omantel partners with Brookfield’s Radiant for 150MW data center in Salalah",
+        "takeaway": "数据中心要点：First 50MW phase due live 2028",
         "source": "Data Center Dynamics",
-        "published": "12-12 01:23",
-        "url": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/"
+        "published": "12-15 23:00",
+        "url": "https://www.datacenterdynamics.com/en/news/omantel-partners-with-brookfields-radiant-for-150mw-data-center-in-salalah/"
       },
       {
         "id": "work-04",
@@ -290,97 +290,41 @@
         ],
         "url": "https://www.espn.com/golf/leaderboard/_/tour/lpga",
         "is_live": true
-      },
-      {
-        "id": "eur",
-        "tour_name": "DP World Tour",
-        "tour_zh": "欧巡赛",
-        "event_name": "AfrAsia Bank Mauritius Open",
-        "venue": "",
-        "state": "post",
-        "state_zh": "已完赛",
-        "status_detail": "Final",
-        "leaders": [
-          {
-            "pos": "1",
-            "player": "Julien Sale",
-            "country": "France",
-            "score": "-20",
-            "rounds": "-9 / -4 / -1 / -6"
-          },
-          {
-            "pos": "2",
-            "player": "Austin Bautista",
-            "country": "Australia",
-            "score": "-19",
-            "rounds": "-4 / -4 / -7 / -4"
-          },
-          {
-            "pos": "3",
-            "player": "Wenyi Ding",
-            "country": "China",
-            "score": "-18",
-            "rounds": "-3 / -6 / -3 / -6"
-          },
-          {
-            "pos": "4",
-            "player": "Alejandro Del Rey",
-            "country": "Spain",
-            "score": "-17",
-            "rounds": "-3 / -6 / -4 / -4"
-          },
-          {
-            "pos": "5",
-            "player": "Malan Potgieter",
-            "country": "South Africa",
-            "score": "-16",
-            "rounds": "-7 / -3 / -6 / E"
-          },
-          {
-            "pos": "6",
-            "player": "George Coetzee",
-            "country": "South Africa",
-            "score": "-15",
-            "rounds": "-5 / -8 / +1 / -3"
-          }
-        ],
-        "url": "https://www.espn.com/golf/leaderboard/_/tour/eur",
-        "is_live": true
       }
     ],
     "gear_news": [
       {
-        "title": "Worth It Used? COBRA DS-Adapt Hybrid At $75",
-        "summary": "Welcome back to Worth It Used?, our used-club edition of “Deal or No Deal.” Each week, we take one used club a…",
+        "title": "Tour Edge Exotics 2027: One Iron Family, Three Very Different Jobs",
+        "summary": "It's a family affair, The post Tour Edge Exotics 2027: One Iron Family, Three Very Different Jobs appeared fir…",
         "source": "MyGolfSpy",
-        "published": "12-13 20:06",
-        "url": "https://mygolfspy.com/news-opinion/worth-it-used-cobra-ds-adapt-hybrid-at-75/"
+        "published": "12-15 22:00",
+        "url": "https://mygolfspy.com/news-opinion/tour-edge-exotics-2027-one-iron-family-three-very-different-jobs/"
       },
       {
-        "title": "How to Hit a Bunker Shot Out of a Footprint",
-        "summary": "A size 12 footprint in a greenside bunker can leave you a perfectly good lie. If the ball is sitting up at the…",
+        "title": "TaylorMade TP5x Dot Might Be The Most Successful Tour Ball You Can’t Buy",
+        "summary": "Seven wins, two majors and a USGA listing that suggests TaylorMade’s Tour-only TP5x is a very different golf b…",
         "source": "MyGolfSpy",
-        "published": "12-13 20:05",
-        "url": "https://mygolfspy.com/news-opinion/instruction/how-to-hit-a-bunker-shot-out-of-a-footprint/"
+        "published": "12-15 20:05",
+        "url": "https://mygolfspy.com/news-opinion/taylormade-tp5x-dot-might-be-the-most-successful-tour-ball-you-cant-buy/"
       },
       {
-        "title": "How Do Golfers Choose A Golf Ball? What Nearly 4,000 Of Our Readers Said",
-        "summary": "If you had asked me why golfers pick the ball they play, I would have guessed greenside spin and price. That’s…",
+        "title": "Why Do Tour Players Carry Two Clubs That Go The Same Distance?",
+        "summary": "Make it make sense. The post Why Do Tour Players Carry Two Clubs That Go The Same Distance? appeared first on …",
         "source": "MyGolfSpy",
-        "published": "12-12 20:02",
-        "url": "https://mygolfspy.com/news-opinion/how-do-golfers-choose-a-golf-ball-what-nearly-4000-of-our-readers-said/"
+        "published": "12-15 20:04",
+        "url": "https://mygolfspy.com/news-opinion/why-do-tour-players-carry-two-clubs-that-go-the-same-distance/"
       },
       {
-        "title": "The Best Golf Shoes On Sale Before Christmas",
-        "summary": "Christmastime is special. Hot cocoa, unlimited NFL football and NBA hoops, family game nights and, most import…",
+        "title": "How Long Do You Really Play A Golf Ball? 3,859 Readers Answer",
+        "summary": "In our 2026 Golf Ball Survey, 3,859 readers told us how they decide it’s time to replace a golf ball. Almost n…",
         "source": "MyGolfSpy",
-        "published": "12-12 20:01",
-        "url": "https://mygolfspy.com/news-opinion/the-best-golf-shoes-on-sale-before-christmas/"
+        "published": "12-15 20:03",
+        "url": "https://mygolfspy.com/news-opinion/how-long-do-you-really-play-a-golf-ball-3859-readers-answer/"
       }
     ]
   },
   "esports": {
-    "is_live": true,
+    "is_live": false,
     "matches": [
       {
         "id": "cs2-res-1",
@@ -388,7 +332,7 @@
         "tournament": "CS2 Major · 淘汰赛八强",
         "tier": "Major",
         "status": "completed",
-        "time_label": "昨夜 12-13 22:00",
+        "time_label": "昨夜 12-15 22:00",
         "format": "BO3",
         "team_a": "Team Vitality",
         "team_b": "Team Spirit",
@@ -405,7 +349,7 @@
         "tournament": "BLAST Premier · 焦点战",
         "tier": "BLAST",
         "status": "completed",
-        "time_label": "昨夜 12-13 19:30",
+        "time_label": "昨夜 12-15 19:30",
         "format": "BO3",
         "team_a": "NAVI",
         "team_b": "G2 Esports",
@@ -422,7 +366,7 @@
         "tournament": "LCK Cup / 焦点德比",
         "tier": "LCK",
         "status": "completed",
-        "time_label": "昨夜 12-13 18:00",
+        "time_label": "昨夜 12-15 18:00",
         "format": "BO3",
         "team_a": "T1",
         "team_b": "Gen.G",
@@ -439,7 +383,7 @@
         "tournament": "LPL 季前焦点对决",
         "tier": "LPL",
         "status": "completed",
-        "time_label": "昨夜 12-13 17:00",
+        "time_label": "昨夜 12-15 17:00",
         "format": "BO3",
         "team_a": "BLG",
         "team_b": "TES",
@@ -456,7 +400,7 @@
         "tournament": "IEM / Major · 半决赛预告",
         "tier": "IEM",
         "status": "upcoming",
-        "time_label": "今晚 12-14 21:00 (GMT+8)",
+        "time_label": "今晚 12-16 21:00 (GMT+8)",
         "format": "BO3",
         "team_a": "FaZe Clan",
         "team_b": "MOUZ",
@@ -473,7 +417,7 @@
         "tournament": "LCK / LPL 国际前哨赛程",
         "tier": "LCK",
         "status": "upcoming",
-        "time_label": "明日 12-15 17:00 (GMT+8)",
+        "time_label": "明日 12-17 17:00 (GMT+8)",
         "format": "BO3",
         "team_a": "HLE",
         "team_b": "DK",
@@ -488,31 +432,17 @@
     "news_ticker": [
       {
         "game": "CS2",
-        "title": "On the ground at PGL Major Singapore playoffs",
+        "title": "Major 淘汰赛地图池与首轮 BO3 对阵出炉，Mirage 与 Ancient 成焦点抢图",
         "source": "HLTV",
-        "published": "12-14 04:00",
-        "url": "https://www.hltv.org/news/46219/on-the-ground-at-pgl-major-singapore-playoffs"
+        "published": "今日",
+        "url": "https://www.hltv.org/"
       },
       {
-        "game": "CS2",
-        "title": "FalleN: \"I want to enjoy this bond that this team has as much as I can and once this bond is broken, I think I'll stop\"",
-        "source": "HLTV",
-        "published": "12-14 02:40",
-        "url": "https://www.hltv.org/news/46248/fallen-i-want-to-enjoy-this-bond-that-this-team-has-as-much-as-i-can-and-once-this-bond-is-broken-i-think-ill-stop"
-      },
-      {
-        "game": "CS2",
-        "title": "FURIA-NAVI final takes Singapore Major to third in CS viewership history",
-        "source": "HLTV",
-        "published": "12-14 02:06",
-        "url": "https://www.hltv.org/news/46251/furia-navi-final-takes-singapore-major-to-third-in-cs-viewership-history"
-      },
-      {
-        "game": "CS2",
-        "title": "molodoy on FalleN: \"Without him, I wouldn't be here\"",
-        "source": "HLTV",
-        "published": "12-14 01:32",
-        "url": "https://www.hltv.org/news/46247/molodoy-on-fallen-without-him-i-wouldnt-be-here"
+        "game": "LoL",
+        "title": "LPL / LCK 冬季转会与德玛西亚杯/KeSPA 阵容磨合进入关键期",
+        "source": "LoL Esports",
+        "published": "今日",
+        "url": "https://lolesports.com/"
       }
     ]
   },
@@ -534,7 +464,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Dune+Part+Three",
-        "days_left": 4
+        "days_left": 2
       },
       {
         "id": "avengers-doomsday",
@@ -551,7 +481,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Doomsday",
-        "days_left": 4
+        "days_left": 2
       },
       {
         "id": "shenteng-cny-2027",
@@ -568,7 +498,7 @@
           "rt": "—"
         },
         "url": "https://movie.douban.com/",
-        "days_left": 54
+        "days_left": 52
       },
       {
         "id": "avengers-secret-wars",
@@ -585,7 +515,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Secret+Wars",
-        "days_left": 368
+        "days_left": 366
       },
       {
         "id": "the-odyssey",
@@ -602,7 +532,7 @@
           "rt": "92%"
         },
         "url": "https://www.imdb.com/find/?q=The+Odyssey+Christopher+Nolan",
-        "days_left": -150
+        "days_left": -152
       }
     ],
     "streaming_picks": [
