@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "JMH Daily Hub",
-    "edition_date": "2026-12-20",
-    "edition_label": "2026 年 12 月 20 日 · 周日",
-    "generated_at": "2026-12-20 09:14:45 GMT+8",
+    "edition_date": "2026-12-21",
+    "edition_label": "2026 年 12 月 21 日 · 周一",
+    "generated_at": "2026-12-21 09:25:26 GMT+8",
     "timezone": "Asia/Kuala_Lumpur (GMT+8)",
     "estimated_read_minutes": 5
   },
@@ -14,108 +14,108 @@
       "lon": 101.6917
     },
     "is_live": true,
-    "updated_at": "09:14 GMT+8",
+    "updated_at": "09:25 GMT+8",
     "current": {
-      "temp": 26.3,
-      "feels_like": 32.7,
-      "humidity": 91,
-      "wind_kmh": 1.6,
-      "desc": "多云阴天",
-      "icon": "cloud",
-      "temp_min": 25,
-      "temp_max": 28,
-      "uv_max": 3.9,
+      "temp": 26.6,
+      "feels_like": 32.8,
+      "humidity": 87,
+      "wind_kmh": 1.5,
+      "desc": "大部晴朗",
+      "icon": "sun",
+      "temp_min": 24,
+      "temp_max": 32,
+      "uv_max": 8.1,
       "sunrise": "07:12",
       "sunset": "19:09"
     },
     "storm_alert": {
       "level": "high",
       "label": "午后雷暴高发",
-      "detail": "13:00–18:00 最高降雨概率 85%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
+      "detail": "13:00–18:00 最高降雨概率 99%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
     },
     "range_verdict": {
       "status": "stop",
       "badge": "红灯 · 避雷歇脚",
       "headline": "今晚不建议去打 150 颗球",
-      "reason": "18:00–21:00 降雨/雷暴概率高达 79%（峰值 0.2mm），球场易拉雷暴警报，建议在家练推杆垫。"
+      "reason": "18:00–21:00 降雨/雷暴概率高达 100%（峰值 2.0mm），球场易拉雷暴警报，建议在家练推杆垫。"
     },
     "saturday_tee": {
       "date": "2026-12-26",
       "label": "周六早场 (12-26)",
-      "temp_range": "24°–32°C",
-      "rain_prob": 45,
-      "verdict": "早场多云偶有短时毛毛雨，总体可打",
-      "status": "caution"
+      "temp_range": "24°–30°C",
+      "rain_prob": 16,
+      "verdict": "早场窗口极佳！建议抢 07:30 前第一波开球",
+      "status": "go"
     },
     "hourly_slots": [
       {
         "hour": "06:00",
-        "temp": 25,
-        "rain_prob": 56,
+        "temp": 24,
+        "rain_prob": 27,
         "precip_mm": 0.0,
-        "code": 3,
-        "desc": "多云阴天",
-        "icon": "cloud",
+        "code": 2,
+        "desc": "局部多云",
+        "icon": "partly-cloudy",
         "is_evening_range": false
       },
       {
         "hour": "09:00",
         "temp": 26,
-        "rain_prob": 36,
+        "rain_prob": 8,
         "precip_mm": 0.0,
-        "code": 3,
-        "desc": "多云阴天",
-        "icon": "cloud",
+        "code": 1,
+        "desc": "大部晴朗",
+        "icon": "sun",
         "is_evening_range": false
       },
       {
         "hour": "12:00",
-        "temp": 26,
-        "rain_prob": 52,
-        "precip_mm": 2.1,
-        "code": 80,
-        "desc": "分散阵雨",
-        "icon": "rain",
+        "temp": 30,
+        "rain_prob": 21,
+        "precip_mm": 0.0,
+        "code": 1,
+        "desc": "大部晴朗",
+        "icon": "sun",
         "is_evening_range": false
       },
       {
         "hour": "15:00",
-        "temp": 28,
-        "rain_prob": 83,
-        "precip_mm": 0.5,
-        "code": 53,
-        "desc": "小雨",
+        "temp": 32,
+        "rain_prob": 74,
+        "precip_mm": 0.2,
+        "code": 51,
+        "desc": "毛毛细雨",
         "icon": "drizzle",
         "is_evening_range": false
       },
       {
         "hour": "18:00",
-        "temp": 28,
-        "rain_prob": 79,
-        "precip_mm": 0.0,
-        "code": 3,
-        "desc": "多云阴天",
-        "icon": "cloud",
+        "temp": 27,
+        "rain_prob": 99,
+        "precip_mm": 2.0,
+        "code": 80,
+        "desc": "分散阵雨",
+        "icon": "rain",
         "is_evening_range": true
       },
       {
         "hour": "21:00",
-        "temp": 26,
-        "rain_prob": 59,
-        "precip_mm": 0.1,
-        "code": 51,
-        "desc": "毛毛细雨",
-        "icon": "drizzle",
+        "temp": 25,
+        "rain_prob": 83,
+        "precip_mm": 0.0,
+        "code": 2,
+        "desc": "局部多云",
+        "icon": "partly-cloudy",
         "is_evening_range": true
       },
       {
         "hour": "23:00",
-        "temp": 26,
-        "rain_prob": 47,
+        "temp": 25,
+        "rain_prob": 37,
         "precip_mm": 0.0,
-        "code": 3,
-        "desc": "多云阴天",
-        "icon": "cloud",
+        "code": 2,
+        "desc": "局部多云",
+        "icon": "partly-cloudy",
         "is_evening_range": false
       }
     ]
@@ -294,6 +294,20 @@
     ],
     "gear_news": [
       {
+        "title": "Hit More Greens in Regulation (8 Strategies to Try Today)",
+        "summary": "This article was originally published in 2024. We’ve updated it with new data and a new strategy to help you h…",
+        "source": "MyGolfSpy",
+        "published": "12-20 19:59",
+        "url": "https://mygolfspy.com/news-opinion/hit-more-greens-in-regulation-8-strategies-to-try-today/"
+      },
+      {
+        "title": "Worth It Used? Mizuno JPX 925 Hot Metal Irons For $800",
+        "summary": "Welcome back to Worth It Used?, our used-club edition of “Deal or No Deal.” Each week, we take one used club a…",
+        "source": "MyGolfSpy",
+        "published": "12-20 19:18",
+        "url": "https://mygolfspy.com/news-opinion/worth-it-used-mizuno-jpx-925-hot-metal-irons-for-800/"
+      },
+      {
         "title": "Golf Shaft Torque: What It Is And Why It Matters",
         "summary": "Golf shafts are some of the most misunderstood pieces of equipment in the game and torque is one of the specs …",
         "source": "MyGolfSpy",
@@ -306,25 +320,11 @@
         "source": "MyGolfSpy",
         "published": "12-19 20:00",
         "url": "https://mygolfspy.com/news-opinion/what-to-buy-a-golfer-who-walks-the-course/"
-      },
-      {
-        "title": "TaylorMade Is Going To U.S. Owners: F&F Officially Passes On Buying TaylorMade",
-        "summary": "TaylorMade to return to U.S. ownership. The post TaylorMade Is Going To U.S. Owners: F&F Officially Passes On …",
-        "source": "MyGolfSpy",
-        "published": "12-18 22:51",
-        "url": "https://mygolfspy.com/news-opinion/taylormade-is-going-to-u-s-owners-ff-officially-passes-on-buying-taylormade/"
-      },
-      {
-        "title": "Is A 4-Piece Golf Ball Better Than A 3-Piece? We Checked The Data",
-        "summary": "We know Kirkland just came out with a four-piece urethane golf ball for $39.99 for two dozen. What we don’t kn…",
-        "source": "MyGolfSpy",
-        "published": "12-18 20:05",
-        "url": "https://mygolfspy.com/news-opinion/is-a-4-piece-golf-ball-better-than-a-3-piece-we-checked-the-data/"
       }
     ]
   },
   "esports": {
-    "is_live": false,
+    "is_live": true,
     "matches": [
       {
         "id": "cs2-res-1",
@@ -332,7 +332,7 @@
         "tournament": "CS2 Major · 淘汰赛八强",
         "tier": "Major",
         "status": "completed",
-        "time_label": "昨夜 12-19 22:00",
+        "time_label": "昨夜 12-20 22:00",
         "format": "BO3",
         "team_a": "Team Vitality",
         "team_b": "Team Spirit",
@@ -349,7 +349,7 @@
         "tournament": "BLAST Premier · 焦点战",
         "tier": "BLAST",
         "status": "completed",
-        "time_label": "昨夜 12-19 19:30",
+        "time_label": "昨夜 12-20 19:30",
         "format": "BO3",
         "team_a": "NAVI",
         "team_b": "G2 Esports",
@@ -366,7 +366,7 @@
         "tournament": "LCK Cup / 焦点德比",
         "tier": "LCK",
         "status": "completed",
-        "time_label": "昨夜 12-19 18:00",
+        "time_label": "昨夜 12-20 18:00",
         "format": "BO3",
         "team_a": "T1",
         "team_b": "Gen.G",
@@ -383,7 +383,7 @@
         "tournament": "LPL 季前焦点对决",
         "tier": "LPL",
         "status": "completed",
-        "time_label": "昨夜 12-19 17:00",
+        "time_label": "昨夜 12-20 17:00",
         "format": "BO3",
         "team_a": "BLG",
         "team_b": "TES",
@@ -400,7 +400,7 @@
         "tournament": "IEM / Major · 半决赛预告",
         "tier": "IEM",
         "status": "upcoming",
-        "time_label": "今晚 12-20 21:00 (GMT+8)",
+        "time_label": "今晚 12-21 21:00 (GMT+8)",
         "format": "BO3",
         "team_a": "FaZe Clan",
         "team_b": "MOUZ",
@@ -417,7 +417,7 @@
         "tournament": "LCK / LPL 国际前哨赛程",
         "tier": "LCK",
         "status": "upcoming",
-        "time_label": "明日 12-21 17:00 (GMT+8)",
+        "time_label": "明日 12-22 17:00 (GMT+8)",
         "format": "BO3",
         "team_a": "HLE",
         "team_b": "DK",
@@ -432,22 +432,36 @@
     "news_ticker": [
       {
         "game": "CS2",
-        "title": "Major 淘汰赛地图池与首轮 BO3 对阵出炉，Mirage 与 Ancient 成焦点抢图",
+        "title": "FISSURE Playground 5 to take place in China; four 2029 events unveiled",
         "source": "HLTV",
-        "published": "今日",
-        "url": "https://www.hltv.org/"
+        "published": "12-21 04:26",
+        "url": "https://www.hltv.org/news/46292/fissure-playground-5-to-take-place-in-china-four-2029-events-unveiled"
       },
       {
-        "game": "LoL",
-        "title": "LPL / LCK 冬季转会与德玛西亚杯/KeSPA 阵容磨合进入关键期",
-        "source": "LoL Esports",
-        "published": "今日",
-        "url": "https://lolesports.com/"
+        "game": "CS2",
+        "title": "Short news: Week 48",
+        "source": "HLTV",
+        "published": "12-21 02:16",
+        "url": "https://www.hltv.org/news/46254/short-news-week-48"
+      },
+      {
+        "game": "CS2",
+        "title": "Top 20 players of 2026: Introduction",
+        "source": "HLTV",
+        "published": "12-21 01:38",
+        "url": "https://www.hltv.org/news/46291/top-20-players-of-2026-introduction"
+      },
+      {
+        "game": "CS2",
+        "title": "Media: dav1deuS to return to 9z",
+        "source": "HLTV",
+        "published": "12-21 00:54",
+        "url": "https://www.hltv.org/news/46288/media-dav1deus-to-return-to-9z"
       }
     ]
   },
   "cinema": {
-    "updated_week": "2026 第 51 周",
+    "updated_week": "2026 第 52 周",
     "countdown": [
       {
         "id": "shenteng-cny-2027",
@@ -464,7 +478,7 @@
           "rt": "—"
         },
         "url": "https://movie.douban.com/",
-        "days_left": 48
+        "days_left": 47
       },
       {
         "id": "avengers-secret-wars",
@@ -481,7 +495,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Secret+Wars",
-        "days_left": 362
+        "days_left": 361
       },
       {
         "id": "dune-part-three",
@@ -498,7 +512,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Dune+Part+Three",
-        "days_left": -2
+        "days_left": -3
       },
       {
         "id": "avengers-doomsday",
@@ -515,7 +529,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Doomsday",
-        "days_left": -2
+        "days_left": -3
       },
       {
         "id": "the-odyssey",
@@ -532,7 +546,7 @@
           "rt": "92%"
         },
         "url": "https://www.imdb.com/find/?q=The+Odyssey+Christopher+Nolan",
-        "days_left": -156
+        "days_left": -157
       }
     ],
     "streaming_picks": [
