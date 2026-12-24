@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "JMH Daily Hub",
-    "edition_date": "2026-12-23",
-    "edition_label": "2026 年 12 月 23 日 · 周三",
-    "generated_at": "2026-12-23 10:40:29 GMT+8",
+    "edition_date": "2026-12-24",
+    "edition_label": "2026 年 12 月 24 日 · 周四",
+    "generated_at": "2026-12-24 10:50:05 GMT+8",
     "timezone": "Asia/Kuala_Lumpur (GMT+8)",
     "estimated_read_minutes": 5
   },
@@ -14,19 +14,19 @@
       "lon": 101.6917
     },
     "is_live": true,
-    "updated_at": "10:40 GMT+8",
+    "updated_at": "10:50 GMT+8",
     "current": {
-      "temp": 24.8,
-      "feels_like": 31.0,
-      "humidity": 99,
-      "wind_kmh": 2.3,
-      "desc": "强阵雨",
-      "icon": "storm",
+      "temp": 29.3,
+      "feels_like": 35.6,
+      "humidity": 75,
+      "wind_kmh": 4.9,
+      "desc": "多云阴天",
+      "icon": "cloud",
       "temp_min": 24,
-      "temp_max": 27,
-      "uv_max": 8.0,
-      "sunrise": "07:13",
-      "sunset": "19:10"
+      "temp_max": 31,
+      "uv_max": 8.1,
+      "sunrise": "07:14",
+      "sunset": "19:11"
     },
     "storm_alert": {
       "level": "high",
@@ -37,81 +37,81 @@
       "status": "stop",
       "badge": "红灯 · 避雷歇脚",
       "headline": "今晚不建议去打 150 颗球",
-      "reason": "18:00–21:00 降雨/雷暴概率高达 100%（峰值 0.5mm），球场易拉雷暴警报，建议在家练推杆垫。"
+      "reason": "18:00–21:00 降雨/雷暴概率高达 100%（峰值 1.6mm），球场易拉雷暴警报，建议在家练推杆垫。"
     },
     "saturday_tee": {
       "date": "2026-12-26",
       "label": "周六早场 (12-26)",
       "temp_range": "24°–30°C",
-      "rain_prob": 15,
+      "rain_prob": 31,
       "verdict": "早场窗口极佳！建议抢 07:30 前第一波开球",
       "status": "go"
     },
     "hourly_slots": [
       {
         "hour": "06:00",
-        "temp": 24,
-        "rain_prob": 88,
-        "precip_mm": 5.3,
-        "code": 81,
-        "desc": "中等阵雨",
-        "icon": "rain",
+        "temp": 25,
+        "rain_prob": 3,
+        "precip_mm": 0.0,
+        "code": 3,
+        "desc": "多云阴天",
+        "icon": "cloud",
         "is_evening_range": false
       },
       {
         "hour": "09:00",
-        "temp": 25,
-        "rain_prob": 85,
-        "precip_mm": 5.2,
-        "code": 81,
-        "desc": "中等阵雨",
-        "icon": "rain",
+        "temp": 26,
+        "rain_prob": 0,
+        "precip_mm": 0.0,
+        "code": 3,
+        "desc": "多云阴天",
+        "icon": "cloud",
         "is_evening_range": false
       },
       {
         "hour": "12:00",
-        "temp": 25,
-        "rain_prob": 93,
-        "precip_mm": 7.3,
-        "code": 81,
-        "desc": "中等阵雨",
-        "icon": "rain",
+        "temp": 30,
+        "rain_prob": 18,
+        "precip_mm": 0.1,
+        "code": 51,
+        "desc": "毛毛细雨",
+        "icon": "drizzle",
         "is_evening_range": false
       },
       {
         "hour": "15:00",
-        "temp": 26,
-        "rain_prob": 99,
-        "precip_mm": 5.2,
-        "code": 81,
-        "desc": "中等阵雨",
-        "icon": "rain",
+        "temp": 28,
+        "rain_prob": 82,
+        "precip_mm": 0.8,
+        "code": 53,
+        "desc": "小雨",
+        "icon": "drizzle",
         "is_evening_range": false
       },
       {
         "hour": "18:00",
-        "temp": 26,
+        "temp": 27,
         "rain_prob": 100,
-        "precip_mm": 0.5,
-        "code": 53,
-        "desc": "小雨",
-        "icon": "drizzle",
+        "precip_mm": 1.6,
+        "code": 80,
+        "desc": "分散阵雨",
+        "icon": "rain",
         "is_evening_range": true
       },
       {
         "hour": "21:00",
         "temp": 26,
-        "rain_prob": 85,
+        "rain_prob": 87,
         "precip_mm": 0.0,
-        "code": 3,
-        "desc": "多云阴天",
-        "icon": "cloud",
+        "code": 2,
+        "desc": "局部多云",
+        "icon": "partly-cloudy",
         "is_evening_range": true
       },
       {
         "hour": "23:00",
         "temp": 25,
-        "rain_prob": 45,
+        "rain_prob": 55,
         "precip_mm": 0.1,
         "code": 51,
         "desc": "毛毛细雨",
@@ -148,11 +148,11 @@
         "id": "work-03",
         "rank": "03",
         "tag": "AI DC",
-        "title": "UK government could pause post-2030 grid connection offers, threatening data center development - report",
-        "takeaway": "数据中心要点：Could be announced as early as Thursday",
+        "title": "Sponsored: Why investors are rethinking data center deals – and what they want to see in 2027",
+        "takeaway": "数据中心要点：As we move into 2027, the industry needs to broaden its definition of what makes digital infrastructure a financeable asset",
         "source": "Data Center Dynamics",
-        "published": "12-23 01:10",
-        "url": "https://www.datacenterdynamics.com/en/news/uk-government-could-pause-post-2030-grid-connection-offers-threatening-data-center-development-report/"
+        "published": "12-24 00:00",
+        "url": "https://www.datacenterdynamics.com/en/opinions/why-investors-are-rethinking-data-center-deals-and-what-they-want-to-see-in-2027/"
       },
       {
         "id": "work-04",
@@ -294,37 +294,37 @@
     ],
     "gear_news": [
       {
-        "title": "If Your Short Game Needs Upgrading, Here Are Three Packages From Our Wedge And Ball Data",
-        "summary": "Buy brand-new wedges but play an ionomer ball that barely spins around the greens and you’ll still be looking …",
+        "title": "Vice Pro Air (2025) Ball Lab: What The Data Says About This $35 Urethane Ball",
+        "summary": "The 2025 Vice Pro Air is a three-piece urethane ball priced at $34.99 a dozen. It earned a Ball Lab Quality Sc…",
         "source": "MyGolfSpy",
-        "published": "12-22 20:05",
-        "url": "https://mygolfspy.com/news-opinion/if-your-short-game-needs-upgrading-here-are-three-packages-from-our-wedge-and-ball-data/"
+        "published": "12-23 20:05",
+        "url": "https://mygolfspy.com/labs/vice-pro-air-2025-ball-lab-what-the-data-says-about-this-35-urethane-ball/"
       },
       {
-        "title": "L.A.B. Golf’s PE Story Is Not The One You Were Expecting",
-        "summary": "PE doesn’t have to be gloom and doom. The post L.A.B. Golf’s PE Story Is Not The One You Were Expecting appear…",
+        "title": "Do You Need A Rangefinder With A Bright Display?",
+        "summary": "Some rangefinders are better than others when it comes to having a vibrant display. But the real question is: …",
         "source": "MyGolfSpy",
-        "published": "12-22 20:04",
-        "url": "https://mygolfspy.com/news-opinion/l-a-b-golfs-pe-story-is-not-the-one-you-were-expecting/"
+        "published": "12-23 20:03",
+        "url": "https://mygolfspy.com/news-opinion/do-you-need-a-rangefinder-with-a-bright-display/"
       },
       {
-        "title": "Why You Won’t See Challenger Brands Cutting Price To Sell More Stuff",
-        "summary": "The math doesn't math. The post Why You Won’t See Challenger Brands Cutting Price To Sell More Stuff appeared …",
+        "title": "How to Hit A 30- To 60-Yard Pitch Shot And Control The Distance",
+        "summary": "What does a 50-yard pitch mean to you? If you’re talking about the yardage on your rangefinder, that’s precise…",
         "source": "MyGolfSpy",
-        "published": "12-22 20:03",
-        "url": "https://mygolfspy.com/news-opinion/why-you-wont-see-challenger-brands-cutting-price-to-sell-more-stuff/"
+        "published": "12-23 20:02",
+        "url": "https://mygolfspy.com/news-opinion/instruction/how-to-hit-a-30-to-60-yard-pitch-shot-and-control-the-distance/"
       },
       {
-        "title": "MGS Mailbag: Should You Switch Golf Balls When It Gets Cold?",
-        "summary": "This month's questions are answered. The post MGS Mailbag: Should You Switch Golf Balls When It Gets Cold? app…",
+        "title": "5 Golf Game Tips We Shared In 2026 That Are Worth Bringing With You In 2027",
+        "summary": "We shared a lot of golf tips in 2026. These are the five I’d bring with you into 2027. A couple of them have r…",
         "source": "MyGolfSpy",
-        "published": "12-22 20:02",
-        "url": "https://mygolfspy.com/news-opinion/mgs-mailbag-should-you-switch-golf-balls-when-it-gets-cold/"
+        "published": "12-23 20:01",
+        "url": "https://mygolfspy.com/news-opinion/instruction/5-golf-game-tips-we-shared-in-2026-that-are-worth-bringing-with-you-in-2027/"
       }
     ]
   },
   "esports": {
-    "is_live": false,
+    "is_live": true,
     "matches": [
       {
         "id": "cs2-res-1",
@@ -332,7 +332,7 @@
         "tournament": "CS2 Major · 淘汰赛八强",
         "tier": "Major",
         "status": "completed",
-        "time_label": "昨夜 12-22 22:00",
+        "time_label": "昨夜 12-23 22:00",
         "format": "BO3",
         "team_a": "Team Vitality",
         "team_b": "Team Spirit",
@@ -349,7 +349,7 @@
         "tournament": "BLAST Premier · 焦点战",
         "tier": "BLAST",
         "status": "completed",
-        "time_label": "昨夜 12-22 19:30",
+        "time_label": "昨夜 12-23 19:30",
         "format": "BO3",
         "team_a": "NAVI",
         "team_b": "G2 Esports",
@@ -366,7 +366,7 @@
         "tournament": "LCK Cup / 焦点德比",
         "tier": "LCK",
         "status": "completed",
-        "time_label": "昨夜 12-22 18:00",
+        "time_label": "昨夜 12-23 18:00",
         "format": "BO3",
         "team_a": "T1",
         "team_b": "Gen.G",
@@ -383,7 +383,7 @@
         "tournament": "LPL 季前焦点对决",
         "tier": "LPL",
         "status": "completed",
-        "time_label": "昨夜 12-22 17:00",
+        "time_label": "昨夜 12-23 17:00",
         "format": "BO3",
         "team_a": "BLG",
         "team_b": "TES",
@@ -400,7 +400,7 @@
         "tournament": "IEM / Major · 半决赛预告",
         "tier": "IEM",
         "status": "upcoming",
-        "time_label": "今晚 12-23 21:00 (GMT+8)",
+        "time_label": "今晚 12-24 21:00 (GMT+8)",
         "format": "BO3",
         "team_a": "FaZe Clan",
         "team_b": "MOUZ",
@@ -417,7 +417,7 @@
         "tournament": "LCK / LPL 国际前哨赛程",
         "tier": "LCK",
         "status": "upcoming",
-        "time_label": "明日 12-24 17:00 (GMT+8)",
+        "time_label": "明日 12-25 17:00 (GMT+8)",
         "format": "BO3",
         "team_a": "HLE",
         "team_b": "DK",
@@ -432,17 +432,31 @@
     "news_ticker": [
       {
         "game": "CS2",
-        "title": "Major 淘汰赛地图池与首轮 BO3 对阵出炉，Mirage 与 Ancient 成焦点抢图",
+        "title": "Short news: Week 49",
         "source": "HLTV",
-        "published": "今日",
-        "url": "https://www.hltv.org/"
+        "published": "12-24 04:32",
+        "url": "https://www.hltv.org/news/46302/short-news-week-49"
       },
       {
-        "game": "LoL",
-        "title": "LPL / LCK 冬季转会与德玛西亚杯/KeSPA 阵容磨合进入关键期",
-        "source": "LoL Esports",
-        "published": "今日",
-        "url": "https://lolesports.com/"
+        "game": "CS2",
+        "title": "StarLadder announce StarSeries 21 in China",
+        "source": "HLTV",
+        "published": "12-24 02:17",
+        "url": "https://www.hltv.org/news/46305/starladder-announce-starseries-21-in-china"
+      },
+      {
+        "game": "CS2",
+        "title": "Top 20 Players of 2026: dem0n (20)",
+        "source": "HLTV",
+        "published": "12-24 00:00",
+        "url": "https://www.hltv.org/news/46300/top-20-players-of-2026-dem0n-20"
+      },
+      {
+        "game": "CS2",
+        "title": "0SAMAS departs JiJieHao",
+        "source": "HLTV",
+        "published": "12-23 19:32",
+        "url": "https://www.hltv.org/news/46303/0samas-departs-jijiehao"
       }
     ]
   },
@@ -464,7 +478,7 @@
           "rt": "—"
         },
         "url": "https://movie.douban.com/",
-        "days_left": 45
+        "days_left": 44
       },
       {
         "id": "avengers-secret-wars",
@@ -481,7 +495,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Secret+Wars",
-        "days_left": 359
+        "days_left": 358
       },
       {
         "id": "dune-part-three",
@@ -498,7 +512,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Dune+Part+Three",
-        "days_left": -5
+        "days_left": -6
       },
       {
         "id": "avengers-doomsday",
@@ -515,7 +529,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Doomsday",
-        "days_left": -5
+        "days_left": -6
       },
       {
         "id": "the-odyssey",
@@ -532,7 +546,7 @@
           "rt": "92%"
         },
         "url": "https://www.imdb.com/find/?q=The+Odyssey+Christopher+Nolan",
-        "days_left": -159
+        "days_left": -160
       }
     ],
     "streaming_picks": [
