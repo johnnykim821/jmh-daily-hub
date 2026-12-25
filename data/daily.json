@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "JMH Daily Hub",
-    "edition_date": "2026-12-24",
-    "edition_label": "2026 年 12 月 24 日 · 周四",
-    "generated_at": "2026-12-24 10:50:05 GMT+8",
+    "edition_date": "2026-12-25",
+    "edition_label": "2026 年 12 月 25 日 · 周五",
+    "generated_at": "2026-12-25 10:40:38 GMT+8",
     "timezone": "Asia/Kuala_Lumpur (GMT+8)",
     "estimated_read_minutes": 5
   },
@@ -14,16 +14,16 @@
       "lon": 101.6917
     },
     "is_live": true,
-    "updated_at": "10:50 GMT+8",
+    "updated_at": "10:40 GMT+8",
     "current": {
-      "temp": 29.3,
-      "feels_like": 35.6,
-      "humidity": 75,
-      "wind_kmh": 4.9,
-      "desc": "多云阴天",
-      "icon": "cloud",
+      "temp": 27.9,
+      "feels_like": 33.9,
+      "humidity": 81,
+      "wind_kmh": 2.1,
+      "desc": "毛毛细雨",
+      "icon": "drizzle",
       "temp_min": 24,
-      "temp_max": 31,
+      "temp_max": 30,
       "uv_max": 8.1,
       "sunrise": "07:14",
       "sunset": "19:11"
@@ -37,21 +37,21 @@
       "status": "stop",
       "badge": "红灯 · 避雷歇脚",
       "headline": "今晚不建议去打 150 颗球",
-      "reason": "18:00–21:00 降雨/雷暴概率高达 100%（峰值 1.6mm），球场易拉雷暴警报，建议在家练推杆垫。"
+      "reason": "18:00–21:00 降雨/雷暴概率高达 100%（峰值 2.3mm），球场易拉雷暴警报，建议在家练推杆垫。"
     },
     "saturday_tee": {
       "date": "2026-12-26",
       "label": "周六早场 (12-26)",
       "temp_range": "24°–30°C",
-      "rain_prob": 31,
-      "verdict": "早场窗口极佳！建议抢 07:30 前第一波开球",
-      "status": "go"
+      "rain_prob": 45,
+      "verdict": "早场多云偶有短时毛毛雨，总体可打",
+      "status": "caution"
     },
     "hourly_slots": [
       {
         "hour": "06:00",
-        "temp": 25,
-        "rain_prob": 3,
+        "temp": 24,
+        "rain_prob": 75,
         "precip_mm": 0.0,
         "code": 3,
         "desc": "多云阴天",
@@ -61,17 +61,17 @@
       {
         "hour": "09:00",
         "temp": 26,
-        "rain_prob": 0,
-        "precip_mm": 0.0,
-        "code": 3,
-        "desc": "多云阴天",
-        "icon": "cloud",
+        "rain_prob": 59,
+        "precip_mm": 0.1,
+        "code": 51,
+        "desc": "毛毛细雨",
+        "icon": "drizzle",
         "is_evening_range": false
       },
       {
         "hour": "12:00",
-        "temp": 30,
-        "rain_prob": 18,
+        "temp": 28,
+        "rain_prob": 49,
         "precip_mm": 0.1,
         "code": 51,
         "desc": "毛毛细雨",
@@ -80,38 +80,38 @@
       },
       {
         "hour": "15:00",
-        "temp": 28,
-        "rain_prob": 82,
-        "precip_mm": 0.8,
-        "code": 53,
-        "desc": "小雨",
+        "temp": 30,
+        "rain_prob": 100,
+        "precip_mm": 0.1,
+        "code": 51,
+        "desc": "毛毛细雨",
         "icon": "drizzle",
         "is_evening_range": false
       },
       {
         "hour": "18:00",
-        "temp": 27,
+        "temp": 26,
         "rain_prob": 100,
-        "precip_mm": 1.6,
-        "code": 80,
-        "desc": "分散阵雨",
-        "icon": "rain",
+        "precip_mm": 0.1,
+        "code": 51,
+        "desc": "毛毛细雨",
+        "icon": "drizzle",
         "is_evening_range": true
       },
       {
         "hour": "21:00",
-        "temp": 26,
-        "rain_prob": 87,
-        "precip_mm": 0.0,
-        "code": 2,
-        "desc": "局部多云",
-        "icon": "partly-cloudy",
+        "temp": 25,
+        "rain_prob": 90,
+        "precip_mm": 0.8,
+        "code": 53,
+        "desc": "小雨",
+        "icon": "drizzle",
         "is_evening_range": true
       },
       {
         "hour": "23:00",
         "temp": 25,
-        "rain_prob": 55,
+        "rain_prob": 61,
         "precip_mm": 0.1,
         "code": 51,
         "desc": "毛毛细雨",
@@ -148,21 +148,21 @@
         "id": "work-03",
         "rank": "03",
         "tag": "AI DC",
-        "title": "Sponsored: Why investors are rethinking data center deals – and what they want to see in 2027",
-        "takeaway": "数据中心要点：As we move into 2027, the industry needs to broaden its definition of what makes digital infrastructure a financeable asset",
+        "title": "Out now: The End of Year Supplement 2026",
+        "takeaway": "数据中心要点：Reflecting on a tumultuous 12 months for the data center sector",
         "source": "Data Center Dynamics",
-        "published": "12-24 00:00",
-        "url": "https://www.datacenterdynamics.com/en/opinions/why-investors-are-rethinking-data-center-deals-and-what-they-want-to-see-in-2027/"
+        "published": "12-24 18:41",
+        "url": "https://www.datacenterdynamics.com/en/news/out-now-the-end-of-year-supplement-2026/"
       },
       {
         "id": "work-04",
         "rank": "04",
         "tag": "AI 前沿",
-        "title": "ASUS UGen Intel Arc Pro B70 Review: B70 Cranked Up To 11",
-        "takeaway": "模型/工程要点：Today we are taking a look at ASUS's high-end Arc Pro AI inference card for workstations, the UGen Intel Arc Pro B70.",
-        "source": "ServeTheHome",
-        "published": "12-19 05:00",
-        "url": "https://www.servethehome.com/asus-ugen-intel-arc-pro-b70-review-b70-cranked-up-to-11/"
+        "title": "NoteStradamus: Notes to Predict Closed LLM Behavior",
+        "takeaway": "模型/工程要点：Why interpretability matters Before relying on an LLM’s answer, it helps to know whether the input is the kind that model tends…",
+        "source": "Cisco Blog",
+        "published": "12-24 03:49",
+        "url": "https://blogs.cisco.com/ai/notestradamus-notes-to-predict-closed-llm-behavior"
       },
       {
         "id": "work-05",
@@ -294,32 +294,32 @@
     ],
     "gear_news": [
       {
-        "title": "Vice Pro Air (2025) Ball Lab: What The Data Says About This $35 Urethane Ball",
-        "summary": "The 2025 Vice Pro Air is a three-piece urethane ball priced at $34.99 a dozen. It earned a Ball Lab Quality Sc…",
+        "title": "Costco’s KS2 Mallet Putter Is Finally Here, Nearly Three Years After We Spotted It",
+        "summary": "Back in February 2024, we showed you leaked photos of a winged Kirkland Signature mallet called the KS2. Then …",
         "source": "MyGolfSpy",
-        "published": "12-23 20:05",
-        "url": "https://mygolfspy.com/labs/vice-pro-air-2025-ball-lab-what-the-data-says-about-this-35-urethane-ball/"
+        "published": "12-25 01:50",
+        "url": "https://mygolfspy.com/news-opinion/costcos-ks2-mallet-putter-is-finally-here-nearly-three-years-after-we-spotted-it/"
       },
       {
-        "title": "Do You Need A Rangefinder With A Bright Display?",
-        "summary": "Some rangefinders are better than others when it comes to having a vibrant display. But the real question is: …",
+        "title": "L.A.B. Golf’s NBA Release Is What Every Team Collab Should Look Like",
+        "summary": "L.A.B. Golf and the NBA have partnered for a new VZN.1i release and the putters produced are perfect. L.A.B. G…",
         "source": "MyGolfSpy",
-        "published": "12-23 20:03",
-        "url": "https://mygolfspy.com/news-opinion/do-you-need-a-rangefinder-with-a-bright-display/"
+        "published": "12-25 01:00",
+        "url": "https://mygolfspy.com/news-opinion/l-a-b-golfs-nba-release-is-what-every-team-collab-should-look-like/"
       },
       {
-        "title": "How to Hit A 30- To 60-Yard Pitch Shot And Control The Distance",
-        "summary": "What does a 50-yard pitch mean to you? If you’re talking about the yardage on your rangefinder, that’s precise…",
+        "title": "The 10 Golf Things I Think We Should Leave In 2026",
+        "summary": "This list is all me. No testing, no data analysis, just 10 golf things I’d be happy not to see in 2027. 1. Fee…",
         "source": "MyGolfSpy",
-        "published": "12-23 20:02",
-        "url": "https://mygolfspy.com/news-opinion/instruction/how-to-hit-a-30-to-60-yard-pitch-shot-and-control-the-distance/"
+        "published": "12-24 19:36",
+        "url": "https://mygolfspy.com/news-opinion/the-10-golf-things-i-think-we-should-leave-in-2026/"
       },
       {
-        "title": "5 Golf Game Tips We Shared In 2026 That Are Worth Bringing With You In 2027",
-        "summary": "We shared a lot of golf tips in 2026. These are the five I’d bring with you into 2027. A couple of them have r…",
+        "title": "I Just Got A Glimpse Into The Future Of Golf",
+        "summary": "I went behind the scenes at CityGolf USA. The post I Just Got A Glimpse Into The Future Of Golf appeared first…",
         "source": "MyGolfSpy",
-        "published": "12-23 20:01",
-        "url": "https://mygolfspy.com/news-opinion/instruction/5-golf-game-tips-we-shared-in-2026-that-are-worth-bringing-with-you-in-2027/"
+        "published": "12-24 19:34",
+        "url": "https://mygolfspy.com/news-opinion/i-just-got-a-glimpse-into-the-future-of-golf/"
       }
     ]
   },
@@ -332,7 +332,7 @@
         "tournament": "CS2 Major · 淘汰赛八强",
         "tier": "Major",
         "status": "completed",
-        "time_label": "昨夜 12-23 22:00",
+        "time_label": "昨夜 12-24 22:00",
         "format": "BO3",
         "team_a": "Team Vitality",
         "team_b": "Team Spirit",
@@ -349,7 +349,7 @@
         "tournament": "BLAST Premier · 焦点战",
         "tier": "BLAST",
         "status": "completed",
-        "time_label": "昨夜 12-23 19:30",
+        "time_label": "昨夜 12-24 19:30",
         "format": "BO3",
         "team_a": "NAVI",
         "team_b": "G2 Esports",
@@ -366,7 +366,7 @@
         "tournament": "LCK Cup / 焦点德比",
         "tier": "LCK",
         "status": "completed",
-        "time_label": "昨夜 12-23 18:00",
+        "time_label": "昨夜 12-24 18:00",
         "format": "BO3",
         "team_a": "T1",
         "team_b": "Gen.G",
@@ -383,7 +383,7 @@
         "tournament": "LPL 季前焦点对决",
         "tier": "LPL",
         "status": "completed",
-        "time_label": "昨夜 12-23 17:00",
+        "time_label": "昨夜 12-24 17:00",
         "format": "BO3",
         "team_a": "BLG",
         "team_b": "TES",
@@ -400,7 +400,7 @@
         "tournament": "IEM / Major · 半决赛预告",
         "tier": "IEM",
         "status": "upcoming",
-        "time_label": "今晚 12-24 21:00 (GMT+8)",
+        "time_label": "今晚 12-25 21:00 (GMT+8)",
         "format": "BO3",
         "team_a": "FaZe Clan",
         "team_b": "MOUZ",
@@ -417,7 +417,7 @@
         "tournament": "LCK / LPL 国际前哨赛程",
         "tier": "LCK",
         "status": "upcoming",
-        "time_label": "明日 12-25 17:00 (GMT+8)",
+        "time_label": "明日 12-26 17:00 (GMT+8)",
         "format": "BO3",
         "team_a": "HLE",
         "team_b": "DK",
@@ -432,31 +432,31 @@
     "news_ticker": [
       {
         "game": "CS2",
-        "title": "Short news: Week 49",
+        "title": "MPKBK announces four LANs for Spring 2027, including $100,000 arena final",
         "source": "HLTV",
-        "published": "12-24 04:32",
-        "url": "https://www.hltv.org/news/46302/short-news-week-49"
+        "published": "12-25 03:30",
+        "url": "https://www.hltv.org/news/46311/mpkbk-announces-four-lans-for-spring-2027-including-100000-arena-final"
       },
       {
         "game": "CS2",
-        "title": "StarLadder announce StarSeries 21 in China",
+        "title": "GenOne overhaul roster with Ex3rcice, Chucky, and JACKZ as new coach",
         "source": "HLTV",
-        "published": "12-24 02:17",
-        "url": "https://www.hltv.org/news/46305/starladder-announce-starseries-21-in-china"
+        "published": "12-25 02:06",
+        "url": "https://www.hltv.org/news/46310/genone-overhaul-roster-with-ex3rcice-chucky-and-jackz-as-new-coach"
       },
       {
         "game": "CS2",
-        "title": "Top 20 Players of 2026: dem0n (20)",
+        "title": "Top 20 players of 2026: YEKINDAR (19)",
         "source": "HLTV",
-        "published": "12-24 00:00",
-        "url": "https://www.hltv.org/news/46300/top-20-players-of-2026-dem0n-20"
+        "published": "12-25 00:00",
+        "url": "https://www.hltv.org/news/46306/top-20-players-of-2026-yekindar-19"
       },
       {
         "game": "CS2",
-        "title": "0SAMAS departs JiJieHao",
+        "title": "Official: HUASOPEEK joins Legacy",
         "source": "HLTV",
-        "published": "12-23 19:32",
-        "url": "https://www.hltv.org/news/46303/0samas-departs-jijiehao"
+        "published": "12-24 23:34",
+        "url": "https://www.hltv.org/news/46309/official-huasopeek-joins-legacy"
       }
     ]
   },
@@ -478,7 +478,7 @@
           "rt": "—"
         },
         "url": "https://movie.douban.com/",
-        "days_left": 44
+        "days_left": 43
       },
       {
         "id": "avengers-secret-wars",
@@ -495,7 +495,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Secret+Wars",
-        "days_left": 358
+        "days_left": 357
       },
       {
         "id": "dune-part-three",
@@ -512,7 +512,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Dune+Part+Three",
-        "days_left": -6
+        "days_left": -7
       },
       {
         "id": "avengers-doomsday",
@@ -529,7 +529,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Doomsday",
-        "days_left": -6
+        "days_left": -7
       },
       {
         "id": "the-odyssey",
@@ -546,7 +546,7 @@
           "rt": "92%"
         },
         "url": "https://www.imdb.com/find/?q=The+Odyssey+Christopher+Nolan",
-        "days_left": -160
+        "days_left": -161
       }
     ],
     "streaming_picks": [
