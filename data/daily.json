@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "JMH Daily Hub",
-    "edition_date": "2026-12-29",
-    "edition_label": "2026 年 12 月 29 日 · 周二",
-    "generated_at": "2026-12-29 12:18:01 GMT+8",
+    "edition_date": "2026-12-30",
+    "edition_label": "2026 年 12 月 30 日 · 周三",
+    "generated_at": "2026-12-30 10:52:05 GMT+8",
     "timezone": "Asia/Kuala_Lumpur (GMT+8)",
     "estimated_read_minutes": 5
   },
@@ -14,36 +14,36 @@
       "lon": 101.6917
     },
     "is_live": true,
-    "updated_at": "12:18 GMT+8",
+    "updated_at": "10:52 GMT+8",
     "current": {
-      "temp": 29.2,
-      "feels_like": 35.0,
-      "humidity": 74,
-      "wind_kmh": 2.5,
-      "desc": "分散阵雨",
-      "icon": "rain",
+      "temp": 28.9,
+      "feels_like": 34.2,
+      "humidity": 72,
+      "wind_kmh": 2.7,
+      "desc": "多云阴天",
+      "icon": "cloud",
       "temp_min": 25,
-      "temp_max": 30,
-      "uv_max": 7.5,
-      "sunrise": "07:16",
-      "sunset": "19:13"
+      "temp_max": 31,
+      "uv_max": 8.1,
+      "sunrise": "07:17",
+      "sunset": "19:14"
     },
     "storm_alert": {
       "level": "high",
       "label": "午后雷暴高发",
-      "detail": "13:00–18:00 最高降雨概率 75%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
+      "detail": "13:00–18:00 最高降雨概率 91%，Bukit Jalil 一带午后易有对流雷阵雨，外出备伞。"
     },
     "range_verdict": {
       "status": "stop",
       "badge": "红灯 · 避雷歇脚",
       "headline": "今晚不建议去打 150 颗球",
-      "reason": "18:00–21:00 降雨/雷暴概率高达 74%（峰值 0.5mm），球场易拉雷暴警报，建议在家练推杆垫。"
+      "reason": "18:00–21:00 降雨/雷暴概率高达 91%（峰值 0.4mm），球场易拉雷暴警报，建议在家练推杆垫。"
     },
     "saturday_tee": {
       "date": "2027-01-02",
       "label": "周六早场 (01-02)",
       "temp_range": "24°–33°C",
-      "rain_prob": 12,
+      "rain_prob": 9,
       "verdict": "早场窗口极佳！建议抢 07:30 前第一波开球",
       "status": "go"
     },
@@ -51,7 +51,7 @@
       {
         "hour": "06:00",
         "temp": 25,
-        "rain_prob": 70,
+        "rain_prob": 29,
         "precip_mm": 0.0,
         "code": 3,
         "desc": "多云阴天",
@@ -60,8 +60,8 @@
       },
       {
         "hour": "09:00",
-        "temp": 26,
-        "rain_prob": 40,
+        "temp": 27,
+        "rain_prob": 51,
         "precip_mm": 0.0,
         "code": 3,
         "desc": "多云阴天",
@@ -70,8 +70,8 @@
       },
       {
         "hour": "12:00",
-        "temp": 30,
-        "rain_prob": 39,
+        "temp": 29,
+        "rain_prob": 60,
         "precip_mm": 0.2,
         "code": 51,
         "desc": "毛毛细雨",
@@ -80,19 +80,19 @@
       },
       {
         "hour": "15:00",
-        "temp": 30,
-        "rain_prob": 74,
-        "precip_mm": 0.0,
-        "code": 3,
-        "desc": "多云阴天",
-        "icon": "cloud",
+        "temp": 31,
+        "rain_prob": 78,
+        "precip_mm": 0.1,
+        "code": 51,
+        "desc": "毛毛细雨",
+        "icon": "drizzle",
         "is_evening_range": false
       },
       {
         "hour": "18:00",
-        "temp": 30,
-        "rain_prob": 74,
-        "precip_mm": 0.2,
+        "temp": 28,
+        "rain_prob": 91,
+        "precip_mm": 0.4,
         "code": 51,
         "desc": "毛毛细雨",
         "icon": "drizzle",
@@ -100,18 +100,18 @@
       },
       {
         "hour": "21:00",
-        "temp": 27,
-        "rain_prob": 53,
-        "precip_mm": 0.1,
-        "code": 51,
-        "desc": "毛毛细雨",
-        "icon": "drizzle",
+        "temp": 26,
+        "rain_prob": 73,
+        "precip_mm": 0.0,
+        "code": 3,
+        "desc": "多云阴天",
+        "icon": "cloud",
         "is_evening_range": true
       },
       {
         "hour": "23:00",
         "temp": 26,
-        "rain_prob": 27,
+        "rain_prob": 47,
         "precip_mm": 0.0,
         "code": 3,
         "desc": "多云阴天",
@@ -148,21 +148,21 @@
         "id": "work-03",
         "rank": "03",
         "tag": "AI DC",
-        "title": "SK hynix Starts Mass Production of 8-High HBM4E",
-        "takeaway": "数据中心要点：SK hynix says that it has completed its HBM4E development and is in mass production of its 8-high HBM4E 32GB stacks The post SK…",
-        "source": "ServeTheHome",
-        "published": "12-29 11:48",
-        "url": "https://www.servethehome.com/sk-hynix-starts-mass-production-of-8-high-hbm4e/"
+        "title": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
+        "takeaway": "数据中心要点：Seeks to support the development of dedicated power solutions for Cybastion's planned data center projects",
+        "source": "Data Center Dynamics",
+        "published": "12-29 16:01",
+        "url": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/"
       },
       {
         "id": "work-04",
         "rank": "04",
         "tag": "AI 前沿",
-        "title": "NoteStradamus: Notes to Predict Closed LLM Behavior",
-        "takeaway": "模型/工程要点：Why interpretability matters Before relying on an LLM’s answer, it helps to know whether the input is the kind that model tends…",
-        "source": "Cisco Blog",
-        "published": "12-24 03:49",
-        "url": "https://blogs.cisco.com/ai/notestradamus-notes-to-predict-closed-llm-behavior"
+        "title": "2026 was the year that AI changed security forever",
+        "takeaway": "模型/工程要点：The good, the bad, and the hype of AI's role in today's security regimens.",
+        "source": "Ars Technica",
+        "published": "12-28 21:00",
+        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
       },
       {
         "id": "work-05",
@@ -294,32 +294,32 @@
     ],
     "gear_news": [
       {
-        "title": "How Many Rounds Of Golf Did You Play In 2026? See How You Stack Up",
-        "summary": "If there’s one thing we know about golfers, it’s that they love to compare themselves to other golfers. So we …",
+        "title": "The Hidden Downsides Of High-Lofted Fairway Woods",
+        "summary": "High-lofted fairway woods can give you height and carry but they don’t necessarily give you control. The 7-woo…",
         "source": "MyGolfSpy",
-        "published": "12-28 20:04",
-        "url": "https://mygolfspy.com/news-opinion/how-many-rounds-of-golf-did-you-play-in-2026-see-how-you-stack-up/"
+        "published": "12-29 20:05",
+        "url": "https://mygolfspy.com/news-opinion/the-hidden-downsides-of-high-lofted-fairway-woods/"
       },
       {
-        "title": "“Return To Your Address Position At Impact”: Myth Or Fact? Here’s What Tour Players Do",
-        "summary": "Golf gives you a lot to think about so it makes sense to look for ways to simplify it. “Get back to your addre…",
+        "title": "MyGolfSpy Drill Of The Week: The Armpit Stick Putting Drill",
+        "summary": "We haven’t done a putting drill in a bit so this one is a good way to get back to it. It’s also one you can do…",
         "source": "MyGolfSpy",
-        "published": "12-28 20:03",
-        "url": "https://mygolfspy.com/news-opinion/return-to-your-address-position-at-impact-myth-or-fact-heres-what-tour-players-do/"
+        "published": "12-29 20:04",
+        "url": "https://mygolfspy.com/news-opinion/instruction/mygolfspy-drill-of-the-week-the-armpit-stick-putting-drill/"
       },
       {
-        "title": "10 MyGolfSpy Stories You Missed In 2026",
-        "summary": "Great stories don’t always get the readers they deserve. Sometimes it comes down to when a piece was published…",
+        "title": "5 Golf Shoes That Entered My Rotation This Year",
+        "summary": "It’s not easy to crack my golf shoe rotation. At last count, there were around 75 pairs in it. A new shoe has …",
         "source": "MyGolfSpy",
-        "published": "12-28 20:02",
-        "url": "https://mygolfspy.com/news-opinion/10-mygolfspy-stories-you-missed-in-2026/"
+        "published": "12-29 20:03",
+        "url": "https://mygolfspy.com/news-opinion/5-golf-shoes-that-entered-my-rotation-this-year/"
       },
       {
-        "title": "Will Pro V1s Get Any Cheaper Than This?",
-        "summary": "Titleist is taking $5 off a dozen through Jan. 2 on the Pro V1, Pro V1x, Left Dash and AVX, with a 12-dozen li…",
+        "title": "Golf Equipment Trends We Are Seeing Heading Into 2027",
+        "summary": "One of the fun parts of this job is that we get to announce new arrivals to the market. Every new club comes w…",
         "source": "MyGolfSpy",
-        "published": "12-28 20:00",
-        "url": "https://mygolfspy.com/news-opinion/will-pro-v1s-get-any-cheaper-than-this/"
+        "published": "12-29 20:02",
+        "url": "https://mygolfspy.com/news-opinion/golf-equipment-trends-we-are-seeing-heading-into-2027/"
       }
     ]
   },
@@ -332,7 +332,7 @@
         "tournament": "CS2 Major · 淘汰赛八强",
         "tier": "Major",
         "status": "completed",
-        "time_label": "昨夜 12-28 22:00",
+        "time_label": "昨夜 12-29 22:00",
         "format": "BO3",
         "team_a": "Team Vitality",
         "team_b": "Team Spirit",
@@ -349,7 +349,7 @@
         "tournament": "BLAST Premier · 焦点战",
         "tier": "BLAST",
         "status": "completed",
-        "time_label": "昨夜 12-28 19:30",
+        "time_label": "昨夜 12-29 19:30",
         "format": "BO3",
         "team_a": "NAVI",
         "team_b": "G2 Esports",
@@ -366,7 +366,7 @@
         "tournament": "LCK Cup / 焦点德比",
         "tier": "LCK",
         "status": "completed",
-        "time_label": "昨夜 12-28 18:00",
+        "time_label": "昨夜 12-29 18:00",
         "format": "BO3",
         "team_a": "T1",
         "team_b": "Gen.G",
@@ -383,7 +383,7 @@
         "tournament": "LPL 季前焦点对决",
         "tier": "LPL",
         "status": "completed",
-        "time_label": "昨夜 12-28 17:00",
+        "time_label": "昨夜 12-29 17:00",
         "format": "BO3",
         "team_a": "BLG",
         "team_b": "TES",
@@ -400,7 +400,7 @@
         "tournament": "IEM / Major · 半决赛预告",
         "tier": "IEM",
         "status": "upcoming",
-        "time_label": "今晚 12-29 21:00 (GMT+8)",
+        "time_label": "今晚 12-30 21:00 (GMT+8)",
         "format": "BO3",
         "team_a": "FaZe Clan",
         "team_b": "MOUZ",
@@ -417,7 +417,7 @@
         "tournament": "LCK / LPL 国际前哨赛程",
         "tier": "LCK",
         "status": "upcoming",
-        "time_label": "明日 12-30 17:00 (GMT+8)",
+        "time_label": "明日 12-31 17:00 (GMT+8)",
         "format": "BO3",
         "team_a": "HLE",
         "team_b": "DK",
@@ -432,31 +432,31 @@
     "news_ticker": [
       {
         "game": "CS2",
-        "title": "Top 20 players of 2026: NiKo (15)",
+        "title": "Media: Imperial to sign felps and tomate to replace noway and chelo",
         "source": "HLTV",
-        "published": "12-29 00:00",
-        "url": "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15"
+        "published": "12-30 04:45",
+        "url": "https://www.hltv.org/news/46329/media-imperial-to-sign-felps-and-tomate-to-replace-noway-and-chelo"
+      },
+      {
+        "game": "CS2",
+        "title": "Top 20 players of 2026: HeavyGod (14)",
+        "source": "HLTV",
+        "published": "12-30 00:00",
+        "url": "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14"
       },
       {
         "game": "CS2",
         "title": "Short news: Week 50",
         "source": "HLTV",
-        "published": "12-28 23:07",
+        "published": "12-29 22:37",
         "url": "https://www.hltv.org/news/46325/short-news-week-50"
       },
       {
         "game": "CS2",
-        "title": "Short news: Week 49",
+        "title": "Dawy departs Inner Circle",
         "source": "HLTV",
-        "published": "12-28 20:35",
-        "url": "https://www.hltv.org/news/46302/short-news-week-49"
-      },
-      {
-        "game": "CS2",
-        "title": "HLTV Prospects spotlight: syph0",
-        "source": "HLTV",
-        "published": "12-28 19:01",
-        "url": "https://www.hltv.org/news/46317/hltv-prospects-spotlight-syph0"
+        "published": "12-29 22:25",
+        "url": "https://www.hltv.org/news/46327/dawy-departs-inner-circle"
       }
     ]
   },
@@ -478,7 +478,7 @@
           "rt": "—"
         },
         "url": "https://movie.douban.com/",
-        "days_left": 39
+        "days_left": 38
       },
       {
         "id": "avengers-secret-wars",
@@ -495,7 +495,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Secret+Wars",
-        "days_left": 353
+        "days_left": 352
       },
       {
         "id": "dune-part-three",
@@ -512,7 +512,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Dune+Part+Three",
-        "days_left": -11
+        "days_left": -12
       },
       {
         "id": "avengers-doomsday",
@@ -529,7 +529,7 @@
           "rt": "待解禁"
         },
         "url": "https://www.imdb.com/find/?q=Avengers+Doomsday",
-        "days_left": -11
+        "days_left": -12
       },
       {
         "id": "the-odyssey",
@@ -546,7 +546,7 @@
           "rt": "92%"
         },
         "url": "https://www.imdb.com/find/?q=The+Odyssey+Christopher+Nolan",
-        "days_left": -165
+        "days_left": -166
       }
     ],
     "streaming_picks": [
